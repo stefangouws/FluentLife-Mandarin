@@ -111,7 +111,7 @@ body {
 
 		<script>
 (function () {
-	const CHUNKED = {"index.pck": {"parts": ["index.pck.part0", "index.pck.part1", "index.pck.part2"], "size": 46499888, "type": "application/octet-stream"}, "index.wasm": {"parts": ["index.wasm.part0", "index.wasm.part1"], "size": 39514754, "type": "application/wasm"}};
+	const CHUNKED = {"index.pck": {"parts": ["index.pck.part0", "index.pck.part1", "index.pck.part2"], "size": 46537300, "type": "application/octet-stream"}, "index.wasm": {"parts": ["index.wasm.part0", "index.wasm.part1"], "size": 39514754, "type": "application/wasm"}};
 	const origFetch = window.fetch.bind(window);
 	window.fetch = function (input, init) {
 		const url = typeof input === "string" ? input : (input && input.url ? input.url : "");
@@ -126,24 +126,74 @@ body {
 		})).then(function (bufs) {
 			const merged = new Uint8Array(entry.size);
 			let offset = 0;
-			for (const b of bufs) {
-				merged.set(new Uint8Array(b), offset);
-				offset += b.byteLength;
-			}
-			return new Response(merged, {
-				status: 200,
-				headers: {
-					"Content-Type": entry.type,
-					"Content-Length": String(entry.size)
-				}
-			});
+			for (const b of bufs) { merged.set(new Uint8Array(b), offset); offset += b.byteLength; }
+			return new Response(merged, { status: 200, headers: { "Content-Type": entry.type, "Content-Length": String(entry.size) } });
 		});
 	};
 })();
 </script>
+		<script>
+(function () {
+	// iOS 17+: route Web Audio through media playback channel so hardware silent switch doesn't mute the game
+	try {
+		if (navigator.audioSession && navigator.audioSession.type !== "playback") {
+			navigator.audioSession.type = "playback";
+		}
+	} catch (_e) {}
+
+	// Track every AudioContext / webkitAudioContext created by Godot so we can unlock/resume on touch
+	const contexts = [];
+	const OrigAC = window.AudioContext || window.webkitAudioContext;
+	if (OrigAC) {
+		const WrappedAC = function (options) {
+			const ctx = options !== undefined ? new OrigAC(options) : new OrigAC();
+			contexts.push(ctx);
+			return ctx;
+		};
+		WrappedAC.prototype = OrigAC.prototype;
+		if (window.AudioContext) window.AudioContext = WrappedAC;
+		if (window.webkitAudioContext) window.webkitAudioContext = WrappedAC;
+	}
+
+	function unlockAudio() {
+		try {
+			if (navigator.audioSession && navigator.audioSession.type !== "playback") {
+				navigator.audioSession.type = "playback";
+			}
+		} catch (_e) {}
+		for (const ctx of contexts) {
+			if (!ctx) continue;
+			if (ctx.state === "suspended" || ctx.state === "interrupted") {
+				try {
+					const p = ctx.resume();
+					if (p && typeof p.catch === "function") p.catch(function () {});
+				} catch (_e) {}
+			}
+			// 1-sample silent buffer forces iOS Safari WebKit to unlock hardware output inside a user gesture
+			try {
+				if (!ctx._flUnlocked && ctx.state !== "closed") {
+					const buf = ctx.createBuffer(1, 1, 22050);
+					const src = ctx.createBufferSource();
+					src.buffer = buf;
+					src.connect(ctx.destination);
+					src.start(0);
+					ctx._flUnlocked = true;
+				}
+			} catch (_e) {}
+		}
+	}
+
+	["touchstart", "touchend", "pointerdown", "click", "keydown"].forEach(function (ev) {
+		window.addEventListener(ev, unlockAudio, { capture: true, passive: true });
+	});
+	document.addEventListener("visibilitychange", function () {
+		if (!document.hidden) unlockAudio();
+	});
+})();
+</script>
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":46499888,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":46537300,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
