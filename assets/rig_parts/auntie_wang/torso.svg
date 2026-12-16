@@ -1,0 +1,14 @@
+<svg width="240" height="330" viewBox="0 0 240 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-250, -270)">
+    <path d="M308 288 L434 294 L466 352 L462 562 L442 586 L310 584 L268 552 L286 356 Z" fill="#E7DAC3"/>
+    <path d="M304 286 L440 292 L464 352 L456 566 L300 568 L280 356 Z" fill="#7D405D"/>
+    <path d="M366 290 L422 294 L418 566 L364 566 Z" fill="#E7DAC3"/>
+    <path d="M306 340 L362 396 M302 400 L362 460 M302 464 L362 524 M362 340 L306 396 M362 400 L302 460 M362 464 L302 524" stroke="#64334A" stroke-width="3" opacity="0.65"/>
+    <path d="M420 340 L460 384 M420 400 L458 446 M420 464 L456 510" stroke="#64334A" stroke-width="3" opacity="0.65"/>
+    <path d="M358 274 L424 278 L420 314 L362 310 Z" fill="#C2B7A3"/>
+    <path d="M364 304 L374 360 M424 306 L418 360" stroke="#4D8A94" stroke-width="3.5" stroke-dasharray="5 4"/>
+    <circle cx="382" cy="370" r="14" fill="#FFFDF9" fill-opacity="0.22" stroke="#9E7B3B" stroke-width="3.8"/>
+    <circle cx="414" cy="370" r="14" fill="#FFFDF9" fill-opacity="0.22" stroke="#9E7B3B" stroke-width="3.8"/>
+    <line x1="396" y1="368" x2="400" y2="368" stroke="#9E7B3B" stroke-width="3.5"/>
+  </g>
+</svg>

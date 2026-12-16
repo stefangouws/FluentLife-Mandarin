@@ -1,0 +1,19 @@
+<svg width="160" height="150" viewBox="0 0 160 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left ear -->
+  <path d="M36 58 L30 14 L70 40 Z" fill="#D58238"/>
+  <path d="M40 52 L37 24 L62 42 Z" fill="#F2B8A2"/>
+  <!-- Right ear (with signature notch!) -->
+  <path d="M96 38 L128 14 L132 34 L124 40 L132 48 L124 64 Z" fill="#D58238"/>
+  <path d="M102 42 L123 24 L122 56 Z" fill="#F2B8A2"/>
+  <!-- Round chubby tabby head -->
+  <path d="M26 78 Q28 36 80 34 Q134 36 138 78 Q138 124 82 128 Q26 126 26 78 Z" fill="#E39648"/>
+  <!-- Forehead M-stripes -->
+  <path d="M68 40 L74 58 M82 38 L82 60 M96 40 L90 58" stroke="#B66325" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Cream muzzle -->
+  <ellipse cx="86" cy="106" rx="28" ry="18" fill="#F6ECDD"/>
+  <!-- Pink nose & smile -->
+  <path d="M79 95 L93 95 L86 104 Z" fill="#D97C74"/>
+  <path d="M74 110 Q80 116 86 108 Q92 116 98 110" stroke="#5A3928" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <!-- Whiskers -->
+  <path d="M48 100 L16 96 M48 108 L14 110 M120 100 L150 96 M120 108 L152 110" stroke="#FFF9F0" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="340" height="340" viewBox="0 0 340 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M168 340 L122 204 L74 148 Q58 128 74 110 Q90 94 114 114 L138 136 L112 68 Q106 46 126 40 Q146 36 158 60 L176 108 L174 44 Q174 22 196 22 Q216 24 218 50 L218 106 L232 54 Q238 36 258 42 Q274 48 268 74 L254 134 L274 96 Q284 82 298 92 Q310 104 294 146 L262 216 L296 340 Z" fill="#E3AD7A"/>
+  <path d="M126 196 L176 184 L218 202 L262 216 L284 340 L174 340 Z" fill="#D19562" opacity="0.65"/>
+  <rect x="132" y="128" width="24" height="5" rx="2.5" fill="#B87D4E" opacity="0.7"/>
+  <rect x="176" y="120" width="26" height="5" rx="2.5" fill="#B87D4E" opacity="0.7"/>
+  <rect x="220" y="128" width="24" height="5" rx="2.5" fill="#B87D4E" opacity="0.7"/>
+  <path d="M150 244 Q216 224 278 248 L286 274 Q218 250 156 270 Z" fill="#4BA37C"/>
+  <path d="M160 250 Q216 234 268 254" stroke="#9EE0BE" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M148 272 Q220 248 292 276 L316 340 L166 340 Z" fill="#8C363B"/>
+  <circle cx="204" cy="304" r="9" fill="#E8B968" opacity="0.7"/>
+  <circle cx="256" cy="316" r="8" fill="#E8B968" opacity="0.7"/>
+</svg>

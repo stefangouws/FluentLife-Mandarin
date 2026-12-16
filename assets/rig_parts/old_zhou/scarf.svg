@@ -1,0 +1,8 @@
+<svg width="170" height="220" viewBox="0 0 170 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-308, -235)">
+    <path d="M366 294 L414 302 L424 426 L372 422 Z" fill="#60272E"/>
+    <path d="M332 268 Q392 246 446 266 L456 306 Q394 328 328 308 Z" fill="#78313A"/>
+    <path d="M336 276 Q392 258 442 274 L446 292 Q392 310 334 294 Z" fill="#884951"/>
+    <path d="M372 422 L374 442 M386 423 L388 444 M400 424 L402 444 M414 425 L416 442" stroke="#60272E" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

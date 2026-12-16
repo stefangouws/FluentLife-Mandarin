@@ -1,0 +1,13 @@
+<svg width="150" height="260" viewBox="0 0 150 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-178, -274)">
+    <!-- Strap -->
+    <path d="M286 288 L254 396 L268 400 L300 292 Z" fill="#D4C7AE"/>
+    <!-- Textbooks peeking out -->
+    <rect x="210" y="366" width="38" height="58" rx="4" transform="rotate(-8 210 366)" fill="#52707E"/>
+    <rect x="242" y="372" width="36" height="54" rx="4" transform="rotate(5 242 372)" fill="#B87648"/>
+    <!-- Canvas Tote Body -->
+    <path d="M196 404 L300 400 L292 518 L206 522 Z" fill="#E8DFCA"/>
+    <path d="M206 500 L294 496 L292 518 L206 522 Z" fill="#D1C4AB"/>
+    <rect x="234" y="468" width="26" height="16" rx="2" fill="#D5C8B0"/>
+  </g>
+</svg>

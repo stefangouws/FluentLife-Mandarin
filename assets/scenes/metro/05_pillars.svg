@@ -1,0 +1,47 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g>
+      <rect x="638" y="132" width="114" height="698" fill="#CFC7B6"/>
+      <rect x="730" y="132" width="22" height="698" fill="#B8AF9E"/>
+      <!-- Chengdu Metro Signature Blue Trim Bands (Mezzanine & Platform Base) -->
+      <rect x="638" y="384" width="114" height="14" fill="#2A75B8"/>
+      <rect x="638" y="402" width="114" height="6" fill="#63B4E8"/>
+      <rect x="638" y="764" width="114" height="14" fill="#2A75B8"/>
+      <rect x="638" y="782" width="114" height="6" fill="#63B4E8"/>
+      <!-- Subtle Embossed Autumn Ginkgo Leaf Motifs -->
+      <path d="M670 290 L654 272 Q670 260 686 272 Z" fill="#B5AB9A" opacity="0.55"/><path d="M704 336 L688 318 Q704 306 720 318 Z" fill="#B5AB9A" opacity="0.55"/><path d="M682 452 L666 434 Q682 422 698 434 Z" fill="#B5AB9A" opacity="0.55"/>
+      <path d="M674 560 L658 542 Q674 530 690 542 Z" fill="#B5AB9A" opacity="0.55"/><path d="M706 610 L690 592 Q706 580 722 592 Z" fill="#B5AB9A" opacity="0.55"/>
+      <!-- Base Kickplate -->
+      <rect x="636" y="814" width="118" height="18" fill="#7D7870"/>
+    </g>
+  <g>
+      <rect x="1350" y="132" width="114" height="698" fill="#CFC7B6"/>
+      <rect x="1442" y="132" width="22" height="698" fill="#B8AF9E"/>
+      <!-- Chengdu Metro Signature Blue Trim Bands (Mezzanine & Platform Base) -->
+      <rect x="1350" y="384" width="114" height="14" fill="#2A75B8"/>
+      <rect x="1350" y="402" width="114" height="6" fill="#63B4E8"/>
+      <rect x="1350" y="764" width="114" height="14" fill="#2A75B8"/>
+      <rect x="1350" y="782" width="114" height="6" fill="#63B4E8"/>
+      <!-- Subtle Embossed Autumn Ginkgo Leaf Motifs -->
+      <path d="M1382 290 L1366 272 Q1382 260 1398 272 Z" fill="#B5AB9A" opacity="0.55"/><path d="M1416 336 L1400 318 Q1416 306 1432 318 Z" fill="#B5AB9A" opacity="0.55"/><path d="M1394 452 L1378 434 Q1394 422 1410 434 Z" fill="#B5AB9A" opacity="0.55"/>
+      <path d="M1386 560 L1370 542 Q1386 530 1402 542 Z" fill="#B5AB9A" opacity="0.55"/><path d="M1418 610 L1402 592 Q1418 580 1434 592 Z" fill="#B5AB9A" opacity="0.55"/>
+      <!-- Base Kickplate -->
+      <rect x="1348" y="814" width="118" height="18" fill="#7D7870"/>
+    </g>
+
+  <!-- Left Pillar Accessories: Red Alarm Call Point + Dual Recycling Bins -->
+  <rect x="676" y="646" width="22" height="30" rx="3" fill="#C44236"/>
+  <rect x="644" y="778" width="34" height="58" rx="3" fill="#9BA69E" stroke="#5A635E" stroke-width="2.5"/>
+  <rect x="684" y="778" width="34" height="58" rx="3" fill="#7D96A8" stroke="#4D5F6E" stroke-width="2.5"/>
+
+  <!-- Right Pillar Accessories: Cute Chengdu Panda Metro Courtesy Poster + Red Fire Cabinet! -->
+  <rect x="1384" y="628" width="68" height="96" rx="3" fill="#F2EDE2" stroke="#7D868E" stroke-width="3"/>
+  <!-- Stylized Geometric Panda on Poster (Header text "文明乘车" rendered in Godot code!) -->
+  <circle cx="1418" cy="680" r="16" fill="#FFFFFF" stroke="#1E2024" stroke-width="2.5"/>
+  <circle cx="1405" cy="666" r="5.5" fill="#1E2024"/><circle cx="1431" cy="666" r="5.5" fill="#1E2024"/>
+  <ellipse cx="1412" cy="679" rx="3.5" ry="5" fill="#1E2024"/><ellipse cx="1424" cy="679" rx="3.5" ry="5" fill="#1E2024"/>
+  <ellipse cx="1418" cy="706" rx="14" ry="12" fill="#1E2024"/>
+  <ellipse cx="1418" cy="706" rx="8" ry="8" fill="#FFFFFF"/>
+  <!-- Red Fire Equipment Box at Base of Right Pillar -->
+  <rect x="1402" y="768" width="44" height="64" rx="3" fill="#C44236" stroke="#7A241C" stroke-width="3"/>
+  <rect x="1414" y="782" width="20" height="12" fill="#F2EDE2" opacity="0.8"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Half Divider Wall Separating Dining & Kitchenette -->
+  <rect x="1084" y="644" width="56" height="148" fill="#A89A87"/>
+  <rect x="1080" y="636" width="64" height="12" fill="#7D5236"/>
+  <!-- Cream Tile Backsplash -->
+  <rect x="1138" y="544" width="210" height="128" fill="#B5AFA0"/>
+  <g><rect x="1140" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1164" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1188" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1212" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1236" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1260" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1284" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1308" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1332" y="546" width="22" height="20" fill="#DDD7C8"/><rect x="1140" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1164" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1188" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1212" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1236" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1260" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1284" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1308" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1332" y="568" width="22" height="20" fill="#DDD7C8"/><rect x="1140" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1164" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1188" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1212" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1236" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1260" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1284" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1308" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1332" y="590" width="22" height="20" fill="#DDD7C8"/><rect x="1140" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1164" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1188" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1212" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1236" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1260" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1284" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1308" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1332" y="612" width="22" height="20" fill="#DDD7C8"/><rect x="1140" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1164" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1188" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1212" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1236" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1260" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1284" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1308" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1332" y="634" width="22" height="20" fill="#DDD7C8"/><rect x="1140" y="656" width="22" height="20" fill="#DDD7C8"/><rect x="1164" y="656" width="22" height="20" fill="#DDD7C8"/><rect x="1188" y="656" width="22" height="20" fill="#DDD7C8"/><rect x="1212" y="656" width="22" height="20" fill="#DDD7C8"/><rect x="1236" y="656" width="22" height="20" fill="#DDD7C8"/><rect x="1260" y="656" width="22" height="20" fill="#DDD7C8"/><rect x="1284" y="656" width="22" height="20" fill="#DDD7C8"/><rect x="1308" y="656" width="22" height="20" fill="#DDD7C8"/><rect x="1332" y="656" width="22" height="20" fill="#DDD7C8"/></g>
+  <!-- Extractor Fan + Kitchen Window -->
+  <rect x="1238" y="424" width="44" height="44" rx="4" fill="#9E9A90"/>
+  <circle cx="1260" cy="446" r="16" fill="#595E63"/>
+  <polygon points="1328,420 1372,404 1372,620 1328,608" fill="#929DA3" stroke="#685A4E" stroke-width="8"/>
+  <!-- Hanging Wok / Pan & Utensils on Rail -->
+  <rect x="1186" y="528" width="96" height="6" fill="#464A4F"/>
+  <circle cx="1202" cy="582" r="24" fill="#2A2D30"/>
+  <rect x="1198" y="534" width="8" height="26" fill="#2A2D30"/>
+  <rect x="1236" y="534" width="6" height="42" fill="#787E85"/>
+  <rect x="1256" y="534" width="6" height="40" fill="#787E85"/>
+  <!-- Countertop, 2-Burner Gas Stove, Wok & Rice Cooker -->
+  <rect x="1138" y="656" width="254" height="104" fill="#A69780"/>
+  <rect x="1134" y="652" width="262" height="12" fill="#8C857A"/>
+  <!-- Gas Stove -->
+  <rect x="1142" y="646" width="104" height="24" fill="#5A636E"/>
+  <path d="M1182 640 Q1210 660 1238 640 Z" fill="#262A2E"/>
+  <!-- White Rice Cooker (Interactive in Godot!) -->
+  <rect x="1254" y="622" width="40" height="32" rx="6" fill="#F2EDE4"/>
+  <rect x="1254" y="618" width="40" height="8" rx="3" fill="#D4CDC0"/>
+  <circle cx="1274" cy="640" r="4" fill="#34C759"/>
+  <!-- Dish Rack & Sink -->
+  <rect x="1298" y="618" width="42" height="36" fill="#B5C4C9" opacity="0.75"/>
+  <circle cx="1312" cy="628" r="11" fill="#F5F2EB"/>
+  <circle cx="1326" cy="628" r="11" fill="#F5F2EB"/>
+  <!-- Lower Kitchenette Cabinets -->
+  <rect x="1144" y="676" width="96" height="78" fill="#8C7B63"/>
+  <rect x="1254" y="676" width="68" height="94" fill="#8C6B4E"/>
+  <rect x="1326" y="676" width="58" height="102" fill="#7D5E44"/>
+  <!-- Rolling Spice Cart & Trash Bin -->
+  <rect x="1136" y="716" width="38" height="78" fill="#4E7385"/>
+  <rect x="1348" y="732" width="44" height="62" rx="4" fill="#636B73"/>
+  <!-- Beaded Curtain Doorway -->
+  <rect x="1406" y="446" width="66" height="328" fill="#4A362B"/>
+  <g><line x1="1414" y1="454" x2="1414" y2="582" stroke="#9E734E" stroke-width="3" stroke-dasharray="5 5"/><line x1="1423" y1="454" x2="1423" y2="562" stroke="#9E734E" stroke-width="3" stroke-dasharray="5 5"/><line x1="1432" y1="454" x2="1432" y2="582" stroke="#9E734E" stroke-width="3" stroke-dasharray="5 5"/><line x1="1441" y1="454" x2="1441" y2="562" stroke="#9E734E" stroke-width="3" stroke-dasharray="5 5"/><line x1="1450" y1="454" x2="1450" y2="582" stroke="#9E734E" stroke-width="3" stroke-dasharray="5 5"/><line x1="1459" y1="454" x2="1459" y2="562" stroke="#9E734E" stroke-width="3" stroke-dasharray="5 5"/></g>
+</svg>

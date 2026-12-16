@@ -1,0 +1,42 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="balcSky" x1="0" y1="340" x2="0" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B748B"/>
+      <stop offset="50%" stop-color="#E6A672"/>
+      <stop offset="100%" stop-color="#FDE1A4"/>
+    </linearGradient>
+  </defs>
+  <!-- Golden Dusk Outside Balcony -->
+  <polygon points="0,336 298,396 298,748 0,836" fill="url(#balcSky)"/>
+  <!-- Distant Chengdu Apartment Silhouettes -->
+  <rect x="12" y="454" width="90" height="210" fill="#B58470" opacity="0.65"/>
+  <rect x="118" y="492" width="84" height="180" fill="#A47669" opacity="0.60"/>
+  <rect x="210" y="468" width="76" height="190" fill="#BA8B74" opacity="0.60"/>
+  <!-- Hanging Laundry T-Shirts -->
+  <line x1="12" y1="478" x2="180" y2="508" stroke="#4A423C" stroke-width="3"/>
+  <polygon points="10,498 56,504 54,578 8,572" fill="#8C9EAE"/>
+  <polygon points="62,508 102,514 98,582 60,576" fill="#C9735B"/>
+  <!-- Outdoor AC Unit Mounted High Right on Balcony -->
+  <rect x="176" y="410" width="98" height="72" rx="4" fill="#DCD7CE"/>
+  <circle cx="212" cy="446" r="24" fill="#9FA5AB"/>
+  <circle cx="212" cy="446" r="10" fill="#636B73"/>
+  <rect x="246" y="422" width="20" height="46" fill="#B8B3AA"/>
+  <!-- Security Metal Grille (防盗网) -->
+  <g><line x1="18" y1="362" x2="18" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="42" y1="362" x2="42" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="66" y1="362" x2="66" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="90" y1="362" x2="90" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="114" y1="362" x2="114" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="138" y1="362" x2="138" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="162" y1="362" x2="162" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="186" y1="362" x2="186" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="210" y1="362" x2="210" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="234" y1="362" x2="234" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="258" y1="362" x2="258" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="282" y1="362" x2="282" y2="626" stroke="#4D545C" stroke-width="4"/><line x1="8" y1="420" x2="298" y2="442" stroke="#4D545C" stroke-width="4"/><line x1="8" y1="488" x2="298" y2="510" stroke="#4D545C" stroke-width="4"/><line x1="8" y1="558" x2="298" y2="580" stroke="#4D545C" stroke-width="4"/></g>
+  <!-- Balcony Sliding Glass Door Frame -->
+  <polygon points="0,328 302,390 302,756 0,840" stroke="#5A636E" stroke-width="14"/>
+  <line x1="108" y1="350" x2="108" y2="808" stroke="#5A636E" stroke-width="12"/>
+  <line x1="0" y1="620" x2="302" y2="634" stroke="#5A636E" stroke-width="10"/>
+  <!-- Potted Balcony Plants -->
+  <polygon points="14,724 50,724 44,774 20,774" fill="#A86245"/>
+  <polygon points="22,724 34,672 44,724" fill="#5D8748"/>
+  <polygon points="56,720 92,720 86,770 62,770" fill="#9C593D"/>
+  <polygon points="64,720 76,668 86,720" fill="#6C9654"/>
+  <!-- Warm Ochre Curtain Drawn to Right of Balcony -->
+  <polygon points="286,386 344,394 338,742 292,742" fill="#B8894B"/>
+  <polygon points="318,390 344,394 338,742 320,742" fill="#9A6F39"/>
+  <!-- Red Chinese Knot Hanging Ornament -->
+  <line x1="392" y1="348" x2="392" y2="412" stroke="#B83228" stroke-width="4"/>
+  <polygon points="392,412 414,436 392,460 370,436" fill="#C9382E"/>
+  <line x1="392" y1="460" x2="392" y2="512" stroke="#C9382E" stroke-width="6"/>
+</svg>

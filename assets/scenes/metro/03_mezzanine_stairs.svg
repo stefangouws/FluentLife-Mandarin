@@ -1,0 +1,56 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mezzanine Glass Safety Balustrade & Stainless Handrail -->
+  <rect x="210" y="416" width="1710" height="50" fill="#B8D4DE" fill-opacity="0.28"/>
+  <rect x="210" y="412" width="1710" height="7" fill="#9BA6AE"/>
+  <rect x="250" y="416" width="6" height="50" fill="#7D878F"/><rect x="360" y="416" width="6" height="50" fill="#7D878F"/><rect x="470" y="416" width="6" height="50" fill="#7D878F"/><rect x="580" y="416" width="6" height="50" fill="#7D878F"/><rect x="690" y="416" width="6" height="50" fill="#7D878F"/><rect x="800" y="416" width="6" height="50" fill="#7D878F"/><rect x="910" y="416" width="6" height="50" fill="#7D878F"/><rect x="1020" y="416" width="6" height="50" fill="#7D878F"/><rect x="1130" y="416" width="6" height="50" fill="#7D878F"/><rect x="1240" y="416" width="6" height="50" fill="#7D878F"/><rect x="1350" y="416" width="6" height="50" fill="#7D878F"/><rect x="1460" y="416" width="6" height="50" fill="#7D878F"/><rect x="1570" y="416" width="6" height="50" fill="#7D878F"/><rect x="1680" y="416" width="6" height="50" fill="#7D878F"/><rect x="1790" y="416" width="6" height="50" fill="#7D878F"/><rect x="1900" y="416" width="6" height="50" fill="#7D878F"/>
+
+  <!-- Mezzanine Back Wall: Large Chengdu Metro Route Map Board (Zero baked text!) -->
+  <rect x="1014" y="346" width="142" height="96" rx="4" fill="#3B4752"/>
+  <rect x="1020" y="362" width="130" height="74" fill="#EAE6DC"/>
+  <!-- Stylized Chengdu Metro Ring & Intersecting Lines -->
+  <circle cx="1085" cy="399" r="22" stroke="#D9533F" stroke-width="3.5" fill="none"/>
+  <line x1="1032" y1="399" x2="1138" y2="399" stroke="#2A75B8" stroke-width="3.5"/>
+  <line x1="1085" y1="368" x2="1085" y2="430" stroke="#489E56" stroke-width="3.5"/>
+  <line x1="1044" y1="374" x2="1126" y2="424" stroke="#E8A236" stroke-width="3"/>
+
+  <!-- Mezzanine Fire Extinguisher Box & Left Recycling Bins -->
+  <rect x="942" y="380" width="32" height="52" rx="2" fill="#B84236" stroke="#E8DFD1" stroke-width="2"/>
+  <rect x="372" y="422" width="24" height="40" rx="2" fill="#63879E"/>
+  <rect x="400" y="422" width="24" height="40" rx="2" fill="#7D9676"/>
+
+  <!-- Mezzanine Automatic Ticket Turnstile Gates (Right Side) -->
+  <g>
+    <rect x="1256" y="406" width="20" height="58" rx="3" fill="#7D868E"/>
+    <rect x="1286" y="406" width="20" height="58" rx="3" fill="#7D868E"/>
+    <rect x="1316" y="406" width="20" height="58" rx="3" fill="#7D868E"/>
+    <rect x="1346" y="406" width="20" height="58" rx="3" fill="#7D868E"/>
+    <circle cx="1266" cy="414" r="3.5" fill="#46D47A"/><circle cx="1296" cy="414" r="3.5" fill="#46D47A"/><circle cx="1326" cy="414" r="3.5" fill="#46D47A"/>
+  </g>
+
+  <!-- Overhead Hanging Wayfinding Sign Box (Left Mezzanine: "← 站台 PLATFORM | 出口 A, B →" in Godot code!) -->
+  <line x1="128" y1="176" x2="128" y2="280" stroke="#2D3238" stroke-width="5"/>
+  <line x1="296" y1="176" x2="296" y2="298" stroke="#2D3238" stroke-width="5"/>
+  <polygon points="86,276 322,302 322,354 86,326" fill="#23282E" stroke="#5A636C" stroke-width="3"/>
+
+  <!-- Far-Left Descending Concrete Staircase (Connects to Street Level!) -->
+  <g><rect x="0" y="472" width="86" height="10" fill="#CFC7B8"/><rect x="0" y="482" width="86" height="8" fill="#9E9688"/><rect x="0" y="490" width="102" height="10" fill="#CFC7B8"/><rect x="0" y="500" width="102" height="8" fill="#9E9688"/><rect x="0" y="508" width="118" height="10" fill="#CFC7B8"/><rect x="0" y="518" width="118" height="8" fill="#9E9688"/><rect x="0" y="526" width="134" height="10" fill="#CFC7B8"/><rect x="0" y="536" width="134" height="8" fill="#9E9688"/><rect x="0" y="544" width="150" height="10" fill="#CFC7B8"/><rect x="0" y="554" width="150" height="8" fill="#9E9688"/><rect x="0" y="562" width="166" height="10" fill="#CFC7B8"/><rect x="0" y="572" width="166" height="8" fill="#9E9688"/><rect x="0" y="580" width="182" height="10" fill="#CFC7B8"/><rect x="0" y="590" width="182" height="8" fill="#9E9688"/><rect x="0" y="598" width="198" height="10" fill="#CFC7B8"/><rect x="0" y="608" width="198" height="8" fill="#9E9688"/><rect x="0" y="616" width="214" height="10" fill="#CFC7B8"/><rect x="0" y="626" width="214" height="8" fill="#9E9688"/><rect x="0" y="634" width="230" height="10" fill="#CFC7B8"/><rect x="0" y="644" width="230" height="8" fill="#9E9688"/><rect x="0" y="652" width="246" height="10" fill="#CFC7B8"/><rect x="0" y="662" width="246" height="8" fill="#9E9688"/><rect x="0" y="670" width="262" height="10" fill="#CFC7B8"/><rect x="0" y="680" width="262" height="8" fill="#9E9688"/><rect x="0" y="688" width="278" height="10" fill="#CFC7B8"/><rect x="0" y="698" width="278" height="8" fill="#9E9688"/><rect x="0" y="706" width="294" height="10" fill="#CFC7B8"/><rect x="0" y="716" width="294" height="8" fill="#9E9688"/><rect x="0" y="724" width="310" height="10" fill="#CFC7B8"/><rect x="0" y="734" width="310" height="8" fill="#9E9688"/><rect x="0" y="742" width="326" height="10" fill="#CFC7B8"/><rect x="0" y="752" width="326" height="8" fill="#9E9688"/><rect x="0" y="760" width="342" height="10" fill="#CFC7B8"/><rect x="0" y="770" width="342" height="8" fill="#9E9688"/><rect x="0" y="778" width="358" height="10" fill="#CFC7B8"/><rect x="0" y="788" width="358" height="8" fill="#9E9688"/></g>
+  <!-- Brushed Steel Stair Handrail -->
+  <path d="M18 544 L170 742 L170 798" stroke="#7A848C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <line x1="48" y1="582" x2="48" y2="660" stroke="#7A848C" stroke-width="6"/>
+  <line x1="108" y1="660" x2="108" y2="736" stroke="#7A848C" stroke-width="6"/>
+
+  <!-- Diagonal Sleek Stainless Steel Escalator Descending to Lower Platform! -->
+  <g>
+    <!-- Far Balustrade Wall -->
+    <polygon points="172,418 228,418 486,742 522,742 522,796 422,796 172,474" fill="#636C75"/>
+    <!-- Dark Moving Escalator Treads -->
+    <polygon points="174,438 228,438 456,748 400,748" fill="#3B4148"/>
+    <line x1="176.0" y1="442.0" x2="230.0" y2="442.0" stroke="#2B3036" stroke-width="6"/><line x1="176.0" y1="447.0" x2="230.0" y2="447.0" stroke="#4E555E" stroke-width="2"/><line x1="188.4" y1="459.1" x2="242.4" y2="459.1" stroke="#2B3036" stroke-width="6"/><line x1="188.4" y1="464.1" x2="242.4" y2="464.1" stroke="#4E555E" stroke-width="2"/><line x1="200.9" y1="476.2" x2="254.9" y2="476.2" stroke="#2B3036" stroke-width="6"/><line x1="200.9" y1="481.2" x2="254.9" y2="481.2" stroke="#4E555E" stroke-width="2"/><line x1="213.3" y1="493.3" x2="267.3" y2="493.3" stroke="#2B3036" stroke-width="6"/><line x1="213.3" y1="498.3" x2="267.3" y2="498.3" stroke="#4E555E" stroke-width="2"/><line x1="225.8" y1="510.4" x2="279.8" y2="510.4" stroke="#2B3036" stroke-width="6"/><line x1="225.8" y1="515.4" x2="279.8" y2="515.4" stroke="#4E555E" stroke-width="2"/><line x1="238.2" y1="527.6" x2="292.2" y2="527.6" stroke="#2B3036" stroke-width="6"/><line x1="238.2" y1="532.6" x2="292.2" y2="532.6" stroke="#4E555E" stroke-width="2"/><line x1="250.7" y1="544.7" x2="304.7" y2="544.7" stroke="#2B3036" stroke-width="6"/><line x1="250.7" y1="549.7" x2="304.7" y2="549.7" stroke="#4E555E" stroke-width="2"/><line x1="263.1" y1="561.8" x2="317.1" y2="561.8" stroke="#2B3036" stroke-width="6"/><line x1="263.1" y1="566.8" x2="317.1" y2="566.8" stroke="#4E555E" stroke-width="2"/><line x1="275.6" y1="578.9" x2="329.6" y2="578.9" stroke="#2B3036" stroke-width="6"/><line x1="275.6" y1="583.9" x2="329.6" y2="583.9" stroke="#4E555E" stroke-width="2"/><line x1="288.0" y1="596.0" x2="342.0" y2="596.0" stroke="#2B3036" stroke-width="6"/><line x1="288.0" y1="601.0" x2="342.0" y2="601.0" stroke="#4E555E" stroke-width="2"/><line x1="300.4" y1="613.1" x2="354.4" y2="613.1" stroke="#2B3036" stroke-width="6"/><line x1="300.4" y1="618.1" x2="354.4" y2="618.1" stroke="#4E555E" stroke-width="2"/><line x1="312.9" y1="630.2" x2="366.9" y2="630.2" stroke="#2B3036" stroke-width="6"/><line x1="312.9" y1="635.2" x2="366.9" y2="635.2" stroke="#4E555E" stroke-width="2"/><line x1="325.3" y1="647.3" x2="379.3" y2="647.3" stroke="#2B3036" stroke-width="6"/><line x1="325.3" y1="652.3" x2="379.3" y2="652.3" stroke="#4E555E" stroke-width="2"/><line x1="337.8" y1="664.4" x2="391.8" y2="664.4" stroke="#2B3036" stroke-width="6"/><line x1="337.8" y1="669.4" x2="391.8" y2="669.4" stroke="#4E555E" stroke-width="2"/><line x1="350.2" y1="681.6" x2="404.2" y2="681.6" stroke="#2B3036" stroke-width="6"/><line x1="350.2" y1="686.6" x2="404.2" y2="686.6" stroke="#4E555E" stroke-width="2"/><line x1="362.7" y1="698.7" x2="416.7" y2="698.7" stroke="#2B3036" stroke-width="6"/><line x1="362.7" y1="703.7" x2="416.7" y2="703.7" stroke="#4E555E" stroke-width="2"/><line x1="375.1" y1="715.8" x2="429.1" y2="715.8" stroke="#2B3036" stroke-width="6"/><line x1="375.1" y1="720.8" x2="429.1" y2="720.8" stroke="#4E555E" stroke-width="2"/><line x1="387.6" y1="732.9" x2="441.6" y2="732.9" stroke="#2B3036" stroke-width="6"/><line x1="387.6" y1="737.9" x2="441.6" y2="737.9" stroke="#4E555E" stroke-width="2"/><line x1="400.0" y1="750.0" x2="454.0" y2="750.0" stroke="#2B3036" stroke-width="6"/><line x1="400.0" y1="755.0" x2="454.0" y2="755.0" stroke="#4E555E" stroke-width="2"/>
+    <!-- Near Stainless Balustrade Side Panel -->
+    <polygon points="60,418 114,418 378,744 438,744 438,798 332,798 60,468" fill="#8C959E" stroke="#4D545C" stroke-width="4"/>
+    <polygon points="74,442 108,442 368,766 426,766 426,784 342,784 74,458" fill="#737C85"/>
+    <!-- Iconic Black Rubber Moving Handrails -->
+    <path d="M56 426 Q86 404 118 424 L382 746 L436 746 Q452 764 438 784" stroke="#1E2226" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M172 426 Q202 404 234 424 L488 746 L520 746 Q534 764 520 784" stroke="#1E2226" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

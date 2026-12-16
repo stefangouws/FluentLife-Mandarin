@@ -1,0 +1,12 @@
+<svg width="130" height="58" viewBox="0 0 130 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-376, -150)">
+    <!-- Temple Arm to Ear -->
+    <line x1="364" y1="172" x2="394" y2="174" stroke="#1C1A19" stroke-width="5" stroke-linecap="round"/>
+    <!-- Left Rectangular Frame -->
+    <rect x="394" y="160" width="44" height="36" rx="7" fill="#FFFDF9" fill-opacity="0.16" stroke="#1C1A19" stroke-width="6"/>
+    <!-- Bridge -->
+    <line x1="438" y1="173" x2="452" y2="173" stroke="#1C1A19" stroke-width="5.5"/>
+    <!-- Right Rectangular Frame -->
+    <rect x="452" y="160" width="38" height="36" rx="7" fill="#FFFDF9" fill-opacity="0.16" stroke="#1C1A19" stroke-width="6"/>
+  </g>
+</svg>

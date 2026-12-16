@@ -1,0 +1,25 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="ledPool" cx="50%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#F2FFF9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F2FFF9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trainBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFF2BA" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFF2BA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8CC5E3" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8CC5E3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Cool Fluorescent Light Cones from Ceiling -->
+  <ellipse cx="360" cy="240" rx="220" ry="170" fill="url(#ledPool)"/>
+  <ellipse cx="920" cy="240" rx="260" ry="190" fill="url(#ledPool)"/>
+  <ellipse cx="1500" cy="240" rx="220" ry="170" fill="url(#ledPool)"/>
+  <!-- Arriving Metro Train Headlight Glow Sweeping Across Platform -->
+  <polygon points="1010,694 1280,664 1280,740 1010,710" fill="url(#trainBeam)"/>
+  <!-- Soft Cyan Monitor Glow -->
+  <ellipse cx="468" cy="340" rx="88" ry="64" fill="url(#screenGlow)"/>
+  <ellipse cx="1436" cy="576" rx="88" ry="64" fill="url(#screenGlow)"/>
+</svg>

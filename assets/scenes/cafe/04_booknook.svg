@@ -1,0 +1,52 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tall Wooden Bookshelf + Blank Sign Header ("BOOK EXCHANGE / 借阅角" in Godot code) -->
+  <rect x="1600" y="492" width="174" height="354" fill="#70492E"/>
+  <rect x="1608" y="502" width="158" height="186" fill="#472D1C"/>
+  <rect x="1608" y="548" width="158" height="8" fill="#7D5236"/>
+  <rect x="1608" y="614" width="158" height="8" fill="#7D5236"/>
+  <rect x="1608" y="680" width="158" height="10" fill="#7D5236"/>
+  <g><rect x="1612" y="504" width="12" height="44" fill="#8C584C"/><rect x="1626" y="497" width="17" height="51" fill="#42536B"/><rect x="1645" y="504" width="12" height="44" fill="#C97D4C"/><rect x="1659" y="497" width="17" height="51" fill="#6E5673"/><rect x="1678" y="504" width="12" height="44" fill="#B85242"/><rect x="1692" y="497" width="17" height="51" fill="#476C7A"/><rect x="1711" y="504" width="12" height="44" fill="#D9A44E"/><rect x="1725" y="497" width="17" height="51" fill="#5A7D56"/><rect x="1744" y="504" width="12" height="44" fill="#8C584C"/><rect x="1612" y="570" width="12" height="44" fill="#C97D4C"/><rect x="1626" y="563" width="17" height="51" fill="#6E5673"/><rect x="1645" y="570" width="12" height="44" fill="#B85242"/><rect x="1659" y="563" width="17" height="51" fill="#476C7A"/><rect x="1678" y="570" width="12" height="44" fill="#D9A44E"/><rect x="1692" y="563" width="17" height="51" fill="#5A7D56"/><rect x="1711" y="570" width="12" height="44" fill="#8C584C"/><rect x="1725" y="563" width="17" height="51" fill="#42536B"/><rect x="1744" y="570" width="12" height="44" fill="#C97D4C"/><rect x="1612" y="636" width="12" height="44" fill="#B85242"/><rect x="1626" y="629" width="17" height="51" fill="#476C7A"/><rect x="1645" y="636" width="12" height="44" fill="#D9A44E"/><rect x="1659" y="629" width="17" height="51" fill="#5A7D56"/><rect x="1678" y="636" width="12" height="44" fill="#8C584C"/><rect x="1692" y="629" width="17" height="51" fill="#42536B"/><rect x="1711" y="636" width="12" height="44" fill="#C97D4C"/><rect x="1725" y="629" width="17" height="51" fill="#6E5673"/><rect x="1744" y="636" width="12" height="44" fill="#B85242"/></g>
+  <!-- Lower Cupboard Doors -->
+  <rect x="1612" y="698" width="72" height="138" fill="#8C5D3B"/>
+  <rect x="1690" y="698" width="72" height="138" fill="#8C5D3B"/>
+  <circle cx="1674" cy="768" r="4" fill="#D9B472"/>
+  <circle cx="1700" cy="768" r="4" fill="#D9B472"/>
+  <!-- Blank Cream Plaque Header Above Bookshelf -->
+  <rect x="1632" y="454" width="108" height="40" rx="4" fill="#EFE4CE" stroke="#5A3924" stroke-width="4"/>
+
+  <!-- Cluttered Cork Bulletin Board (Blank pinned notes, no baked text) -->
+  <rect x="1798" y="534" width="122" height="162" fill="#8A5A3A"/>
+  <rect x="1808" y="544" width="112" height="142" fill="#BA8E62"/>
+  <rect x="1818" y="556" width="38" height="48" fill="#F4EAD5"/>
+  <circle cx="1837" cy="560" r="3.5" fill="#C94638"/>
+  <rect x="1866" y="564" width="38" height="42" fill="#E8D389"/>
+  <circle cx="1885" cy="568" r="3.5" fill="#46758C"/>
+  <rect x="1826" y="618" width="44" height="46" fill="#F2DFD3"/>
+  <circle cx="1848" cy="622" r="3.5" fill="#C94638"/>
+  <rect x="1878" y="622" width="34" height="44" fill="#D4E2D4"/>
+  <circle cx="1895" cy="626" r="3.5" fill="#D99441"/>
+
+  <!-- Study Bar Counter & Stools -->
+  <polygon points="1736,722 1920,740 1920,758 1736,738" fill="#A67145"/>
+  <rect x="1876" y="704" width="22" height="22" rx="3" fill="#F2EDE6"/>
+  <rect x="1786" y="698" width="18" height="24" rx="2" fill="#5D847B"/>
+  <!-- Bar Stool 1 & 2 -->
+  <ellipse cx="1760" cy="788" rx="32" ry="10" fill="#B57E4E"/>
+  <line x1="1742" y1="794" x2="1734" y2="884" stroke="#6E462B" stroke-width="7"/>
+  <line x1="1778" y1="794" x2="1786" y2="884" stroke="#6E462B" stroke-width="7"/>
+  <line x1="1738" y1="846" x2="1782" y2="846" stroke="#6E462B" stroke-width="5"/>
+  <ellipse cx="1846" cy="808" rx="34" ry="11" fill="#B57E4E"/>
+  <line x1="1826" y1="814" x2="1816" y2="914" stroke="#6E462B" stroke-width="8"/>
+  <line x1="1866" y1="814" x2="1876" y2="914" stroke="#6E462B" stroke-width="8"/>
+  <line x1="1822" y1="872" x2="1870" y2="872" stroke="#6E462B" stroke-width="5"/>
+
+  <!-- Structural Dark Wood Support Post (Separating Counter & Book Nook) -->
+  <rect x="1558" y="256" width="44" height="642" fill="#573623"/>
+  <rect x="1558" y="256" width="12" height="642" fill="#6E462E"/>
+  <!-- Cute Panda Stickers on Post -->
+  <circle cx="1580" cy="542" r="14" fill="#F2EDE2"/>
+  <circle cx="1570" cy="530" r="5" fill="#1E2024"/>
+  <circle cx="1590" cy="530" r="5" fill="#1E2024"/>
+  <circle cx="1575" cy="541" r="3" fill="#1E2024"/>
+  <circle cx="1585" cy="541" r="3" fill="#1E2024"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark Subway Track Tunnel Backdrop Behind PSD Glass -->
+  <rect x="340" y="590" width="1140" height="142" fill="#1C2229"/>
+
+  <!-- Sleek Blue-and-White Chengdu Metro Train Pulling In from the Left! -->
+  <g>
+    <!-- Carriage Body -->
+    <path d="M350 600 L972 600 Q1004 602 1018 666 L1022 726 L350 726 Z" fill="#E6EEF2"/>
+    <!-- Signature Chengdu Metro Blue Ribbon Stripe -->
+    <rect x="350" y="684" width="668" height="18" fill="#2A75B8"/>
+    <rect x="350" y="706" width="670" height="10" fill="#63B4E8"/>
+    <!-- Dark Tinted Train Windows & Interior Glow -->
+    <rect x="386" y="616" width="94" height="54" rx="6" fill="#2F3B47"/>
+    <rect x="520" y="616" width="94" height="54" rx="6" fill="#2F3B47"/>
+    <rect x="654" y="616" width="94" height="54" rx="6" fill="#2F3B47"/>
+    <rect x="788" y="616" width="94" height="54" rx="6" fill="#2F3B47"/>
+    <rect x="394" y="622" width="78" height="22" rx="3" fill="#B8D4E3" opacity="0.28"/>
+    <rect x="528" y="622" width="78" height="22" rx="3" fill="#B8D4E3" opacity="0.28"/>
+    <rect x="662" y="622" width="78" height="22" rx="3" fill="#B8D4E3" opacity="0.28"/>
+    <rect x="796" y="622" width="78" height="22" rx="3" fill="#B8D4E3" opacity="0.28"/>
+    <!-- Aerodynamic Train Nose Windshield & Glowing Warm Headlights! -->
+    <path d="M962 608 L992 612 L1006 664 L966 668 Z" fill="#1E2833"/>
+    <ellipse cx="1002" cy="702" rx="14" ry="8" fill="#FFF2BA"/>
+    <circle cx="1002" cy="702" r="24" fill="#FFE696" opacity="0.32"/>
+  </g>
+
+  <!-- Platform Screen Door White Header Fascia (Station Names Rendered in Godot Code!) -->
+  <rect x="348" y="544" width="1126" height="48" fill="#F2EFE8"/>
+  <rect x="348" y="584" width="1126" height="9" fill="#2A75B8"/>
+  <!-- Tiny Route Line Dots Along Header -->
+  <circle cx="524" cy="574" r="3" fill="#2A75B8"/><circle cx="536" cy="574" r="3" fill="#2A75B8"/><circle cx="548" cy="574" r="3" fill="#2A75B8"/><circle cx="560" cy="574" r="3" fill="#2A75B8"/><circle cx="572" cy="574" r="3" fill="#2A75B8"/><circle cx="584" cy="574" r="3" fill="#2A75B8"/><circle cx="596" cy="574" r="3" fill="#2A75B8"/><circle cx="608" cy="574" r="3" fill="#2A75B8"/><circle cx="620" cy="574" r="3" fill="#2A75B8"/>
+  <circle cx="796" cy="574" r="3" fill="#2A75B8"/><circle cx="808" cy="574" r="3" fill="#2A75B8"/><circle cx="820" cy="574" r="3" fill="#2A75B8"/><circle cx="832" cy="574" r="3" fill="#2A75B8"/><circle cx="844" cy="574" r="3" fill="#2A75B8"/><circle cx="856" cy="574" r="3" fill="#2A75B8"/><circle cx="868" cy="574" r="3" fill="#2A75B8"/><circle cx="880" cy="574" r="3" fill="#2A75B8"/><circle cx="892" cy="574" r="3" fill="#2A75B8"/><circle cx="904" cy="574" r="3" fill="#2A75B8"/><circle cx="916" cy="574" r="3" fill="#2A75B8"/><circle cx="928" cy="574" r="3" fill="#2A75B8"/><circle cx="940" cy="574" r="3" fill="#2A75B8"/>
+  <circle cx="1092" cy="574" r="3" fill="#2A75B8"/><circle cx="1104" cy="574" r="3" fill="#2A75B8"/><circle cx="1116" cy="574" r="3" fill="#2A75B8"/><circle cx="1128" cy="574" r="3" fill="#2A75B8"/><circle cx="1140" cy="574" r="3" fill="#2A75B8"/><circle cx="1152" cy="574" r="3" fill="#2A75B8"/><circle cx="1164" cy="574" r="3" fill="#2A75B8"/><circle cx="1176" cy="574" r="3" fill="#2A75B8"/><circle cx="1188" cy="574" r="3" fill="#2A75B8"/><circle cx="1200" cy="574" r="3" fill="#2A75B8"/><circle cx="1212" cy="574" r="3" fill="#2A75B8"/><circle cx="1224" cy="574" r="3" fill="#2A75B8"/><circle cx="1236" cy="574" r="3" fill="#2A75B8"/>
+
+  <!-- Full-Height Platform Screen Doors (PSDs) -->
+  <g><rect x="366" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="423" y1="592" x2="423" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="374,598 406,598 384,726 374,726" fill="#E6F2F7" opacity="0.10"/><rect x="488" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="545" y1="592" x2="545" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="496,598 528,598 506,726 496,726" fill="#E6F2F7" opacity="0.10"/><rect x="610" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="667" y1="592" x2="667" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="618,598 650,598 628,726 618,726" fill="#E6F2F7" opacity="0.10"/><rect x="732" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="789" y1="592" x2="789" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="740,598 772,598 750,726 740,726" fill="#E6F2F7" opacity="0.10"/><rect x="854" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="911" y1="592" x2="911" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="862,598 894,598 872,726 862,726" fill="#E6F2F7" opacity="0.10"/><rect x="976" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="1033" y1="592" x2="1033" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="984,598 1016,598 994,726 984,726" fill="#E6F2F7" opacity="0.10"/><rect x="1098" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="1155" y1="592" x2="1155" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="1106,598 1138,598 1116,726 1106,726" fill="#E6F2F7" opacity="0.10"/><rect x="1220" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="1277" y1="592" x2="1277" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="1228,598 1260,598 1238,726 1228,726" fill="#E6F2F7" opacity="0.10"/><rect x="1342" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="1399" y1="592" x2="1399" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="1350,598 1382,598 1360,726 1350,726" fill="#E6F2F7" opacity="0.10"/></g>
+  <rect x="348" y="728" width="1126" height="8" fill="#464E54"/>
+</svg>

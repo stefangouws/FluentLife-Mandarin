@@ -1,0 +1,22 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# Archives & Model Weights (>25 MB)
+*.zip
+*.gguf
+*.bin
+*.onnx
+*.safetensors
+
+# Web / Node Build Artifacts
+node_modules/
+dist/
+
+# Godot 4 Cache, Builds & Unrelated Tooling
+.godot/
+build/
+trellis-mac/
+*.log

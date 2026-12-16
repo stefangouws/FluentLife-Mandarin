@@ -1,0 +1,38 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aptLampCone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6A3" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FFE6A3" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sunShaft" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#FFCF86" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFCF86" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Golden Twilight Sunbeams from Balcony & Bedroom Window -->
+  <polygon points="0,350 300,400 540,780 120,820" fill="url(#sunShaft)"/>
+  <polygon points="1710,412 1812,412 1740,760 1560,740" fill="url(#sunShaft)"/>
+
+  <!-- Living Room Pendant -->
+  <line x1="468" y1="318" x2="468" y2="394" stroke="#362C26" stroke-width="3.5"/>
+  <polygon points="434,412 502,412 600,660 336,660" fill="url(#aptLampCone)"/>
+  <path d="M432 412 Q468 380 504 412 Z" fill="#9E6E46"/>
+  <ellipse cx="468" cy="412" rx="28" ry="7" fill="#FFEAA8"/>
+
+  <!-- Dining Room Pendant -->
+  <line x1="912" y1="318" x2="912" y2="434" stroke="#362C26" stroke-width="3.5"/>
+  <polygon points="880,450 944,450 1044,700 780,700" fill="url(#aptLampCone)"/>
+  <path d="M878 450 Q912 420 946 450 Z" fill="#8C5D3B"/>
+  <ellipse cx="912" cy="450" rx="26" ry="7" fill="#FFEAA8"/>
+
+  <!-- Kitchenette Industrial Pendant -->
+  <line x1="1238" y1="318" x2="1238" y2="418" stroke="#362C26" stroke-width="3.5"/>
+  <polygon points="1208,434 1268,434 1344,650 1132,650" fill="url(#aptLampCone)"/>
+  <path d="M1208 434 Q1238 408 1268 434 Z" fill="#465A54"/>
+  <ellipse cx="1238" cy="434" rx="22" ry="6" fill="#FFF0BD"/>
+
+  <!-- Bedroom Cloth Pendant -->
+  <line x1="1614" y1="318" x2="1614" y2="386" stroke="#362C26" stroke-width="3.5"/>
+  <polygon points="1584,418 1644,418 1720,660 1508,660" fill="url(#aptLampCone)"/>
+  <polygon points="1592,384 1636,384 1646,422 1582,422" fill="#B59876"/>
+</svg>

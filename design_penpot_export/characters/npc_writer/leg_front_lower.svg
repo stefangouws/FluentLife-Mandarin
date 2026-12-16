@@ -1,0 +1,9 @@
+<svg width="160" height="260" viewBox="0 0 160 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M30 18 Q56 4 82 18 L80 164 L32 164 Z" fill="#1C2736"/>
+  <path d="M38 164 L74 164 L74 208 L38 208 Z" fill="#F0BC82"/>
+  <path d="M38 164 L74 164 L74 176 L38 176 Z" fill="#D99A62"/>
+  <!-- Black Flat Shoe -->
+  <path d="M32 204 L76 204 L118 220 L142 228 Q148 238 140 246 L30 246 Z" fill="#1F2024"/>
+  <path d="M74 206 L106 218 L92 226 L68 214 Z" fill="#F0BC82"/>
+  <path d="M28 242 L144 242 L144 250 L28 250 Z" fill="#2E3036"/>
+</svg>

@@ -1,0 +1,61 @@
+<svg width="768" height="1024" viewBox="0 0 768 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="00_Shadow"><ellipse cx="384" cy="952" rx="132" ry="22" fill="#1C1410" opacity="0.16"/></g><g id="01_Back_Arm"><g transform="translate(396, 280)"><path d="M20 18 Q44 4 68 18 L66 138 Q44 152 22 138 Z" fill="#8E4B28"/>
+  <path d="M22 114 L66 114 L65 138 Q44 148 23 138 Z" fill="#773F21"/></g><g transform="translate(396, 402)"><path d="M22 16 Q44 4 66 16 L64 114 L24 114 Z" fill="#8E4B28"/>
+  <path d="M20 96 L68 96 L66 122 L22 122 Z" fill="#6E3A1F"/>
+  <path d="M28 122 L62 122 L68 158 Q66 172 58 172 L54 154 L48 190 Q38 194 30 186 L20 162 L24 138 Z" fill="#D3A274"/>
+  <path d="M48 134 L64 156 L58 172 L50 154 Z" fill="#B18861"/></g></g><g id="01b_Back_Prop" transform="translate(187, 254)"><g transform="translate(-178, -274)">
+    <!-- Guitar Neck & Headstock sticking up -->
+    <path d="M294 276 L316 284 L298 354 L276 346 Z" fill="#5A3A24"/>
+    <path d="M298 274 L320 282 L314 298 L292 290 Z" fill="#3D2618"/>
+    <!-- Acoustic Guitar Body -->
+    <path d="M242 350 Q282 342 308 378 Q318 418 300 462 Q284 516 232 518 Q186 512 184 460 Q186 422 204 404 Q194 366 242 350 Z" fill="#9E6234"/>
+    <path d="M246 360 Q280 354 298 386 Q306 422 290 460 Q276 504 234 506 Q198 500 198 456 Q200 424 214 408 Q206 374 246 360 Z" fill="#DEC08A"/>
+    <circle cx="250" cy="436" r="18" fill="#422818"/>
+    <rect x="228" y="468" width="42" height="10" rx="3" fill="#4D2E1B"/>
+  </g></g><g id="02_Back_Leg"><g transform="translate(314, 522)"><path d="M18 26 Q54 4 90 26 L82 188 Q54 204 26 188 Z" fill="#283948"/></g><g transform="translate(312, 692)"><path d="M28 18 Q56 4 84 18 L82 156 L30 156 Z" fill="#283948"/>
+  <path d="M24 144 L88 144 L88 168 L24 168 Z" fill="#5B6873"/>
+  <path d="M36 168 L76 168 L76 206 L36 206 Z" fill="#D3A274"/>
+  <path d="M32 202 L76 202 L114 218 L140 226 L138 240 L30 242 Z" fill="#63605A"/>
+  <path d="M28 240 L146 238 L146 248 L28 250 Z" fill="#E8E1D6"/></g></g><g id="03_Front_Leg"><g transform="translate(342, 522)"><path d="M16 26 Q54 4 92 26 L84 188 Q54 204 24 188 Z" fill="#33485B"/>
+  <path d="M48 20 L62 20 L58 194 L46 194 Z" fill="#4F6171" opacity="0.55"/></g><g transform="translate(340, 692)"><path d="M28 18 Q56 4 84 18 L82 156 L30 156 Z" fill="#33485B"/>
+  <path d="M50 14 L62 14 L60 156 L48 156 Z" fill="#4F6171" opacity="0.45"/>
+  <path d="M24 144 L88 144 L88 168 L24 168 Z" fill="#637382"/>
+  <path d="M36 168 L76 168 L76 206 L36 206 Z" fill="#F0B984"/>
+  <path d="M32 202 L76 202 L114 218 L140 226 L138 240 L30 242 Z" fill="#76736C"/>
+  <path d="M28 240 L146 238 L146 248 L28 250 Z" fill="#E8E1D6"/></g></g><g id="04_Torso" transform="translate(259, 250)"><g transform="translate(-250, -270)">
+    <path d="M308 288 L434 294 L466 352 L462 566 L442 586 L310 584 L268 552 L286 356 Z" fill="#B25E33"/>
+    <path d="M420 302 L456 322 L464 566 L434 576 L424 430 Z" fill="#8E4B28"/>
+    <path d="M362 292 L428 296 L424 574 L360 574 Z" fill="#636260"/>
+    <path d="M436 296 L456 308 L314 556 L294 544 Z" fill="#9E825C"/>
+    <path d="M442 300 L450 305 L308 552 L300 547 Z" fill="#7D6444"/>
+    <path d="M370 278 L416 282 Q394 304 370 278 Z" fill="#F0B984"/>
+  </g></g><g id="06_Head_Hair_Face"><g transform="translate(285, 28)"><g transform="translate(-276, -42)">
+    <path d="M316 118 L358 78 L434 78 L476 116 L474 178 L340 198 L314 166 Z" fill="#231E1C"/>
+    <path d="M376 226 L416 236 L418 266 L374 260 Z" fill="#CE9F71"/>
+    <path d="M368 112 L450 106 L478 148 L476 216 Q460 250 430 254 L392 248 L366 214 Z" fill="#F0B984"/>
+    <path d="M358 164 L340 166 Q336 184 344 198 L362 204 L368 190 Z" fill="#E6B17E"/>
+    <path d="M348 176 L357 180 L355 194 L346 190 Z" fill="#CE9F71"/>
+    <path d="M454 176 L467 197 L454 205 Z" fill="#CE9F71"/>
+    <path d="M396 186 L412 194 L404 202 L392 192 Z" fill="#E59A6C" opacity="0.32"/>
+    <path d="M404 156 Q420 148 436 154 L434 158 Q420 153 406 160 Z" fill="#231E1C"/>
+    <path d="M458 155 Q469 150 477 154 L475 158 Q468 155 458 158 Z" fill="#231E1C"/>
+    <path d="M312 112 L344 78 L374 64 L416 76 L452 68 L484 106 L474 134 L452 114 L430 132 L408 114 L382 134 L364 166 L338 156 Z" fill="#2D2724"/>
+    <path d="M348 92 L404 76 L444 86 L412 106 L358 108 Z" fill="#524D4B"/>
+    <path d="M314 114 Q324 52 402 48 Q466 48 482 106 L318 122 Z" fill="#43413F"/>
+    <path d="M312 104 L484 94 L486 118 L314 128 Z" fill="#32302E"/>
+    <path d="M350 102 L352 124 M390 100 L392 122 M430 98 L432 120 M464 96 L466 118" stroke="#4D4A47" stroke-width="3"/>
+  </g></g><g transform="translate(394, 141)"><g transform="translate(-385, -155)">
+    <path d="M398 176 Q418 162 436 175 Q434 190 418 190 Q404 190 398 176 Z" fill="#FFFDF9"/>
+    <circle cx="420" cy="177" r="7.5" fill="#241914"/>
+    <circle cx="423" cy="174" r="2.6" fill="#FFFDF9"/>
+    <path d="M397 176 Q418 161 437 175" stroke="#241914" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M456 176 Q468 163 479 175 Q477 189 468 189 Q459 189 456 176 Z" fill="#FFFDF9"/>
+    <circle cx="469" cy="177" r="6.8" fill="#241914"/>
+    <circle cx="471" cy="174" r="2.3" fill="#FFFDF9"/>
+    <path d="M455 176 Q468 162 480 175" stroke="#241914" stroke-width="3.2" stroke-linecap="round"/>
+  </g></g><g transform="translate(428, 196)"><path d="M10 10 Q22 17 34 10" stroke="#A65A3A" stroke-width="4" stroke-linecap="round"/></g></g><g id="07_Front_Arm"><g transform="translate(280, 270)"><path d="M20 18 Q44 4 68 18 L66 138 Q44 152 22 138 Z" fill="#B25E33"/>
+  <path d="M22 114 L66 114 L65 138 Q44 148 23 138 Z" fill="#954E2A"/></g><g transform="translate(280, 392)"><path d="M22 16 Q44 4 66 16 L64 114 L24 114 Z" fill="#B25E33"/>
+  <path d="M20 96 L68 96 L66 122 L22 122 Z" fill="#8A4927"/>
+  <path d="M28 122 L62 122 L68 158 Q66 172 58 172 L54 154 L48 190 Q38 194 30 186 L20 162 L24 138 Z" fill="#F0B984"/>
+  <path d="M48 134 L64 156 L58 172 L50 154 Z" fill="#C99B6E"/></g></g>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="260" height="170" viewBox="0 0 260 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Back legs -->
+  <path d="M52 104 L76 104 L72 152 Q62 160 50 156 L48 144 Z" fill="#BC6D2C"/>
+  <path d="M168 102 L192 102 L190 152 Q180 160 166 156 L166 144 Z" fill="#BC6D2C"/>
+  <!-- Chubby ginger tabby torso -->
+  <path d="M44 74 Q54 34 114 34 Q182 32 210 66 Q226 96 204 120 Q168 134 102 132 Q46 128 44 74 Z" fill="#DE8E42"/>
+  <!-- Tabby stripes -->
+  <path d="M88 36 Q96 66 86 96" stroke="#B66325" stroke-width="11" stroke-linecap="round"/>
+  <path d="M116 34 Q124 68 114 102" stroke="#B66325" stroke-width="12" stroke-linecap="round"/>
+  <path d="M144 35 Q150 68 140 98" stroke="#B66325" stroke-width="11" stroke-linecap="round"/>
+  <path d="M172 42 Q176 68 166 94" stroke="#B66325" stroke-width="10" stroke-linecap="round"/>
+  <!-- Fluffy cream chest patch -->
+  <path d="M168 58 Q210 62 214 96 Q206 124 172 126 Q156 106 168 58 Z" fill="#F5EBDC"/>
+  <!-- Front & hind foreground legs with white paws -->
+  <path d="M68 98 L96 98 L92 154 Q80 164 66 158 Z" fill="#DE8E42"/>
+  <path d="M66 144 L94 144 L92 158 Q78 164 66 158 Z" fill="#F5EBDC"/>
+  <path d="M180 96 L208 96 L206 154 Q194 164 180 158 Z" fill="#DE8E42"/>
+  <path d="M180 144 L208 144 L206 158 Q192 164 180 158 Z" fill="#F5EBDC"/>
+</svg>

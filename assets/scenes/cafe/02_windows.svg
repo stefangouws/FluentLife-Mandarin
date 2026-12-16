@@ -1,0 +1,96 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cafeDuskGlass" x1="0" y1="320" x2="0" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B4D70"/>
+      <stop offset="48%" stop-color="#9A727B"/>
+      <stop offset="100%" stop-color="#D99B6B"/>
+    </linearGradient>
+  </defs>
+  <!-- Far-Left Angled Lattice Window -->
+  <g transform="skewY(10) translate(0, -25)">
+    <rect x="8" y="300" width="250" height="420" fill="url(#cafeDuskGlass)"/>
+  <rect x="8" y="476.4" width="250" height="243.6" fill="#4E4257" opacity="0.55"/>
+  <polygon points="8,493.2 138.0,451.2 138.0,493.2" fill="#352B3B" opacity="0.7"/>
+  <polygon points="145.5,510.0 258,459.6 258,518.4" fill="#352B3B" opacity="0.65"/>
+  <rect x="48.0" y="543.6" width="30.0" height="75.6" fill="#E8A45A" opacity="0.45"/>
+  <rect x="178.0" y="535.2" width="35.0" height="84.0" fill="#E8A45A" opacity="0.40"/>
+  <circle cx="103.0" cy="526.8" r="11" fill="#F25B36" opacity="0.65"/>
+  <circle cx="218.0" cy="501.6" r="10" fill="#F25B36" opacity="0.60"/>
+  <rect x="8" y="300" width="250" height="420" stroke="#4E3122" stroke-width="14"/>
+  <line x1="133.0" y1="300" x2="133.0" y2="720" stroke="#4E3122" stroke-width="10"/>
+  <line x1="8" y1="510.0" x2="258" y2="510.0" stroke="#4E3122" stroke-width="10"/>
+  <rect x="22.0" y="314.0" width="97.0" height="182.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="38.0" y="330.0" width="65.0" height="150.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="70.5" y1="314.0" x2="70.5" y2="330.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="70.5" y1="480.0" x2="70.5" y2="496.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="22.0" y1="405.0" x2="38.0" y2="405.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="103.0" y1="405.0" x2="119.0" y2="405.0" stroke="#68432E" stroke-width="4"/>
+  <rect x="22.0" y="524.0" width="97.0" height="182.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="38.0" y="540.0" width="65.0" height="150.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="70.5" y1="524.0" x2="70.5" y2="540.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="70.5" y1="690.0" x2="70.5" y2="706.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="22.0" y1="615.0" x2="38.0" y2="615.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="103.0" y1="615.0" x2="119.0" y2="615.0" stroke="#68432E" stroke-width="4"/>
+  <rect x="147.0" y="314.0" width="97.0" height="182.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="163.0" y="330.0" width="65.0" height="150.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="195.5" y1="314.0" x2="195.5" y2="330.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="195.5" y1="480.0" x2="195.5" y2="496.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="147.0" y1="405.0" x2="163.0" y2="405.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="228.0" y1="405.0" x2="244.0" y2="405.0" stroke="#68432E" stroke-width="4"/>
+  <rect x="147.0" y="524.0" width="97.0" height="182.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="163.0" y="540.0" width="65.0" height="150.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="195.5" y1="524.0" x2="195.5" y2="540.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="195.5" y1="690.0" x2="195.5" y2="706.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="147.0" y1="615.0" x2="163.0" y2="615.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="228.0" y1="615.0" x2="244.0" y2="615.0" stroke="#68432E" stroke-width="4"/>
+  </g>
+  <!-- Center-Left Grand 3-Panel Sichuan Lattice Window -->
+  <rect x="584" y="386" width="344" height="326" fill="url(#cafeDuskGlass)"/>
+  <rect x="584" y="522.9" width="344" height="189.1" fill="#4E4257" opacity="0.55"/>
+  <polygon points="584,536.0 762.9,503.4 762.9,536.0" fill="#352B3B" opacity="0.7"/>
+  <polygon points="773.2,549.0 928,509.9 928,555.5" fill="#352B3B" opacity="0.65"/>
+  <rect x="639.0" y="575.1" width="41.3" height="58.7" fill="#E8A45A" opacity="0.45"/>
+  <rect x="817.9" y="568.6" width="48.2" height="65.2" fill="#E8A45A" opacity="0.40"/>
+  <circle cx="714.7" cy="562.0" r="11" fill="#F25B36" opacity="0.65"/>
+  <circle cx="873.0" cy="542.5" r="10" fill="#F25B36" opacity="0.60"/>
+  <rect x="584" y="386" width="344" height="326" stroke="#4E3122" stroke-width="14"/>
+  <line x1="698.7" y1="386" x2="698.7" y2="712" stroke="#4E3122" stroke-width="10"/>
+  <line x1="813.3" y1="386" x2="813.3" y2="712" stroke="#4E3122" stroke-width="10"/>
+  <line x1="584" y1="549.0" x2="928" y2="549.0" stroke="#4E3122" stroke-width="10"/>
+  <rect x="598.0" y="400.0" width="86.7" height="135.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="614.0" y="416.0" width="54.7" height="103.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="641.3" y1="400.0" x2="641.3" y2="416.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="641.3" y1="519.0" x2="641.3" y2="535.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="598.0" y1="467.5" x2="614.0" y2="467.5" stroke="#68432E" stroke-width="4"/>
+  <line x1="668.7" y1="467.5" x2="684.7" y2="467.5" stroke="#68432E" stroke-width="4"/>
+  <rect x="598.0" y="563.0" width="86.7" height="135.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="614.0" y="579.0" width="54.7" height="103.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="641.3" y1="563.0" x2="641.3" y2="579.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="641.3" y1="682.0" x2="641.3" y2="698.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="598.0" y1="630.5" x2="614.0" y2="630.5" stroke="#68432E" stroke-width="4"/>
+  <line x1="668.7" y1="630.5" x2="684.7" y2="630.5" stroke="#68432E" stroke-width="4"/>
+  <rect x="712.7" y="400.0" width="86.7" height="135.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="728.7" y="416.0" width="54.7" height="103.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="756.0" y1="400.0" x2="756.0" y2="416.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="756.0" y1="519.0" x2="756.0" y2="535.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="712.7" y1="467.5" x2="728.7" y2="467.5" stroke="#68432E" stroke-width="4"/>
+  <line x1="783.3" y1="467.5" x2="799.3" y2="467.5" stroke="#68432E" stroke-width="4"/>
+  <rect x="712.7" y="563.0" width="86.7" height="135.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="728.7" y="579.0" width="54.7" height="103.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="756.0" y1="563.0" x2="756.0" y2="579.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="756.0" y1="682.0" x2="756.0" y2="698.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="712.7" y1="630.5" x2="728.7" y2="630.5" stroke="#68432E" stroke-width="4"/>
+  <line x1="783.3" y1="630.5" x2="799.3" y2="630.5" stroke="#68432E" stroke-width="4"/>
+  <rect x="827.3" y="400.0" width="86.7" height="135.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="843.3" y="416.0" width="54.7" height="103.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="870.7" y1="400.0" x2="870.7" y2="416.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="870.7" y1="519.0" x2="870.7" y2="535.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="827.3" y1="467.5" x2="843.3" y2="467.5" stroke="#68432E" stroke-width="4"/>
+  <line x1="898.0" y1="467.5" x2="914.0" y2="467.5" stroke="#68432E" stroke-width="4"/>
+  <rect x="827.3" y="563.0" width="86.7" height="135.0" stroke="#68432E" stroke-width="5"/>
+  <rect x="843.3" y="579.0" width="54.7" height="103.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="870.7" y1="563.0" x2="870.7" y2="579.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="870.7" y1="682.0" x2="870.7" y2="698.0" stroke="#68432E" stroke-width="4"/>
+  <line x1="827.3" y1="630.5" x2="843.3" y2="630.5" stroke="#68432E" stroke-width="4"/>
+  <line x1="898.0" y1="630.5" x2="914.0" y2="630.5" stroke="#68432E" stroke-width="4"/>
+</svg>

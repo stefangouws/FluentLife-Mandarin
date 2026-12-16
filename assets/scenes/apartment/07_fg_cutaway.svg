@@ -1,0 +1,10 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Foreground Cross-Section Cutaway Dividing Wall & Doorframe (renders in front of Player!) -->
+  <rect x="1480" y="248" width="30" height="600" fill="#0B0B0D"/>
+  <!-- Top & Bottom Cross-Section Cutaway Framing Bars -->
+  <rect x="0" y="0" width="1920" height="250" fill="#0B0B0D"/>
+  <rect x="0" y="844" width="1920" height="236" fill="#0B0B0D"/>
+  <!-- Ceiling Structural Cutout Notches -->
+  <rect x="606" y="246" width="46" height="58" fill="#0B0B0D"/>
+  <rect x="1126" y="246" width="32" height="84" fill="#0B0B0D"/>
+</svg>

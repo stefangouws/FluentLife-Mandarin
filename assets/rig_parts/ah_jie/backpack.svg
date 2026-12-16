@@ -1,0 +1,12 @@
+<svg width="150" height="260" viewBox="0 0 150 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-178, -274)">
+    <!-- Guitar Neck & Headstock sticking up -->
+    <path d="M294 276 L316 284 L298 354 L276 346 Z" fill="#5A3A24"/>
+    <path d="M298 274 L320 282 L314 298 L292 290 Z" fill="#3D2618"/>
+    <!-- Acoustic Guitar Body -->
+    <path d="M242 350 Q282 342 308 378 Q318 418 300 462 Q284 516 232 518 Q186 512 184 460 Q186 422 204 404 Q194 366 242 350 Z" fill="#9E6234"/>
+    <path d="M246 360 Q280 354 298 386 Q306 422 290 460 Q276 504 234 506 Q198 500 198 456 Q200 424 214 408 Q206 374 246 360 Z" fill="#DEC08A"/>
+    <circle cx="250" cy="436" r="18" fill="#422818"/>
+    <rect x="228" y="468" width="42" height="10" rx="3" fill="#4D2E1B"/>
+  </g>
+</svg>

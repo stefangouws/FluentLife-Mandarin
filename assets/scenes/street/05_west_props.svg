@@ -1,0 +1,84 @@
+<svg width="3200" height="900" viewBox="0 0 3200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Continuous Sidewalk, Curb & Asphalt Road (Matches 05_mid_props.svg pixel-for-pixel!) -->
+  <rect x="0" y="790" width="3200" height="54" fill="#8E8D93"/>
+  <rect x="0" y="838" width="3200" height="10" fill="#A9AAB2"/>
+  <rect x="0" y="848" width="3200" height="52" fill="#41444D"/>
+  <line x1="80" y1="790" x2="58" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="220" y1="790" x2="198" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="360" y1="790" x2="338" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="500" y1="790" x2="478" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="640" y1="790" x2="618" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="780" y1="790" x2="758" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="920" y1="790" x2="898" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="1060" y1="790" x2="1038" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="1200" y1="790" x2="1178" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="1340" y1="790" x2="1318" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="1480" y1="790" x2="1458" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="1620" y1="790" x2="1598" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="1760" y1="790" x2="1738" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="1900" y1="790" x2="1878" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="2040" y1="790" x2="2018" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="2180" y1="790" x2="2158" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="2320" y1="790" x2="2298" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="2460" y1="790" x2="2438" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="2600" y1="790" x2="2578" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="2740" y1="790" x2="2718" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="2880" y1="790" x2="2858" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="3020" y1="790" x2="2998" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/><line x1="3160" y1="790" x2="3138" y2="838" stroke="#7A7A82" stroke-width="2" opacity="0.65"/>
+  <rect x="130" y="852" width="72" height="14" rx="2" fill="#2A2D34"/>
+  <rect x="1320" y="852" width="72" height="14" rx="2" fill="#2A2D34"/>
+  <rect x="2050" y="852" width="72" height="14" rx="2" fill="#2A2D34"/>
+
+  <!-- Towering Golden Autumn Ginkgo Trees (Riverside Square + Tea Park!) -->
+  <polygon points="59.6,818 106.0,818 97.4,470.2 69.4,470.2" fill="#462F22"/>
+    <path d="M81.6 506.8 L-23.4 365.3 M86.4 494.6 L201.1 350.6" stroke="#462F22" stroke-width="13.4" stroke-linecap="round"/>
+    <polygon points="-96.6,406.8 -50.2,297.0 54.7,243.3 179.2,265.2 269.4,370.2 240.2,462.9 103.5,448.2 -30.7,467.8" fill="#B86F16"/>
+    <polygon points="-77.0,372.6 -20.9,260.4 98.6,218.9 223.1,284.8 257.2,387.2 162.1,431.2 27.9,428.7" fill="#D9911E"/>
+    <polygon points="-47.8,331.1 18.1,223.8 127.9,209.1 203.6,294.5 147.4,377.5 32.8,384.8" fill="#EBB630"/>
+    <polygon points="13.2,282.3 69.4,199.4 149.9,231.1 179.2,301.8 98.6,331.1 25.4,323.8" fill="#F7D65E"/>
+  <polygon points="240.4,806 277.6,806 270.8,501.8 248.2,501.8" fill="#462F22"/>
+    <path d="M258.0 531.2 L173.8 417.5 M262.0 521.4 L354.1 405.8" stroke="#462F22" stroke-width="10.8" stroke-linecap="round"/>
+    <polygon points="115.0,450.8 152.2,362.6 236.5,319.5 336.4,337.2 409.0,421.4 385.4,495.9 275.7,484.2 167.9,499.8" fill="#B86F16"/>
+    <polygon points="130.6,423.4 175.7,333.2 271.8,299.9 371.7,352.8 399.2,435.2 322.7,470.4 214.9,468.5" fill="#D9911E"/>
+    <polygon points="154.2,390.1 207.1,303.8 295.3,292.1 356.0,360.7 311.0,427.3 218.8,433.2" fill="#EBB630"/>
+    <polygon points="203.2,350.9 248.2,284.2 312.9,309.7 336.4,366.6 271.8,390.1 213.0,384.2" fill="#F7D65E"/>
+  <polygon points="1841.0,818 1888.5,818 1879.8,458.5 1851.0,458.5" fill="#462F22"/>
+    <path d="M1863.5 496.0 L1756.0 351.0 M1868.5 483.5 L1986.0 336.0" stroke="#462F22" stroke-width="13.8" stroke-linecap="round"/>
+    <polygon points="1681.0,393.5 1728.5,281.0 1836.0,226.0 1963.5,248.5 2056.0,356.0 2026.0,451.0 1886.0,436.0 1748.5,456.0" fill="#B86F16"/>
+    <polygon points="1701.0,358.5 1758.5,243.5 1881.0,201.0 2008.5,268.5 2043.5,373.5 1946.0,418.5 1808.5,416.0" fill="#D9911E"/>
+    <polygon points="1731.0,316.0 1798.5,206.0 1911.0,191.0 1988.5,278.5 1931.0,363.5 1813.5,371.0" fill="#EBB630"/>
+    <polygon points="1793.5,266.0 1851.0,181.0 1933.5,213.5 1963.5,286.0 1881.0,316.0 1806.0,308.5" fill="#F7D65E"/>
+  <polygon points="2130.4,802 2163.8,802 2157.7,536.8 2137.4,536.8" fill="#462F22"/>
+    <path d="M2146.2 563.2 L2070.6 461.1 M2149.8 554.4 L2232.5 450.6" stroke="#462F22" stroke-width="9.7" stroke-linecap="round"/>
+    <polygon points="2017.8,491.0 2051.2,411.8 2126.9,373.1 2216.6,389.0 2281.8,464.6 2260.6,531.5 2162.1,521.0 2065.3,535.0" fill="#B86F16"/>
+    <polygon points="2031.8,466.4 2072.3,385.4 2158.6,355.5 2248.3,403.0 2273.0,477.0 2204.3,508.6 2107.5,506.9" fill="#D9911E"/>
+    <polygon points="2053.0,436.5 2100.5,359.0 2179.7,348.5 2234.2,410.1 2193.8,469.9 2111.0,475.2" fill="#EBB630"/>
+    <polygon points="2097.0,401.3 2137.4,341.4 2195.5,364.3 2216.6,415.4 2158.6,436.5 2105.8,431.2" fill="#F7D65E"/>
+
+  <!-- Warm Streetlamp by Riverside Canal Square -->
+  <rect x="442" y="456" width="10" height="340" fill="#3D424C"/>
+  <circle cx="447" cy="456" r="24" fill="#FFE6A3" opacity="0.28"/>
+  <ellipse cx="447" cy="456" rx="14" ry="8" fill="#FFF4C2"/>
+
+  <!-- Parked Bikes, Scooters, Potted Bamboo & Chalkboard Easels -->
+  <circle cx="478" cy="788" r="26" stroke="#282C34" stroke-width="5"/>
+    <circle cx="546" cy="788" r="26" stroke="#282C34" stroke-width="5"/>
+    <path d="M478 788 L506 754 L536 754 L510 788 Z M546 788 L530 736 L540 734" stroke="#EB8242" stroke-width="5.5" stroke-linejoin="round" fill="none"/>
+    <rect x="520" y="732" width="20" height="14" rx="2" fill="#3B424D"/>
+  <circle cx="1576" cy="788" r="26" stroke="#282C34" stroke-width="5"/>
+    <circle cx="1508" cy="788" r="26" stroke="#282C34" stroke-width="5"/>
+    <path d="M1576 788 L1548 754 L1518 754 L1544 788 Z M1508 788 L1524 736 L1514 734" stroke="#EB8242" stroke-width="5.5" stroke-linejoin="round" fill="none"/>
+    <rect x="1514" y="732" width="20" height="14" rx="2" fill="#3B424D"/>
+  <g>
+      <circle cx="1750" cy="804" r="18" fill="#23272F"/>
+      <circle cx="1826" cy="804" r="18" fill="#23272F"/>
+      <path d="M1734 796 L1762 756 L1816 756 L1836 796 L1746 804 Z" fill="#B8B1A2"/>
+      <rect x="1754" y="720" width="12" height="44" fill="#323842"/>
+      <circle cx="1758" cy="722" r="8" fill="#FFF2B8"/>
+    </g>
+  <g>
+      <circle cx="2728" cy="808" r="18" fill="#23272F"/>
+      <circle cx="2652" cy="808" r="18" fill="#23272F"/>
+      <path d="M2744 800 L2716 760 L2662 760 L2642 800 L2732 808 Z" fill="#3C424D"/>
+      <rect x="2712" y="724" width="12" height="44" fill="#323842"/>
+      <circle cx="2720" cy="726" r="8" fill="#FFF2B8"/>
+    </g>
+  <circle cx="3174" cy="790" r="26" stroke="#282C34" stroke-width="5"/>
+    <circle cx="3106" cy="790" r="26" stroke="#282C34" stroke-width="5"/>
+    <path d="M3174 790 L3146 756 L3116 756 L3142 790 Z M3106 790 L3122 738 L3112 736" stroke="#EB8242" stroke-width="5.5" stroke-linejoin="round" fill="none"/>
+    <rect x="3112" y="734" width="20" height="14" rx="2" fill="#3B424D"/>
+  <polygon points="2334,766 2386,766 2378,814 2342,814" fill="#8A6144"/>
+    <path d="M2348 766 L2338 610 M2358 766 L2356 588 M2368 766 L2376 620" stroke="#598244" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="2340,674 2308,656 2332,682" fill="#6F9D52"/>
+    <polygon points="2338,632 2306,616 2334,642" fill="#82B360"/>
+    <polygon points="2356,646 2386,628 2368,656" fill="#6F9D52"/>
+
+  <!-- Chalkboard Easels Outside Bakery & Tea Park -->
+  <polygon points="944,734 984,734 992,812 952,812" fill="#262E38" stroke="#855632" stroke-width="4.5"/>
+  <polygon points="2374,736 2414,736 2422,814 2382,814" fill="#262E38" stroke="#855632" stroke-width="4.5"/>
+
+  <!-- Warm Glowing Lantern at Bakery Door -->
+  <line x1="932" y1="574" x2="932" y2="600" stroke="#261E1A" stroke-width="2.5"/>
+  <circle cx="932" cy="616" r="44" fill="#FF9238" opacity="0.24"/>
+  <ellipse cx="932" cy="616" rx="16" ry="18" fill="#EE5B32"/>
+  <ellipse cx="932" cy="616" rx="8" ry="12" fill="#FFD07A" opacity="0.72"/>
+</svg>

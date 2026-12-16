@@ -1,0 +1,9 @@
+<svg width="160" height="260" viewBox="0 0 160 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M28 18 Q56 4 84 18 L82 156 L30 156 Z" fill="#2E353D"/>
+  <!-- Folded Denim Cuff -->
+  <rect x="24" y="148" width="64" height="28" fill="#4F5A66"/>
+  <rect x="24" y="168" width="64" height="8" fill="#3D4650"/>
+  <!-- Rugged Dark Leather Boot -->
+  <path d="M32 176 L78 176 L84 204 L120 218 L142 226 Q148 238 140 246 L28 246 Z" fill="#38312C"/>
+  <path d="M26 240 L144 240 L144 250 L26 250 Z" fill="#231E1B"/>
+</svg>

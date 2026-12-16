@@ -1,0 +1,22 @@
+<svg width="240" height="330" viewBox="0 0 240 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-250, -270)">
+    <!-- Mustard Knit Sweater Base -->
+    <path d="M342 292 L454 300 L456 574 L346 574 Z" fill="#B7852E"/>
+    <!-- Fair Isle Geometric Chevron Band -->
+    <polygon points="354,376 374,352 394,376 414,352 434,376 448,360 448,382 434,398 414,374 394,398 374,374 354,398" fill="#E0B65C"/>
+    <polygon points="354,414 374,390 394,414 414,390 434,414 448,398 448,420 434,436 414,412 394,436 374,412 354,436" fill="#9A6622"/>
+    <polygon points="354,452 374,428 394,452 414,428 434,452 448,436 448,458 434,474 414,450 394,474 374,450 354,474" fill="#D9A84B"/>
+    <!-- Sweater Ribbed Hem -->
+    <rect x="346" y="544" width="110" height="28" fill="#9A6622"/>
+    <!-- Cream Shirt Collar -->
+    <polygon points="358,280 396,318 374,332 346,296" fill="#EAE3D4"/>
+    <polygon points="434,284 396,318 418,332 444,300" fill="#DDD5C5"/>
+    <!-- Olive-Brown Tailored Blazer Left Side -->
+    <path d="M294 288 L374 296 L378 586 L282 574 L268 358 Z" fill="#5A4E3B"/>
+    <path d="M352 294 L388 340 L372 356 L388 380 L368 462 L346 456 Z" fill="#473D2E"/>
+    <path d="M292 496 L342 518 L338 528 L288 506 Z" fill="#3B3226"/>
+    <!-- Olive-Brown Blazer Right Side -->
+    <path d="M430 296 L466 312 L480 578 L442 586 L436 430 Z" fill="#473D2E"/>
+    <path d="M430 296 L454 342 L434 426 L422 416 Z" fill="#3B3226"/>
+  </g>
+</svg>

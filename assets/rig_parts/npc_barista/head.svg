@@ -1,0 +1,23 @@
+<svg width="240" height="230" viewBox="0 0 240 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-276, -42)">
+    <!-- Chestnut Wavy Hair + Low Ponytail -->
+    <path d="M304 128 L278 164 L290 218 L324 226 L342 180 Z" fill="#38251C"/>
+    <path d="M312 110 L364 68 L438 72 L486 114 L490 174 L476 232 L352 240 L306 200 Z" fill="#432F24"/>
+    <!-- Neck -->
+    <path d="M376 226 L414 238 L416 266 L376 258 Z" fill="#D4925C"/>
+    <!-- Warm Peach Face -->
+    <path d="M374 116 L450 108 L478 148 L476 214 Q460 250 430 254 L392 246 L368 212 Z" fill="#F0BA82"/>
+    <!-- Ear -->
+    <path d="M358 164 L340 166 Q336 184 344 198 L362 204 L368 190 Z" fill="#EDB57B"/>
+    <path d="M348 176 L357 180 L355 194 L346 190 Z" fill="#D18E5A"/>
+    <!-- Nose & Warm Cheek -->
+    <path d="M454 178 L466 198 L452 206 Z" fill="#D99660"/>
+    <path d="M396 186 L412 194 L404 202 L392 192 Z" fill="#E69E68" opacity="0.48"/>
+    <!-- Brows -->
+    <path d="M402 154 Q420 146 438 152 L434 157 Q418 152 404 159 Z" fill="#38251C"/>
+    <path d="M458 153 Q470 148 478 152 L476 157 Q468 154 458 157 Z" fill="#38251C"/>
+    <!-- Front Chestnut Swept Hair & Crown Highlight -->
+    <path d="M320 98 L384 66 L452 76 L484 114 L472 146 L450 112 L422 140 L376 166 L368 224 L354 218 L358 164 L334 154 Z" fill="#4B3529"/>
+    <path d="M346 92 L404 72 L446 82 L418 106 L358 110 Z" fill="#634838"/>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Counter Stool at Left End (0.68 m bar stool!) -->
+  <ellipse cx="900" cy="818" rx="32" ry="10" fill="#A67145"/>
+  <line x1="884" y1="824" x2="874" y2="896" stroke="#6E462B" stroke-width="7"/>
+  <line x1="916" y1="824" x2="926" y2="896" stroke="#6E462B" stroke-width="7"/>
+  <line x1="878" y1="866" x2="922" y2="866" stroke="#6E462B" stroke-width="5"/>
+
+  <!-- Main Dark-Wood Service Bar Body (134 SVG px = 1.05 m real-world height!) -->
+  <rect x="948" y="792" width="612" height="104" fill="#7D5033"/>
+  <g><line x1="956" y1="798" x2="956" y2="896" stroke="#593822" stroke-width="3"/><line x1="982" y1="798" x2="982" y2="896" stroke="#593822" stroke-width="3"/><line x1="1008" y1="798" x2="1008" y2="896" stroke="#593822" stroke-width="3"/><line x1="1034" y1="798" x2="1034" y2="896" stroke="#593822" stroke-width="3"/><line x1="1060" y1="798" x2="1060" y2="896" stroke="#593822" stroke-width="3"/><line x1="1086" y1="798" x2="1086" y2="896" stroke="#593822" stroke-width="3"/><line x1="1112" y1="798" x2="1112" y2="896" stroke="#593822" stroke-width="3"/><line x1="1138" y1="798" x2="1138" y2="896" stroke="#593822" stroke-width="3"/><line x1="1164" y1="798" x2="1164" y2="896" stroke="#593822" stroke-width="3"/><line x1="1190" y1="798" x2="1190" y2="896" stroke="#593822" stroke-width="3"/><line x1="1216" y1="798" x2="1216" y2="896" stroke="#593822" stroke-width="3"/><line x1="1242" y1="798" x2="1242" y2="896" stroke="#593822" stroke-width="3"/><line x1="1268" y1="798" x2="1268" y2="896" stroke="#593822" stroke-width="3"/><line x1="1294" y1="798" x2="1294" y2="896" stroke="#593822" stroke-width="3"/><line x1="1320" y1="798" x2="1320" y2="896" stroke="#593822" stroke-width="3"/><line x1="1346" y1="798" x2="1346" y2="896" stroke="#593822" stroke-width="3"/><line x1="1372" y1="798" x2="1372" y2="896" stroke="#593822" stroke-width="3"/><line x1="1398" y1="798" x2="1398" y2="896" stroke="#593822" stroke-width="3"/><line x1="1424" y1="798" x2="1424" y2="896" stroke="#593822" stroke-width="3"/><line x1="1450" y1="798" x2="1450" y2="896" stroke="#593822" stroke-width="3"/><line x1="1476" y1="798" x2="1476" y2="896" stroke="#593822" stroke-width="3"/><line x1="1502" y1="798" x2="1502" y2="896" stroke="#593822" stroke-width="3"/><line x1="1528" y1="798" x2="1528" y2="896" stroke="#593822" stroke-width="3"/><line x1="1554" y1="798" x2="1554" y2="896" stroke="#593822" stroke-width="3"/></g>
+  <rect x="948" y="884" width="612" height="14" fill="#4F311F"/>
+  <!-- Countertop Slab -->
+  <polygon points="944,762 1564,762 1568,796 940,796" fill="#B57E4E"/>
+  <rect x="940" y="792" width="628" height="11" fill="#8C5D39"/>
+
+  <!-- Red Decorative Diamonds on Counter Front (福/生 rendered in Godot code!) -->
+  <polygon points="1110,818 1134,842 1110,866 1086,842" fill="#C7382F" stroke="#E8B85C" stroke-width="3"/>
+  <polygon points="1378,818 1402,842 1378,866 1354,842" fill="#C7382F" stroke="#E8B85C" stroke-width="3"/>
+
+  <!-- POS Cash Register -->
+  <rect x="1024" y="742" width="84" height="36" rx="4" fill="#32373D"/>
+  <polygon points="1032,702 1098,702 1106,742 1040,742" fill="#23272C"/>
+  <rect x="1042" y="710" width="52" height="24" fill="#46525E"/>
+
+  <!-- Blank Order Sign Plaque on Counter Front ("ORDER / 订单" in Godot code) -->
+  <rect x="1124" y="764" width="88" height="24" rx="3" fill="#EFE6D5" stroke="#5A3924" stroke-width="3"/>
+
+  <!-- Espresso Machine & Grinder (Standing on Counter Back Edge) -->
+  <rect x="1102" y="674" width="104" height="72" rx="6" fill="#8E969C"/>
+  <rect x="1110" y="682" width="88" height="24" fill="#B7BFC4"/>
+  <rect x="1116" y="710" width="76" height="30" fill="#454C52"/>
+  <rect x="1104" y="738" width="100" height="12" fill="#636B70"/>
+  <!-- Espresso cups stacked on top -->
+  <rect x="1120" y="662" width="14" height="12" rx="2" fill="#F2EDE6"/>
+  <rect x="1138" y="662" width="14" height="12" rx="2" fill="#F2EDE6"/>
+  <rect x="1156" y="662" width="14" height="12" rx="2" fill="#F2EDE6"/>
+  <rect x="1174" y="662" width="14" height="12" rx="2" fill="#F2EDE6"/>
+  <!-- Coffee Grinder -->
+  <rect x="1218" y="704" width="32" height="42" rx="4" fill="#353A40"/>
+  <polygon points="1220,680 1248,680 1242,704 1226,704" fill="#4F443C"/>
+
+  <!-- Steaming Copper Tea Kettle -->
+  <ellipse cx="1356" cy="764" rx="22" ry="18" fill="#8F5538"/>
+  <path d="M1336 758 Q1356 730 1376 758" stroke="#4D2D1E" stroke-width="5"/>
+  <path d="M1354 734 Q1348 710 1362 690 Q1374 672 1364 652" stroke="#FFF8EB" stroke-width="4" opacity="0.45" stroke-linecap="round"/>
+
+  <!-- Glass Pastry Display Case -->
+  <polygon points="1386,784 1386,716 1404,692 1528,692 1544,716 1544,784" fill="#DDF0F5" opacity="0.34" stroke="#859BA3" stroke-width="4"/>
+  <rect x="1392" y="742" width="146" height="6" fill="#A6B7BD"/>
+  <rect x="1386" y="778" width="158" height="10" fill="#5D6B70"/>
+  <!-- Pastries inside case -->
+  <ellipse cx="1424" cy="734" rx="16" ry="9" fill="#D99B52"/>
+  <ellipse cx="1464" cy="734" rx="16" ry="9" fill="#E3AD66"/>
+  <ellipse cx="1504" cy="734" rx="15" ry="9" fill="#C98842"/>
+  <ellipse cx="1426" cy="770" rx="18" ry="10" fill="#E0A55C"/>
+  <ellipse cx="1468" cy="770" rx="17" ry="10" fill="#D4944A"/>
+  <ellipse cx="1508" cy="770" rx="16" ry="10" fill="#C77B42"/>
+
+  <!-- Countertop Fairy Lights Draped on Right Front -->
+  <path d="M1360 806 Q1445 848 1538 810" stroke="#3B271B" stroke-width="2.5"/>
+  <circle cx="1394" cy="822" r="5" fill="#FFE696"/>
+  <circle cx="1434" cy="832" r="5" fill="#FFE696"/>
+  <circle cx="1474" cy="830" r="5" fill="#FFE696"/>
+  <circle cx="1512" cy="820" r="5" fill="#FFE696"/>
+</svg>

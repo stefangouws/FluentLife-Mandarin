@@ -1,0 +1,130 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Recessed Front Entry Hallway (Door leads back to Fluent Life Alley!) -->
+  <rect x="642" y="418" width="150" height="342" fill="#7D766D"/>
+  <!-- Apartment Front Door (Left Wall of Hallway) -->
+  <polygon points="650,486 688,468 688,746 650,758" fill="#593A2B"/>
+  <circle cx="678" cy="616" r="4" fill="#D9B472"/>
+  <!-- Coat Hooks & Jackets in Hallway -->
+  <rect x="720" y="520" width="66" height="8" fill="#5D3E2B"/>
+  <polygon points="726,528 744,528 748,596 722,596" fill="#556B78"/>
+  <polygon points="750,528 770,528 774,606 748,606" fill="#9E6248"/>
+  <!-- Shoe Rack + Blue Slippers -->
+  <rect x="702" y="694" width="46" height="58" fill="#6E4E39"/>
+  <ellipse cx="696" cy="758" rx="14" ry="5" fill="#4D7896"/>
+  <ellipse cx="716" cy="758" rx="14" ry="5" fill="#4D7896"/>
+
+  <!-- Wall Calendar (Blank grid, no baked text) -->
+  <rect x="424" y="510" width="54" height="78" fill="#F2EBE0"/>
+  <rect x="428" y="514" width="46" height="32" fill="#D98B5F"/>
+
+  <!-- Potted Indoor Bamboo & Plant -->
+  <polygon points="363.3,699.1 400.7,699.1 396.4,738.0 367.6,738.0" fill="#8C5338"/>
+  <rect x="360.4" y="693.4" width="43.2" height="7.9" fill="#A46546"/>
+  <polygon points="384.9,699.1 400.7,699.1 396.4,738.0 383.4,738.0" fill="#703F2A" opacity="0.65"/>
+  <line x1="374.8" y1="696.2" x2="361.8" y2="604.8" stroke="#5F8245" stroke-width="3.6"/>
+  <polygon points="369.0,655.1 348.8,645.0 335.8,650.8 351.7,658.0" fill="#4F7039"/>
+  <polygon points="366.8,639.5 386.9,629.5 399.9,635.2 384.0,642.4" fill="#70964F"/>
+  <polygon points="364.7,624.9 344.5,614.8 331.6,620.6 347.4,627.8" fill="#4F7039"/>
+  <polygon points="362.9,612.1 383.0,602.0 396.0,607.8 380.2,615.0" fill="#70964F"/>
+  <polygon points="361.8,604.8 341.7,594.7 328.7,600.5 344.6,607.7" fill="#4F7039"/>
+  <line x1="382.0" y1="696.2" x2="383.4" y2="583.2" stroke="#5F8245" stroke-width="3.6"/>
+  <polygon points="382.6,645.4 362.5,635.3 349.5,641.1 365.4,648.3" fill="#4F7039"/>
+  <polygon points="382.9,626.2 403.1,616.1 416.0,621.8 400.2,629.0" fill="#70964F"/>
+  <polygon points="383.1,608.1 363.0,598.0 350.0,603.7 365.8,610.9" fill="#4F7039"/>
+  <polygon points="383.3,592.2 403.5,582.2 416.4,587.9 400.6,595.1" fill="#70964F"/>
+  <polygon points="383.4,583.2 363.3,573.1 350.3,578.9 366.2,586.1" fill="#4F7039"/>
+  <line x1="389.9" y1="696.2" x2="401.4" y2="614.2" stroke="#5F8245" stroke-width="3.6"/>
+  <polygon points="395.1,659.3 374.9,649.2 362.0,655.0 377.8,662.2" fill="#4F7039"/>
+  <polygon points="397.1,645.4 417.2,635.3 430.2,641.0 414.3,648.2" fill="#70964F"/>
+  <polygon points="398.9,632.2 378.7,622.1 365.8,627.9 381.6,635.1" fill="#4F7039"/>
+  <polygon points="400.5,620.7 420.7,610.6 433.6,616.4 417.8,623.6" fill="#70964F"/>
+  <polygon points="401.4,614.2 381.3,604.1 368.3,609.8 384.2,617.0" fill="#4F7039"/>
+
+  <!-- Cozy Woven Rug -->
+  <polygon points="210,774 620,774 590,828 168,828" fill="#9E6352"/>
+  <polygon points="232,782 598,782 574,818 194,818" fill="#BA7F64"/>
+
+  <!-- Worn Fabric Sofa with Throw & Cushions -->
+  <rect x="172" y="652" width="218" height="106" rx="14" fill="#B59B82"/>
+  <rect x="184" y="644" width="188" height="58" rx="12" fill="#C7AE94"/>
+  <!-- Lace Antimacassar Throw -->
+  <polygon points="214,644 332,644 318,694 234,694" fill="#EFE6D8"/>
+  <!-- Plaid Cushions -->
+  <rect x="224" y="688" width="44" height="36" rx="6" fill="#C4774B"/>
+  <rect x="322" y="688" width="44" height="36" rx="6" fill="#D49B54"/>
+  <!-- Sofa Seat & Armrests -->
+  <rect x="164" y="704" width="48" height="92" rx="10" fill="#A68B72"/>
+  <rect x="196" y="720" width="184" height="44" rx="8" fill="#C4AA90"/>
+  <rect x="184" y="758" width="204" height="38" fill="#9E836B"/>
+
+  <!-- Low Wooden Coffee Table with Tea Set -->
+  <rect x="404" y="732" width="152" height="14" rx="3" fill="#7D5236"/>
+  <rect x="416" y="746" width="12" height="56" fill="#5D3B26"/>
+  <rect x="532" y="746" width="12" height="56" fill="#5D3B26"/>
+  <rect x="424" y="772" width="112" height="8" fill="#5D3B26"/>
+  <ellipse cx="502" cy="722" rx="12" ry="8" fill="#EFE8DC"/>
+  <rect x="470" y="722" width="12" height="10" rx="2" fill="#EFE8DC"/>
+
+  <!-- Retro CRT TV on Wooden Stand -->
+  <rect x="466" y="668" width="166" height="72" fill="#784B30"/>
+  <rect x="478" y="680" width="66" height="48" fill="#543320"/>
+  <rect x="556" y="680" width="66" height="22" fill="#3B3A3D"/>
+  <rect x="556" y="708" width="66" height="20" fill="#543320"/>
+  <!-- CRT TV Body -->
+  <rect x="492" y="584" width="116" height="86" rx="10" fill="#464A4F"/>
+  <rect x="502" y="594" width="84" height="64" rx="6" fill="#2A3036"/>
+  <polygon points="508,600 546,600 518,638 508,638" fill="#5B6773" opacity="0.28"/>
+
+  <!-- Wooden China / Trinket Cabinet -->
+  <rect x="814" y="576" width="134" height="176" fill="#73472E"/>
+  <polygon points="846,512 881,482 916,512 916,576 846,576" fill="#8C4832"/>
+  <rect x="858" y="520" width="46" height="50" fill="#D98B45"/>
+  <rect x="824" y="588" width="114" height="52" fill="#4D2F1E"/>
+  <rect x="832" y="600" width="14" height="38" fill="#B85543"/>
+  <rect x="848" y="604" width="12" height="34" fill="#5A7D56"/>
+  <rect x="862" y="598" width="14" height="40" fill="#476C7A"/>
+  <rect x="898" y="604" width="32" height="34" fill="#E6D5B8"/>
+
+  <!-- Round Wall Clock + Microwave + Vintage Cream Refrigerator with Magnets -->
+  <circle cx="998" cy="456" r="24" fill="#EFE8DC" stroke="#4D4742" stroke-width="5"/>
+  <line x1="998" y1="456" x2="998" y2="440" stroke="#2B2724" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="998" y1="456" x2="1010" y2="462" stroke="#2B2724" stroke-width="3" stroke-linecap="round"/>
+  <!-- Microwave -->
+  <rect x="980" y="502" width="76" height="44" rx="3" fill="#DED7CB"/>
+  <rect x="988" y="510" width="48" height="28" fill="#3B3D40"/>
+  <!-- Vintage Fridge -->
+  <rect x="974" y="546" width="90" height="208" rx="6" fill="#DED5C3"/>
+  <line x1="974" y1="612" x2="1064" y2="612" stroke="#B5AA97" stroke-width="4"/>
+  <rect x="982" y="568" width="6" height="28" rx="2" fill="#9E9484"/>
+  <rect x="982" y="632" width="6" height="40" rx="2" fill="#9E9484"/>
+  <!-- Colorful Fridge Magnets & Sticky Notes -->
+  <rect x="1008" y="564" width="16" height="20" fill="#F2DF8D"/>
+  <rect x="1032" y="576" width="18" height="14" fill="#E07D6B"/>
+  <rect x="1014" y="638" width="22" height="24" fill="#F5EFE2"/>
+  <rect x="1038" y="652" width="16" height="18" fill="#92B8A6"/>
+
+  <!-- Modest Dining Table + Mismatched Chairs + Red Thermos + Fruit Bowl -->
+  <!-- Left Beige Chair -->
+  <rect x="780" y="662" width="12" height="122" fill="#B59B74"/>
+  <rect x="782" y="726" width="64" height="12" fill="#C7AE85"/>
+  <rect x="832" y="738" width="10" height="46" fill="#9E8460"/>
+  <!-- Right Red Chair -->
+  <rect x="1058" y="662" width="14" height="126" fill="#A63F34"/>
+  <rect x="1006" y="726" width="64" height="12" fill="#B84B3E"/>
+  <rect x="1010" y="738" width="10" height="48" fill="#8C332A"/>
+  <!-- Dining Table -->
+  <rect x="844" y="690" width="168" height="14" rx="2" fill="#9A6842"/>
+  <rect x="854" y="704" width="12" height="94" fill="#734B2E"/>
+  <rect x="990" y="704" width="12" height="94" fill="#734B2E"/>
+  <!-- Fruit Bowl & Tall Red Thermos -->
+  <ellipse cx="928" cy="680" rx="22" ry="11" fill="#D98B45"/>
+  <circle cx="920" cy="672" r="7" fill="#E6A63E"/>
+  <circle cx="934" cy="672" r="7" fill="#C94B3A"/>
+  <rect x="958" y="644" width="20" height="46" rx="4" fill="#A6463B"/>
+  <rect x="960" y="636" width="16" height="10" rx="2" fill="#DED5C3"/>
+  <!-- Foreground Blue-Green Chair -->
+  <rect x="892" y="704" width="66" height="14" rx="3" fill="#46686E"/>
+  <rect x="896" y="718" width="10" height="86" fill="#365257"/>
+  <rect x="944" y="718" width="10" height="86" fill="#365257"/>
+  <rect x="888" y="746" width="74" height="12" fill="#52787F"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="164" viewBox="0 0 128 164">
+  <defs>
+    <linearGradient id="dhBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#364254"/><stop offset="100%" stop-color="#1E2530"/>
+    </linearGradient>
+    <linearGradient id="dhTrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6CE62"/><stop offset="100%" stop-color="#B9842E"/>
+    </linearGradient>
+  </defs>
+  <rect x="26" y="14" width="76" height="136" rx="14" fill="#10141B" opacity="0.5"/>
+  <rect x="24" y="10" width="76" height="136" rx="14" fill="url(#dhBody)" stroke="#62738D" stroke-width="2.5"/>
+  <rect x="30" y="16" width="64" height="4" rx="2" fill="#7D8FA9" opacity="0.45"/>
+  <rect x="34" y="24" width="56" height="28" rx="5" fill="#0F1B24" stroke="#4D6178" stroke-width="1.5"/>
+  <rect x="38" y="28" width="48" height="20" rx="3" fill="#162A38"/>
+  <circle cx="48" cy="38" r="6" fill="#2A3A4A" stroke="#768B9E" stroke-width="1.4"/>
+  <circle cx="76" cy="38" r="6" fill="#2A3A4A" stroke="#768B9E" stroke-width="1.4"/>
+  <rect x="55" y="34" width="14" height="8" rx="1.5" fill="#1D2A36"/>
+  <circle cx="88" cy="18" r="4.5" fill="#EF4444"/>
+  <circle cx="88" cy="18" r="8" fill="#EF4444" opacity="0.28"/>
+  <circle cx="87" cy="17" r="1.5" fill="#FCA5A5"/>
+  <rect x="34" y="58" width="56" height="42" rx="6" fill="#232B38" stroke="#3F4D61" stroke-width="1.5"/>
+  <line x1="40" y1="67" x2="84" y2="67" stroke="#11161E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="40" y1="75" x2="84" y2="75" stroke="#11161E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="40" y1="83" x2="84" y2="83" stroke="#11161E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="40" y1="91" x2="84" y2="91" stroke="#11161E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="46" cy="116" r="8" fill="url(#dhTrim)"/>
+  <circle cx="64" cy="116" r="7" fill="#3B82F6"/>
+  <circle cx="80" cy="116" r="6" fill="#94A3B8"/>
+  <rect x="38" y="131" width="48" height="6" rx="3" fill="#151B24"/>
+  <path d="M98 118 Q116 128 112 146 Q106 156 92 146" fill="none" stroke="#8C5E3C" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

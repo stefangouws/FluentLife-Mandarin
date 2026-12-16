@@ -1,0 +1,54 @@
+<svg width="768" height="1024" viewBox="0 0 768 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="00_Shadow"><ellipse cx="384" cy="862" rx="176" ry="26" fill="#1C1410" opacity="0.16"/></g>
+  <g id="01_Tail" transform="translate(136, 470) scale(1.7)">
+  <path d="M84 134 Q42 122 36 74 Q32 30 62 18 Q76 14 78 26 Q78 38 62 42 Q54 68 62 96 Q70 114 92 120 Z" fill="#DE8E42"/>
+  <path d="M42 74 L58 72 M42 52 L58 54 M54 24 L68 34" stroke="#B66325" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="68" cy="24" r="10" fill="#F5EBDC"/>
+</g>
+  <g id="02_Body" transform="translate(184, 594) scale(1.7)">
+  <!-- Back legs -->
+  <path d="M52 104 L76 104 L72 152 Q62 160 50 156 L48 144 Z" fill="#BC6D2C"/>
+  <path d="M168 102 L192 102 L190 152 Q180 160 166 156 L166 144 Z" fill="#BC6D2C"/>
+  <!-- Chubby ginger tabby torso -->
+  <path d="M44 74 Q54 34 114 34 Q182 32 210 66 Q226 96 204 120 Q168 134 102 132 Q46 128 44 74 Z" fill="#DE8E42"/>
+  <!-- Tabby stripes -->
+  <path d="M88 36 Q96 66 86 96" stroke="#B66325" stroke-width="11" stroke-linecap="round"/>
+  <path d="M116 34 Q124 68 114 102" stroke="#B66325" stroke-width="12" stroke-linecap="round"/>
+  <path d="M144 35 Q150 68 140 98" stroke="#B66325" stroke-width="11" stroke-linecap="round"/>
+  <path d="M172 42 Q176 68 166 94" stroke="#B66325" stroke-width="10" stroke-linecap="round"/>
+  <!-- Fluffy cream chest patch -->
+  <path d="M168 58 Q210 62 214 96 Q206 124 172 126 Q156 106 168 58 Z" fill="#F5EBDC"/>
+  <!-- Front & hind foreground legs with white paws -->
+  <path d="M68 98 L96 98 L92 154 Q80 164 66 158 Z" fill="#DE8E42"/>
+  <path d="M66 144 L94 144 L92 158 Q78 164 66 158 Z" fill="#F5EBDC"/>
+  <path d="M180 96 L208 96 L206 154 Q194 164 180 158 Z" fill="#DE8E42"/>
+  <path d="M180 144 L208 144 L206 158 Q192 164 180 158 Z" fill="#F5EBDC"/>
+</g>
+  <g id="03_Head" transform="translate(414, 466) scale(1.7)">
+  <!-- Left ear -->
+  <path d="M36 58 L30 14 L70 40 Z" fill="#D58238"/>
+  <path d="M40 52 L37 24 L62 42 Z" fill="#F2B8A2"/>
+  <!-- Right ear (with signature notch!) -->
+  <path d="M96 38 L128 14 L132 34 L124 40 L132 48 L124 64 Z" fill="#D58238"/>
+  <path d="M102 42 L123 24 L122 56 Z" fill="#F2B8A2"/>
+  <!-- Round chubby tabby head -->
+  <path d="M26 78 Q28 36 80 34 Q134 36 138 78 Q138 124 82 128 Q26 126 26 78 Z" fill="#E39648"/>
+  <!-- Forehead M-stripes -->
+  <path d="M68 40 L74 58 M82 38 L82 60 M96 40 L90 58" stroke="#B66325" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Cream muzzle -->
+  <ellipse cx="86" cy="106" rx="28" ry="18" fill="#F6ECDD"/>
+  <!-- Pink nose & smile -->
+  <path d="M79 95 L93 95 L86 104 Z" fill="#D97C74"/>
+  <path d="M74 110 Q80 116 86 108 Q92 116 98 110" stroke="#5A3928" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <!-- Whiskers -->
+  <path d="M48 100 L16 96 M48 108 L14 110 M120 100 L150 96 M120 108 L152 110" stroke="#FFF9F0" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+  <g id="04_Eyes" transform="translate(486, 578) scale(1.7)">
+  <ellipse cx="22" cy="16" rx="11" ry="9" fill="#E8A92B"/>
+  <ellipse cx="24" cy="16" rx="4.5" ry="7.5" fill="#231812"/>
+  <circle cx="26" cy="13" r="2.2" fill="#FFFDF9"/>
+  <ellipse cx="62" cy="16" rx="11" ry="9" fill="#E8A92B"/>
+  <ellipse cx="64" cy="16" rx="4.5" ry="7.5" fill="#231812"/>
+  <circle cx="66" cy="13" r="2.2" fill="#FFFDF9"/>
+</g>
+</svg>

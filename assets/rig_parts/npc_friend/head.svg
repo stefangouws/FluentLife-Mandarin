@@ -1,0 +1,22 @@
+<svg width="240" height="230" viewBox="0 0 240 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-276, -42)">
+    <!-- Spiky Dark Back Hair -->
+    <path d="M318 118 L344 74 L416 62 L476 90 L492 128 L478 158 L466 218 L368 224 L336 180 Z" fill="#1E1B18"/>
+    <!-- Neck -->
+    <path d="M374 226 L418 236 L420 266 L374 260 Z" fill="#D18D58"/>
+    <!-- Warm Face -->
+    <path d="M368 114 L452 108 L478 148 L476 214 Q458 250 428 254 L388 246 L364 210 Z" fill="#EBB17A"/>
+    <!-- Ear -->
+    <path d="M358 164 L338 166 Q334 184 342 198 L362 204 L368 190 Z" fill="#E8AC74"/>
+    <path d="M348 176 L357 180 L355 194 L346 190 Z" fill="#C98652"/>
+    <!-- Nose & Cheek Warmth -->
+    <path d="M454 178 L466 198 L452 206 Z" fill="#D48E58"/>
+    <path d="M396 190 L414 198 L406 206 L392 196 Z" fill="#E09A62" opacity="0.45"/>
+    <!-- Expressive Thick Dark Brows -->
+    <path d="M400 152 L438 148 L436 156 L402 159 Z" fill="#1E1B18"/>
+    <path d="M456 150 L478 152 L476 159 L456 157 Z" fill="#1E1B18"/>
+    <!-- Spiky Layered Top Hair & Bangs -->
+    <path d="M326 106 L306 94 L334 84 L328 68 L374 68 L406 54 L452 64 L488 86 L498 114 L476 132 L462 108 L434 132 L428 110 L392 134 L394 114 L364 140 L364 176 L348 162 L328 142 Z" fill="#231F1C"/>
+    <path d="M348 84 L404 64 L448 72 L422 96 L364 100 Z" fill="#36302B"/>
+  </g>
+</svg>

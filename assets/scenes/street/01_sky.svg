@@ -1,0 +1,28 @@
+<svg width="3200" height="900" viewBox="0 0 3200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E3559"/>
+      <stop offset="22%" stop-color="#6B5172"/>
+      <stop offset="46%" stop-color="#B06E72"/>
+      <stop offset="72%" stop-color="#E89D65"/>
+      <stop offset="90%" stop-color="#F7CA85"/>
+      <stop offset="100%" stop-color="#FCE4A8"/>
+    </linearGradient>
+    <radialGradient id="sunBloom" cx="2040" cy="480" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFEBB0" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#F4A964" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#E89D65" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunBloomLeft" cx="1450" cy="460" r="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE6A8" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#E89D65" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="3200" height="900" fill="url(#skyGrad)"/>
+  <rect width="3200" height="900" fill="url(#sunBloom)"/>
+  <rect width="3200" height="900" fill="url(#sunBloomLeft)"/>
+  <polygon points="1280,108 1420,92 1580,102 1740,86 1890,110 1710,126 1510,120 1330,130" fill="#8E6074" opacity="0.45"/>
+  <polygon points="1780,152 1940,136 2120,146 2260,130 2360,154 2180,168 1970,164 1820,174" fill="#B57573" opacity="0.42"/>
+  <polygon points="1860,224 2020,210 2180,218 2310,206 2380,226 2220,238 2010,236" fill="#E39B6D" opacity="0.45"/>
+  <polygon points="1340,210 1480,196 1640,204 1760,192 1810,214 1620,224 1420,222" fill="#DC946B" opacity="0.40"/>
+</svg>

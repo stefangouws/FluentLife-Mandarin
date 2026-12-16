@@ -1,0 +1,168 @@
+{
+  "npcs": [
+    {
+      "id": "student",
+      "name_zh": "林晓",
+      "name_py": "Lín Xiǎo",
+      "name_en": "Lin Xiao (Student)",
+      "role": "University Student",
+      "badge": "LV.2  邻里对话 — Lin Xiao · 林晓",
+      "sprite_dir": "res://assets/sprites/student/",
+      "portrait": "res://assets/portraits/student_portrait.png",
+      "char_height_m": 1.64,
+      "sit_height_m": 1.34,
+      "move_speed": 2.25,
+      "favorite_drink": "milk_tea",
+      "favorite_drink_zh": "珍珠奶茶",
+      "favorite_drink_py": "zhēnzhū nǎichá",
+      "favorite_drink_en": "Boba Milk Tea",
+      "spawn_tile": [4.5, 19.0],
+      "despawn_tile": [34.5, 19.0],
+      "preferred_seats": ["cafe_booth", "bistro_set", "tea_table"],
+      "schedule_hours": [8.03, 14.25],
+      "sit_duration_sec": 26.0,
+      "bubbles": {
+        "entering": {"zh": "好困啊，买杯奶茶吧！", "py": "Hǎo kùn a, mǎi bēi nǎichá ba!"},
+        "ordering": {"zh": "你好！我要一杯少糖奶茶！", "py": "Nǐ hǎo! Wǒ yào yì bēi shǎotáng nǎichá!"},
+        "received": {"zh": "谢谢！找个位子坐吧。", "py": "Xièxie! Zhǎo gè wèizi zuò ba."},
+        "sitting": [
+          {"zh": "这杯奶茶真好喝！", "py": "Zhè bēi nǎichá zhēn hǎohē!"},
+          {"zh": "快考试了，得复习一下…", "py": "Kuài kǎoshì le, děi fùxí yíxià…"}
+        ],
+        "leaving": {"zh": "要去上课啦，拜拜！", "py": "Yào qù shàngkè la, bàibài!"}
+      },
+      "dialogue": {
+        "greeting_zh": "嗨！你也常来这家咖啡馆吗？我最喜欢他们的珍珠奶茶！",
+        "greeting_py": "Hāi! Nǐ yě cháng lái zhè jiā kāfēiguǎn ma? Wǒ zuì xǐhuan tāmen de zhēnzhū nǎichá!",
+        "greeting_en": "Hi! Do you come to this café often too? I love their boba milk tea!",
+        "vocab_tag": "珍珠奶茶 [zhēnzhū nǎichá] - boba milk tea",
+        "choices": [
+          {
+            "hanzi": "我也喜欢奶茶！你在复习吗？",
+            "pinyin": "Wǒ yě xǐhuan nǎichá! Nǐ zài fùxí ma?",
+            "en": "I like milk tea too! Are you studying?",
+            "reply_zh": "对呀，下周有中文考试！你中文说得真棒！",
+            "reply_py": "Duì ya, xià zhōu yǒu Zhōngwén kǎoshì! Nǐ Zhōngwén shuō de zhēn bàng!",
+            "reply_en": "Yeah, I have a Chinese exam next week! Your Chinese is awesome!",
+            "vocab_id": "npc_student_fuxi",
+            "vocab_zh": "复习",
+            "vocab_py": "fùxí",
+            "vocab_en": "to review / study",
+            "affinity_delta": 15,
+            "social_delta": 14.0
+          },
+          {
+            "hanzi": "你每天几点来这里？",
+            "pinyin": "Nǐ měitiān jǐ diǎn lái zhèlǐ?",
+            "en": "What time do you come here every day?",
+            "reply_zh": "一般早上八点左右，上课前必须来一杯！",
+            "reply_py": "Yìbān zǎoshang bā diǎn zuǒyòu, shàngkè qián bìxū lái yì bēi!",
+            "reply_en": "Usually around 8 AM—I must grab a cup before class!",
+            "vocab_id": "npc_student_shangke",
+            "vocab_zh": "上课",
+            "vocab_py": "shàngkè",
+            "vocab_en": "to attend class",
+            "affinity_delta": 10,
+            "social_delta": 10.0
+          },
+          {
+            "hanzi": "加油！祝你考试顺利！",
+            "pinyin": "Jiāyóu! Zhù nǐ kǎoshì shùnlì!",
+            "en": "You got this! Good luck on your exam!",
+            "reply_zh": "哈哈，谢谢你！下次一起喝奶茶呀！",
+            "reply_py": "Hāhā, xièxie nǐ! Xià cì yìqǐ hē nǎichá ya!",
+            "reply_en": "Haha, thank you! Let's get milk tea together next time!",
+            "vocab_id": "npc_student_jiayou",
+            "vocab_zh": "加油",
+            "vocab_py": "jiāyóu",
+            "vocab_en": "keep it up / you got this",
+            "affinity_delta": 18,
+            "social_delta": 16.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "neighbor",
+      "name_zh": "陈大爷",
+      "name_py": "Chén Dàyé",
+      "name_en": "Uncle Chen (Neighbor)",
+      "role": "Friendly Neighbor · 阳光公寓",
+      "badge": "LV.2  邻里对话 — Uncle Chen · 陈大爷",
+      "sprite_dir": "res://assets/sprites/neighbor/",
+      "portrait": "res://assets/portraits/neighbor_portrait.png",
+      "char_height_m": 1.70,
+      "sit_height_m": 1.38,
+      "move_speed": 1.72,
+      "favorite_drink": "coffee",
+      "favorite_drink_zh": "热美式咖啡",
+      "favorite_drink_py": "rè měishì kāfēi",
+      "favorite_drink_en": "Hot Americano",
+      "spawn_tile": [26.0, 18.8],
+      "despawn_tile": [26.0, 18.8],
+      "preferred_seats": ["bistro_set", "cafe_booth", "tea_table"],
+      "schedule_hours": [8.10, 15.10],
+      "sit_duration_sec": 30.0,
+      "bubbles": {
+        "entering": {"zh": "早安！散完步来喝杯咖啡。", "py": "Zǎo'ān! Sàn wán bù lái hē bēi kāfēi."},
+        "ordering": {"zh": "小姑娘，来一杯热美式，不加糖。", "py": "Xiǎo gūniang, lái yì bēi rè měishì, bù jiā táng."},
+        "received": {"zh": "好嘞，辛苦了！", "py": "Hǎo lei, xīnkǔ le!"},
+        "sitting": [
+          {"zh": "今天天气真不错呀。", "py": "Jīntiān tiānqì zhēn búcuò ya."},
+          {"zh": "退休以后，每天喝杯咖啡真舒服。", "py": "Tuìxiū yǐhòu, měitiān hē bēi kāfēi zhēn shūfu."}
+        ],
+        "leaving": {"zh": "回阳光公寓做午饭喽！", "py": "Huí Yángguāng Gōngyù zuò wǔfàn lou!"}
+      },
+      "dialogue": {
+        "greeting_zh": "早上好啊，新邻居！住得还习惯吗？",
+        "greeting_py": "Zǎoshang hǎo a, xīn línjū! Zhù de hái xíguàn ma?",
+        "greeting_en": "Good morning, new neighbor! Are you settling in comfortably?",
+        "vocab_tag": "邻居 [línjū] - neighbor",
+        "choices": [
+          {
+            "hanzi": "陈大爷早！这里很舒服，您喜欢喝热美式吗？",
+            "pinyin": "Chén Dàyé zǎo! Zhèlǐ hěn shūfu, nín xǐhuan hē rè měishì ma?",
+            "en": "Morning Uncle Chen! It's cozy here—do you like hot Americano?",
+            "reply_zh": "哈哈，眼神真好！我就爱喝不加糖的热美式，提神！",
+            "reply_py": "Hāhā, yǎnshén zhēn hǎo! Wǒ jiù ài hē bù jiā táng de rè měishì, tíshén!",
+            "reply_en": "Haha, sharp eyes! I love unsweetened hot Americano—very refreshing!",
+            "vocab_id": "npc_neighbor_linju",
+            "vocab_zh": "邻居",
+            "vocab_py": "línjū",
+            "vocab_en": "neighbor",
+            "affinity_delta": 16,
+            "social_delta": 14.0
+          },
+          {
+            "hanzi": "今天天气真好，您刚散完步吗？",
+            "pinyin": "Jīntiān tiānqì zhēn hǎo, nín gāng sàn wán bù ma?",
+            "en": "The weather is lovely today—did you just finish a walk?",
+            "reply_zh": "是啊，每天早起走两圈，身体倍儿棒！",
+            "reply_py": "Shì a, měitiān zǎoqǐ zǒu liǎng quān, shēntǐ bèir bàng!",
+            "reply_en": "Yes indeed! Two laps every morning keeps me feeling great!",
+            "vocab_id": "npc_neighbor_sanbu",
+            "vocab_zh": "散步",
+            "vocab_py": "sànbù",
+            "vocab_en": "to take a walk",
+            "affinity_delta": 12,
+            "social_delta": 12.0
+          },
+          {
+            "hanzi": "有空教我做中国菜好吗？",
+            "pinyin": "Yǒukòng jiāo wǒ zuò Zhōngguócài hǎo ma?",
+            "en": "When you're free, could you teach me to cook Chinese food?",
+            "reply_zh": "没问题！下次来我家，我教你做番茄炒蛋！",
+            "reply_py": "Méi wèntí! Xià cì lái wǒ jiā, wǒ jiāo nǐ zuò fānqié chǎodàn!",
+            "reply_en": "No problem! Come over next time and I'll teach you tomato & egg stir-fry!",
+            "vocab_id": "npc_neighbor_zhongguocai",
+            "vocab_zh": "中国菜",
+            "vocab_py": "Zhōngguócài",
+            "vocab_en": "Chinese food",
+            "affinity_delta": 20,
+            "social_delta": 18.0
+          }
+        ]
+      }
+    }
+  ]
+}

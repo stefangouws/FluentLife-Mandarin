@@ -1,0 +1,19 @@
+<svg width="260" height="220" viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="18,162 152,146 172,196 34,208" fill="#B8453E"/>
+  <polygon points="28,168 144,154 150,164 34,178" fill="#EBD7C8" opacity="0.72"/>
+  <polygon points="34,182 118,172 122,180 38,190" fill="#EBD7C8" opacity="0.52"/>
+  <circle cx="136" cy="182" r="10" fill="#7D1F1B"/>
+  <polygon points="58,64 198,64 226,96 86,96" fill="#BD9162"/>
+  <rect x="86" y="96" width="140" height="86" fill="#9E7246"/>
+  <polygon points="58,64 86,96 86,182 58,148" fill="#7D5733"/>
+  <polygon points="122,64 134,64 162,96 150,96" fill="#B8352D"/>
+  <rect x="150" y="96" width="12" height="86" fill="#A32B24"/>
+  <polygon points="70,78 212,78 218,86 76,86" fill="#C93E36"/>
+  <polygon points="58,104 86,136 86,146 58,114" fill="#8C231D"/>
+  <ellipse cx="132" cy="76" rx="14" ry="7" fill="#D44A42"/>
+  <ellipse cx="152" cy="84" rx="13" ry="6" fill="#B8352D"/>
+  <circle cx="142" cy="80" r="6" fill="#E05C52"/>
+  <polygon points="168,112 212,112 212,140 168,140" fill="#EFE4CE"/>
+  <rect x="176" y="120" width="28" height="4" fill="#6E6358" opacity="0.6"/>
+  <rect x="176" y="128" width="20" height="4" fill="#6E6358" opacity="0.45"/>
+</svg>

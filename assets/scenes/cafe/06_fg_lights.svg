@@ -1,0 +1,91 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="lanternHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF8C42" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#FF6B35" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE49C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFE49C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <line x1="128" y1="188" x2="128" y2="350" stroke="#2A1C16" stroke-width="3.5"/>
+  <circle cx="128" cy="396" r="110.4" fill="url(#lanternHalo)"/>
+  <ellipse cx="128" cy="396" rx="51.5" ry="46.0" fill="#EE5432"/>
+  <ellipse cx="128" cy="396" rx="33.1" ry="45.1" fill="#FF7E47" opacity="0.65"/>
+  <ellipse cx="128" cy="396" rx="13.8" ry="44.2" fill="#FFD07A" opacity="0.55"/>
+  <rect x="108.7" y="344.0" width="38.6" height="8" rx="2" fill="#3B2317"/>
+  <rect x="111.4" y="440.0" width="33.1" height="7" rx="2" fill="#3B2317"/>
+  <line x1="128" y1="447.0" x2="128" y2="480.0" stroke="#C93B2B" stroke-width="5" stroke-linecap="round"/>
+
+  
+  <line x1="348" y1="244" x2="348" y2="400" stroke="#2A1C16" stroke-width="3.5"/>
+  <circle cx="348" cy="434" r="81.6" fill="url(#lanternHalo)"/>
+  <ellipse cx="348" cy="434" rx="38.1" ry="34.0" fill="#EE5432"/>
+  <ellipse cx="348" cy="434" rx="24.5" ry="33.3" fill="#FF7E47" opacity="0.65"/>
+  <ellipse cx="348" cy="434" rx="10.2" ry="32.6" fill="#FFD07A" opacity="0.55"/>
+  <rect x="333.7" y="394.0" width="28.6" height="8" rx="2" fill="#3B2317"/>
+  <rect x="335.8" y="466.0" width="24.5" height="7" rx="2" fill="#3B2317"/>
+  <line x1="348" y1="473.0" x2="348" y2="506.0" stroke="#C93B2B" stroke-width="5" stroke-linecap="round"/>
+
+  
+  <line x1="594" y1="250" x2="594" y2="410" stroke="#2A1C16" stroke-width="3.5"/>
+  <circle cx="594" cy="444" r="81.6" fill="url(#lanternHalo)"/>
+  <ellipse cx="594" cy="444" rx="38.1" ry="34.0" fill="#EE5432"/>
+  <ellipse cx="594" cy="444" rx="24.5" ry="33.3" fill="#FF7E47" opacity="0.65"/>
+  <ellipse cx="594" cy="444" rx="10.2" ry="32.6" fill="#FFD07A" opacity="0.55"/>
+  <rect x="579.7" y="404.0" width="28.6" height="8" rx="2" fill="#3B2317"/>
+  <rect x="581.8" y="476.0" width="24.5" height="7" rx="2" fill="#3B2317"/>
+  <line x1="594" y1="483.0" x2="594" y2="516.0" stroke="#C93B2B" stroke-width="5" stroke-linecap="round"/>
+
+  
+  <line x1="902" y1="250" x2="902" y2="410" stroke="#2A1C16" stroke-width="3.5"/>
+  <circle cx="902" cy="444" r="81.6" fill="url(#lanternHalo)"/>
+  <ellipse cx="902" cy="444" rx="38.1" ry="34.0" fill="#EE5432"/>
+  <ellipse cx="902" cy="444" rx="24.5" ry="33.3" fill="#FF7E47" opacity="0.65"/>
+  <ellipse cx="902" cy="444" rx="10.2" ry="32.6" fill="#FFD07A" opacity="0.55"/>
+  <rect x="887.7" y="404.0" width="28.6" height="8" rx="2" fill="#3B2317"/>
+  <rect x="889.8" y="476.0" width="24.5" height="7" rx="2" fill="#3B2317"/>
+  <line x1="902" y1="483.0" x2="902" y2="516.0" stroke="#C93B2B" stroke-width="5" stroke-linecap="round"/>
+
+  
+  <line x1="734" y1="260" x2="734" y2="440" stroke="#231D1A" stroke-width="3.5"/>
+  <polygon points="698,474 770,474 872,696 596,696" fill="url(#lampCone)"/>
+  <path d="M694 472 Q734 430 774 472 Z" fill="#2B2E33"/>
+  <ellipse cx="734" cy="472" rx="34" ry="8" fill="#FFE696"/>
+
+  
+  <line x1="1100" y1="250" x2="1100" y2="392" stroke="#231D1A" stroke-width="3.5"/>
+  <polygon points="1064,426 1136,426 1238,648 962,648" fill="url(#lampCone)"/>
+  <path d="M1060 424 Q1100 382 1140 424 Z" fill="#2B2E33"/>
+  <ellipse cx="1100" cy="424" rx="34" ry="8" fill="#FFE696"/>
+
+  
+  <line x1="1272" y1="250" x2="1272" y2="392" stroke="#231D1A" stroke-width="3.5"/>
+  <polygon points="1236,426 1308,426 1410,648 1134,648" fill="url(#lampCone)"/>
+  <path d="M1232 424 Q1272 382 1312 424 Z" fill="#2B2E33"/>
+  <ellipse cx="1272" cy="424" rx="34" ry="8" fill="#FFE696"/>
+
+  
+  <line x1="1438" y1="250" x2="1438" y2="392" stroke="#231D1A" stroke-width="3.5"/>
+  <polygon points="1402,426 1474,426 1576,648 1300,648" fill="url(#lampCone)"/>
+  <path d="M1398 424 Q1438 382 1478 424 Z" fill="#2B2E33"/>
+  <ellipse cx="1438" cy="424" rx="34" ry="8" fill="#FFE696"/>
+
+  
+  <line x1="1816" y1="250" x2="1816" y2="448" stroke="#231D1A" stroke-width="3.5"/>
+  <polygon points="1780,482 1852,482 1954,704 1678,704" fill="url(#lampCone)"/>
+  <path d="M1776 480 Q1816 438 1856 480 Z" fill="#2B2E33"/>
+  <ellipse cx="1816" cy="480" rx="34" ry="8" fill="#FFE696"/>
+
+  <!-- Book Nook Overhead String Fairy Lights -->
+  <path d="M1600 412 Q1708 456 1816 410 Q1868 438 1920 422" stroke="#36241B" stroke-width="3"/>
+  <circle cx="1634" cy="426" r="5" fill="#FFE8A3"/>
+  <circle cx="1676" cy="436" r="5" fill="#FFE8A3"/>
+  <circle cx="1718" cy="438" r="5" fill="#FFE8A3"/>
+  <circle cx="1760" cy="432" r="5" fill="#FFE8A3"/>
+  <circle cx="1858" cy="426" r="5" fill="#FFE8A3"/>
+  <circle cx="1898" cy="428" r="5" fill="#FFE8A3"/>
+</svg>

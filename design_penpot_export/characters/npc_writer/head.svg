@@ -1,0 +1,22 @@
+<svg width="240" height="230" viewBox="0 0 240 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-276, -42)">
+    <!-- Back Dark Bob Silhouette -->
+    <path d="M306 116 L354 70 L432 72 L482 114 L490 174 L478 242 L456 266 L340 264 L298 240 L290 186 Z" fill="#1E1E22"/>
+    <!-- Neck -->
+    <path d="M376 226 L414 238 L416 266 L376 258 Z" fill="#D59560"/>
+    <!-- Warm Peach Face -->
+    <path d="M372 114 L450 108 L478 148 L476 216 Q460 250 432 254 L394 248 L368 214 Z" fill="#F3C28A"/>
+    <!-- Ear -->
+    <path d="M358 164 L340 166 Q336 184 344 198 L362 204 L368 190 Z" fill="#F0BC82"/>
+    <path d="M348 176 L357 180 L355 194 L346 190 Z" fill="#D4925E"/>
+    <!-- Nose & Subtle Blush -->
+    <path d="M454 178 L466 198 L454 205 Z" fill="#DF9F64"/>
+    <path d="M396 186 L412 194 L404 202 L392 192 Z" fill="#E9A46E" opacity="0.45"/>
+    <!-- Clean Brows -->
+    <path d="M404 156 Q420 148 436 154 L434 158 Q420 153 406 160 Z" fill="#1E1E22"/>
+    <path d="M458 155 Q469 150 477 154 L475 158 Q468 155 458 158 Z" fill="#1E1E22"/>
+    <!-- Side-Swept Bob Front Crown -->
+    <path d="M316 102 L378 68 L450 76 L482 114 L474 144 L452 108 L416 144 L374 168 L368 242 L348 236 L354 166 L334 154 Z" fill="#232429"/>
+    <path d="M338 96 L396 74 L442 82 L412 108 L350 112 Z" fill="#32333A"/>
+  </g>
+</svg>

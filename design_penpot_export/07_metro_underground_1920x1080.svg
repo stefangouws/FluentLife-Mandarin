@@ -1,0 +1,299 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="07_metro_underground_1920x1080_0_metroCeil" x1="0" y1="0" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E403D"/>
+      <stop offset="100%" stop-color="#5B5D58"/>
+    </linearGradient>
+    <linearGradient id="07_metro_underground_1920x1080_0_platFloor" x1="0" y1="728" x2="0" y2="902" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DED5C3"/>
+      <stop offset="60%" stop-color="#EAE2D2"/>
+      <stop offset="100%" stop-color="#D1C7B4"/>
+    </linearGradient>
+    <radialGradient id="07_metro_underground_1920x1080_5_ledPool" cx="50%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#F2FFF9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F2FFF9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="07_metro_underground_1920x1080_5_trainBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFF2BA" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFF2BA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="07_metro_underground_1920x1080_5_screenGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8CC5E3" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8CC5E3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="01_shell">
+    <!-- Dark Underground Concrete Base -->
+  <rect width="1920" height="1080" fill="#2A2B2A"/>
+  <!-- Upper Mezzanine Back Wall (Cream Metro Panels + Blue Stripe) -->
+  <rect x="0" y="176" width="1740" height="290" fill="#CFC9BC"/>
+  <rect x="0" y="294" width="1740" height="12" fill="#2E6DA8"/>
+  <line x1="120" y1="176" x2="120" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="240" y1="176" x2="240" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="360" y1="176" x2="360" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="480" y1="176" x2="480" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="600" y1="176" x2="600" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="720" y1="176" x2="720" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="840" y1="176" x2="840" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="960" y1="176" x2="960" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="1080" y1="176" x2="1080" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="1200" y1="176" x2="1200" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="1320" y1="176" x2="1320" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="1440" y1="176" x2="1440" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="1560" y1="176" x2="1560" y2="466" stroke="#B5AFA2" stroke-width="2"/><line x1="1680" y1="176" x2="1680" y2="466" stroke="#B5AFA2" stroke-width="2"/>
+  <!-- Lower Platform Back Wall -->
+  <rect x="0" y="514" width="1740" height="218" fill="#E3DDD0"/>
+  <!-- Far-Right Raw Concrete Tunnel Retaining Wall -->
+  <rect x="1736" y="176" width="184" height="726" fill="#5D5B56"/>
+  <!-- Dark Circular Metro Tunnels (Upper Ventilation + Lower Train Bore!) -->
+  <ellipse cx="1878" cy="356" rx="132" ry="118" fill="#181A1C" stroke="#424446" stroke-width="10"/>
+  <ellipse cx="1878" cy="672" rx="134" ry="128" fill="#151719" stroke="#424446" stroke-width="10"/>
+
+  <!-- Heavy Concrete Ceiling Deck & Structural Crossbeams -->
+  <rect x="0" y="0" width="1920" height="176" fill="url(#07_metro_underground_1920x1080_0_metroCeil)"/>
+  <!-- Perspective Ceiling Beams -->
+  <polygon points="560,0 648,0 742,176 664,176" fill="#6E6B63"/>
+  <polygon points="1464,0 1554,0 1446,176 1368,176" fill="#6E6B63"/>
+  <rect x="0" y="132" width="1920" height="44" fill="#7D7970"/>
+  <rect x="0" y="170" width="1920" height="12" fill="#595751"/>
+  <!-- Recessed Cool-White LED Ceiling Strip Fixtures -->
+  <polygon points="154,196 206,196 196,238 144,238" fill="#F2FBF8"/>
+  <polygon points="338,196 382,196 374,238 330,238" fill="#F2FBF8"/>
+  <polygon points="578,196 620,196 616,238 574,238" fill="#F2FBF8"/>
+  <polygon points="906,196 936,196 936,238 906,238" fill="#F2FBF8"/>
+  <polygon points="1146,196 1184,196 1188,238 1150,238" fill="#F2FBF8"/>
+  <polygon points="1480,196 1524,196 1532,238 1488,238" fill="#F2FBF8"/>
+
+  <!-- Mezzanine Concrete Floor Slab & Slatted Underside -->
+  <rect x="514" y="466" width="1406" height="32" fill="#6E6B64"/>
+  <rect x="514" y="498" width="1406" height="22" fill="#464540"/>
+  <rect x="524" y="502" width="8" height="16" fill="#595751"/><rect x="542" y="502" width="8" height="16" fill="#595751"/><rect x="560" y="502" width="8" height="16" fill="#595751"/><rect x="578" y="502" width="8" height="16" fill="#595751"/><rect x="596" y="502" width="8" height="16" fill="#595751"/><rect x="614" y="502" width="8" height="16" fill="#595751"/><rect x="632" y="502" width="8" height="16" fill="#595751"/><rect x="650" y="502" width="8" height="16" fill="#595751"/><rect x="668" y="502" width="8" height="16" fill="#595751"/><rect x="686" y="502" width="8" height="16" fill="#595751"/><rect x="704" y="502" width="8" height="16" fill="#595751"/><rect x="722" y="502" width="8" height="16" fill="#595751"/><rect x="740" y="502" width="8" height="16" fill="#595751"/><rect x="758" y="502" width="8" height="16" fill="#595751"/><rect x="776" y="502" width="8" height="16" fill="#595751"/><rect x="794" y="502" width="8" height="16" fill="#595751"/><rect x="812" y="502" width="8" height="16" fill="#595751"/><rect x="830" y="502" width="8" height="16" fill="#595751"/><rect x="848" y="502" width="8" height="16" fill="#595751"/><rect x="866" y="502" width="8" height="16" fill="#595751"/><rect x="884" y="502" width="8" height="16" fill="#595751"/><rect x="902" y="502" width="8" height="16" fill="#595751"/><rect x="920" y="502" width="8" height="16" fill="#595751"/><rect x="938" y="502" width="8" height="16" fill="#595751"/><rect x="956" y="502" width="8" height="16" fill="#595751"/><rect x="974" y="502" width="8" height="16" fill="#595751"/><rect x="992" y="502" width="8" height="16" fill="#595751"/><rect x="1010" y="502" width="8" height="16" fill="#595751"/><rect x="1028" y="502" width="8" height="16" fill="#595751"/><rect x="1046" y="502" width="8" height="16" fill="#595751"/><rect x="1064" y="502" width="8" height="16" fill="#595751"/><rect x="1082" y="502" width="8" height="16" fill="#595751"/><rect x="1100" y="502" width="8" height="16" fill="#595751"/><rect x="1118" y="502" width="8" height="16" fill="#595751"/><rect x="1136" y="502" width="8" height="16" fill="#595751"/><rect x="1154" y="502" width="8" height="16" fill="#595751"/><rect x="1172" y="502" width="8" height="16" fill="#595751"/><rect x="1190" y="502" width="8" height="16" fill="#595751"/><rect x="1208" y="502" width="8" height="16" fill="#595751"/><rect x="1226" y="502" width="8" height="16" fill="#595751"/><rect x="1244" y="502" width="8" height="16" fill="#595751"/><rect x="1262" y="502" width="8" height="16" fill="#595751"/><rect x="1280" y="502" width="8" height="16" fill="#595751"/><rect x="1298" y="502" width="8" height="16" fill="#595751"/><rect x="1316" y="502" width="8" height="16" fill="#595751"/><rect x="1334" y="502" width="8" height="16" fill="#595751"/><rect x="1352" y="502" width="8" height="16" fill="#595751"/><rect x="1370" y="502" width="8" height="16" fill="#595751"/><rect x="1388" y="502" width="8" height="16" fill="#595751"/><rect x="1406" y="502" width="8" height="16" fill="#595751"/><rect x="1424" y="502" width="8" height="16" fill="#595751"/><rect x="1442" y="502" width="8" height="16" fill="#595751"/><rect x="1460" y="502" width="8" height="16" fill="#595751"/><rect x="1478" y="502" width="8" height="16" fill="#595751"/><rect x="1496" y="502" width="8" height="16" fill="#595751"/><rect x="1514" y="502" width="8" height="16" fill="#595751"/><rect x="1532" y="502" width="8" height="16" fill="#595751"/><rect x="1550" y="502" width="8" height="16" fill="#595751"/><rect x="1568" y="502" width="8" height="16" fill="#595751"/><rect x="1586" y="502" width="8" height="16" fill="#595751"/><rect x="1604" y="502" width="8" height="16" fill="#595751"/><rect x="1622" y="502" width="8" height="16" fill="#595751"/><rect x="1640" y="502" width="8" height="16" fill="#595751"/><rect x="1658" y="502" width="8" height="16" fill="#595751"/><rect x="1676" y="502" width="8" height="16" fill="#595751"/><rect x="1694" y="502" width="8" height="16" fill="#595751"/><rect x="1712" y="502" width="8" height="16" fill="#595751"/>
+
+  <!-- Lower Platform Cream-Beige Tiled Floor -->
+  <rect x="0" y="728" width="1920" height="174" fill="url(#07_metro_underground_1920x1080_0_platFloor)"/>
+  <g><line x1="0" y1="728" x2="1920" y2="728" stroke="#C2B8A6" stroke-width="2" opacity="0.65"/><line x1="0" y1="756" x2="1920" y2="756" stroke="#C2B8A6" stroke-width="2" opacity="0.65"/><line x1="0" y1="784" x2="1920" y2="784" stroke="#C2B8A6" stroke-width="2" opacity="0.65"/><line x1="0" y1="812" x2="1920" y2="812" stroke="#C2B8A6" stroke-width="2" opacity="0.65"/><line x1="0" y1="840" x2="1920" y2="840" stroke="#C2B8A6" stroke-width="2" opacity="0.65"/><line x1="0" y1="868" x2="1920" y2="868" stroke="#C2B8A6" stroke-width="2" opacity="0.65"/><line x1="0" y1="896" x2="1920" y2="896" stroke="#C2B8A6" stroke-width="2" opacity="0.65"/><line x1="0" y1="728" x2="0" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="68" y1="728" x2="68" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="136" y1="728" x2="136" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="204" y1="728" x2="204" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="272" y1="728" x2="272" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="340" y1="728" x2="340" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="408" y1="728" x2="408" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="476" y1="728" x2="476" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="544" y1="728" x2="544" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="612" y1="728" x2="612" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="680" y1="728" x2="680" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="748" y1="728" x2="748" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="816" y1="728" x2="816" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="884" y1="728" x2="884" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="952" y1="728" x2="952" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1020" y1="728" x2="1020" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1088" y1="728" x2="1088" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1156" y1="728" x2="1156" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1224" y1="728" x2="1224" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1292" y1="728" x2="1292" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1360" y1="728" x2="1360" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1428" y1="728" x2="1428" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1496" y1="728" x2="1496" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1564" y1="728" x2="1564" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1632" y1="728" x2="1632" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1700" y1="728" x2="1700" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1768" y1="728" x2="1768" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1836" y1="728" x2="1836" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/><line x1="1904" y1="728" x2="1904" y2="902" stroke="#C2B8A6" stroke-width="2" opacity="0.55"/></g>
+
+  <!-- Signature Yellow Tactile Warning Paving (Along Platform Edge + Escalator Path!) -->
+  <rect x="0" y="860" width="1920" height="30" fill="#E3B946"/>
+  <g><rect x="18" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="18" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="42" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="42" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="66" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="66" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="90" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="90" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="114" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="114" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="138" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="138" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="162" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="162" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="186" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="186" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="210" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="210" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="234" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="234" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="258" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="258" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="282" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="282" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="306" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="306" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="330" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="330" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="354" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="354" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="378" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="378" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="402" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="402" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="426" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="426" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="450" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="450" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="474" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="474" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="498" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="498" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="522" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="522" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="546" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="546" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="570" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="570" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="594" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="594" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="618" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="618" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="642" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="642" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="666" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="666" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="690" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="690" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="714" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="714" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="738" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="738" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="762" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="762" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="786" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="786" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="810" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="810" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="834" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="834" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="858" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="858" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="882" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="882" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="906" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="906" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="930" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="930" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="954" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="954" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="978" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="978" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1002" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1002" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1026" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1026" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1050" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1050" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1074" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1074" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1098" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1098" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1122" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1122" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1146" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1146" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1170" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1170" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1194" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1194" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1218" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1218" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1242" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1242" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1266" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1266" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1290" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1290" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1314" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1314" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1338" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1338" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1362" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1362" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1386" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1386" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1410" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1410" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1434" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1434" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1458" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1458" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1482" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1482" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1506" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1506" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1530" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1530" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1554" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1554" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1578" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1578" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1602" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1602" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1626" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1626" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1650" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1650" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1674" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1674" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1698" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1698" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1722" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1722" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1746" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1746" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1770" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1770" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1794" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1794" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1818" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1818" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1842" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1842" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1866" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1866" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1890" y="868" width="14" height="4" fill="#B88E28" opacity="0.72"/><rect x="1890" y="878" width="14" height="4" fill="#B88E28" opacity="0.72"/></g>
+  <!-- Branch tactile strip leading to Stairs & Escalator -->
+  <polygon points="210,860 250,860 156,772 116,772" fill="#E3B946"/>
+  <polygon points="164,772 346,772 368,798 186,798" fill="#E3B946"/>
+  <polygon points="326,798 366,798 426,860 386,860" fill="#E3B946"/>
+
+  <!-- Platform Concrete Overhang Lip & Recessed Track Pit -->
+  <rect x="0" y="896" width="1920" height="18" fill="#5D5B56"/>
+  <rect x="0" y="914" width="1920" height="32" fill="#3B3A37"/>
+  <!-- Gravel Track Bed, Ties & Parallel Steel Subway Rails -->
+  <rect x="0" y="946" width="1920" height="134" fill="#232220"/>
+  <rect x="12" y="974" width="18" height="62" fill="#36322E"/><rect x="60" y="974" width="18" height="62" fill="#36322E"/><rect x="108" y="974" width="18" height="62" fill="#36322E"/><rect x="156" y="974" width="18" height="62" fill="#36322E"/><rect x="204" y="974" width="18" height="62" fill="#36322E"/><rect x="252" y="974" width="18" height="62" fill="#36322E"/><rect x="300" y="974" width="18" height="62" fill="#36322E"/><rect x="348" y="974" width="18" height="62" fill="#36322E"/><rect x="396" y="974" width="18" height="62" fill="#36322E"/><rect x="444" y="974" width="18" height="62" fill="#36322E"/><rect x="492" y="974" width="18" height="62" fill="#36322E"/><rect x="540" y="974" width="18" height="62" fill="#36322E"/><rect x="588" y="974" width="18" height="62" fill="#36322E"/><rect x="636" y="974" width="18" height="62" fill="#36322E"/><rect x="684" y="974" width="18" height="62" fill="#36322E"/><rect x="732" y="974" width="18" height="62" fill="#36322E"/><rect x="780" y="974" width="18" height="62" fill="#36322E"/><rect x="828" y="974" width="18" height="62" fill="#36322E"/><rect x="876" y="974" width="18" height="62" fill="#36322E"/><rect x="924" y="974" width="18" height="62" fill="#36322E"/><rect x="972" y="974" width="18" height="62" fill="#36322E"/><rect x="1020" y="974" width="18" height="62" fill="#36322E"/><rect x="1068" y="974" width="18" height="62" fill="#36322E"/><rect x="1116" y="974" width="18" height="62" fill="#36322E"/><rect x="1164" y="974" width="18" height="62" fill="#36322E"/><rect x="1212" y="974" width="18" height="62" fill="#36322E"/><rect x="1260" y="974" width="18" height="62" fill="#36322E"/><rect x="1308" y="974" width="18" height="62" fill="#36322E"/><rect x="1356" y="974" width="18" height="62" fill="#36322E"/><rect x="1404" y="974" width="18" height="62" fill="#36322E"/><rect x="1452" y="974" width="18" height="62" fill="#36322E"/><rect x="1500" y="974" width="18" height="62" fill="#36322E"/><rect x="1548" y="974" width="18" height="62" fill="#36322E"/><rect x="1596" y="974" width="18" height="62" fill="#36322E"/><rect x="1644" y="974" width="18" height="62" fill="#36322E"/><rect x="1692" y="974" width="18" height="62" fill="#36322E"/><rect x="1740" y="974" width="18" height="62" fill="#36322E"/><rect x="1788" y="974" width="18" height="62" fill="#36322E"/><rect x="1836" y="974" width="18" height="62" fill="#36322E"/><rect x="1884" y="974" width="18" height="62" fill="#36322E"/>
+  <rect x="0" y="982" width="1920" height="8" fill="#6E7073"/>
+  <rect x="0" y="988" width="1920" height="4" fill="#45474A"/>
+  <rect x="0" y="1028" width="1920" height="9" fill="#7D8085"/>
+  <rect x="0" y="1036" width="1920" height="5" fill="#45474A"/>
+  </g>
+  <g id="02_train_psd">
+    <!-- Dark Subway Track Tunnel Backdrop Behind PSD Glass -->
+  <rect x="340" y="590" width="1140" height="142" fill="#1C2229"/>
+
+  <!-- Sleek Blue-and-White Chengdu Metro Train Pulling In from the Left! -->
+  <g>
+    <!-- Carriage Body -->
+    <path d="M350 600 L972 600 Q1004 602 1018 666 L1022 726 L350 726 Z" fill="#E6EEF2"/>
+    <!-- Signature Chengdu Metro Blue Ribbon Stripe -->
+    <rect x="350" y="684" width="668" height="18" fill="#2A75B8"/>
+    <rect x="350" y="706" width="670" height="10" fill="#63B4E8"/>
+    <!-- Dark Tinted Train Windows & Interior Glow -->
+    <rect x="386" y="616" width="94" height="54" rx="6" fill="#2F3B47"/>
+    <rect x="520" y="616" width="94" height="54" rx="6" fill="#2F3B47"/>
+    <rect x="654" y="616" width="94" height="54" rx="6" fill="#2F3B47"/>
+    <rect x="788" y="616" width="94" height="54" rx="6" fill="#2F3B47"/>
+    <rect x="394" y="622" width="78" height="22" rx="3" fill="#B8D4E3" opacity="0.28"/>
+    <rect x="528" y="622" width="78" height="22" rx="3" fill="#B8D4E3" opacity="0.28"/>
+    <rect x="662" y="622" width="78" height="22" rx="3" fill="#B8D4E3" opacity="0.28"/>
+    <rect x="796" y="622" width="78" height="22" rx="3" fill="#B8D4E3" opacity="0.28"/>
+    <!-- Aerodynamic Train Nose Windshield & Glowing Warm Headlights! -->
+    <path d="M962 608 L992 612 L1006 664 L966 668 Z" fill="#1E2833"/>
+    <ellipse cx="1002" cy="702" rx="14" ry="8" fill="#FFF2BA"/>
+    <circle cx="1002" cy="702" r="24" fill="#FFE696" opacity="0.32"/>
+  </g>
+
+  <!-- Platform Screen Door White Header Fascia (Station Names Rendered in Godot Code!) -->
+  <rect x="348" y="544" width="1126" height="48" fill="#F2EFE8"/>
+  <rect x="348" y="584" width="1126" height="9" fill="#2A75B8"/>
+  <!-- Tiny Route Line Dots Along Header -->
+  <circle cx="524" cy="574" r="3" fill="#2A75B8"/><circle cx="536" cy="574" r="3" fill="#2A75B8"/><circle cx="548" cy="574" r="3" fill="#2A75B8"/><circle cx="560" cy="574" r="3" fill="#2A75B8"/><circle cx="572" cy="574" r="3" fill="#2A75B8"/><circle cx="584" cy="574" r="3" fill="#2A75B8"/><circle cx="596" cy="574" r="3" fill="#2A75B8"/><circle cx="608" cy="574" r="3" fill="#2A75B8"/><circle cx="620" cy="574" r="3" fill="#2A75B8"/>
+  <circle cx="796" cy="574" r="3" fill="#2A75B8"/><circle cx="808" cy="574" r="3" fill="#2A75B8"/><circle cx="820" cy="574" r="3" fill="#2A75B8"/><circle cx="832" cy="574" r="3" fill="#2A75B8"/><circle cx="844" cy="574" r="3" fill="#2A75B8"/><circle cx="856" cy="574" r="3" fill="#2A75B8"/><circle cx="868" cy="574" r="3" fill="#2A75B8"/><circle cx="880" cy="574" r="3" fill="#2A75B8"/><circle cx="892" cy="574" r="3" fill="#2A75B8"/><circle cx="904" cy="574" r="3" fill="#2A75B8"/><circle cx="916" cy="574" r="3" fill="#2A75B8"/><circle cx="928" cy="574" r="3" fill="#2A75B8"/><circle cx="940" cy="574" r="3" fill="#2A75B8"/>
+  <circle cx="1092" cy="574" r="3" fill="#2A75B8"/><circle cx="1104" cy="574" r="3" fill="#2A75B8"/><circle cx="1116" cy="574" r="3" fill="#2A75B8"/><circle cx="1128" cy="574" r="3" fill="#2A75B8"/><circle cx="1140" cy="574" r="3" fill="#2A75B8"/><circle cx="1152" cy="574" r="3" fill="#2A75B8"/><circle cx="1164" cy="574" r="3" fill="#2A75B8"/><circle cx="1176" cy="574" r="3" fill="#2A75B8"/><circle cx="1188" cy="574" r="3" fill="#2A75B8"/><circle cx="1200" cy="574" r="3" fill="#2A75B8"/><circle cx="1212" cy="574" r="3" fill="#2A75B8"/><circle cx="1224" cy="574" r="3" fill="#2A75B8"/><circle cx="1236" cy="574" r="3" fill="#2A75B8"/>
+
+  <!-- Full-Height Platform Screen Doors (PSDs) -->
+  <g><rect x="366" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="423" y1="592" x2="423" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="374,598 406,598 384,726 374,726" fill="#E6F2F7" opacity="0.10"/><rect x="488" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="545" y1="592" x2="545" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="496,598 528,598 506,726 496,726" fill="#E6F2F7" opacity="0.10"/><rect x="610" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="667" y1="592" x2="667" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="618,598 650,598 628,726 618,726" fill="#E6F2F7" opacity="0.10"/><rect x="732" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="789" y1="592" x2="789" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="740,598 772,598 750,726 740,726" fill="#E6F2F7" opacity="0.10"/><rect x="854" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="911" y1="592" x2="911" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="862,598 894,598 872,726 862,726" fill="#E6F2F7" opacity="0.10"/><rect x="976" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="1033" y1="592" x2="1033" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="984,598 1016,598 994,726 984,726" fill="#E6F2F7" opacity="0.10"/><rect x="1098" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="1155" y1="592" x2="1155" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="1106,598 1138,598 1116,726 1106,726" fill="#E6F2F7" opacity="0.10"/><rect x="1220" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="1277" y1="592" x2="1277" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="1228,598 1260,598 1238,726 1228,726" fill="#E6F2F7" opacity="0.10"/><rect x="1342" y="592" width="114" height="140" fill="#1F2C33" fill-opacity="0.46" stroke="#5A636B" stroke-width="5"/><line x1="1399" y1="592" x2="1399" y2="732" stroke="#3B424A" stroke-width="3.5"/><polygon points="1350,598 1382,598 1360,726 1350,726" fill="#E6F2F7" opacity="0.10"/></g>
+  <rect x="348" y="728" width="1126" height="8" fill="#464E54"/>
+  </g>
+  <g id="03_mezzanine_stairs">
+    <!-- Mezzanine Glass Safety Balustrade & Stainless Handrail -->
+  <rect x="210" y="416" width="1710" height="50" fill="#B8D4DE" fill-opacity="0.28"/>
+  <rect x="210" y="412" width="1710" height="7" fill="#9BA6AE"/>
+  <rect x="250" y="416" width="6" height="50" fill="#7D878F"/><rect x="360" y="416" width="6" height="50" fill="#7D878F"/><rect x="470" y="416" width="6" height="50" fill="#7D878F"/><rect x="580" y="416" width="6" height="50" fill="#7D878F"/><rect x="690" y="416" width="6" height="50" fill="#7D878F"/><rect x="800" y="416" width="6" height="50" fill="#7D878F"/><rect x="910" y="416" width="6" height="50" fill="#7D878F"/><rect x="1020" y="416" width="6" height="50" fill="#7D878F"/><rect x="1130" y="416" width="6" height="50" fill="#7D878F"/><rect x="1240" y="416" width="6" height="50" fill="#7D878F"/><rect x="1350" y="416" width="6" height="50" fill="#7D878F"/><rect x="1460" y="416" width="6" height="50" fill="#7D878F"/><rect x="1570" y="416" width="6" height="50" fill="#7D878F"/><rect x="1680" y="416" width="6" height="50" fill="#7D878F"/><rect x="1790" y="416" width="6" height="50" fill="#7D878F"/><rect x="1900" y="416" width="6" height="50" fill="#7D878F"/>
+
+  <!-- Mezzanine Back Wall: Large Chengdu Metro Route Map Board (Zero baked text!) -->
+  <rect x="1014" y="346" width="142" height="96" rx="4" fill="#3B4752"/>
+  <rect x="1020" y="362" width="130" height="74" fill="#EAE6DC"/>
+  <!-- Stylized Chengdu Metro Ring & Intersecting Lines -->
+  <circle cx="1085" cy="399" r="22" stroke="#D9533F" stroke-width="3.5" fill="none"/>
+  <line x1="1032" y1="399" x2="1138" y2="399" stroke="#2A75B8" stroke-width="3.5"/>
+  <line x1="1085" y1="368" x2="1085" y2="430" stroke="#489E56" stroke-width="3.5"/>
+  <line x1="1044" y1="374" x2="1126" y2="424" stroke="#E8A236" stroke-width="3"/>
+
+  <!-- Mezzanine Fire Extinguisher Box & Left Recycling Bins -->
+  <rect x="942" y="380" width="32" height="52" rx="2" fill="#B84236" stroke="#E8DFD1" stroke-width="2"/>
+  <rect x="372" y="422" width="24" height="40" rx="2" fill="#63879E"/>
+  <rect x="400" y="422" width="24" height="40" rx="2" fill="#7D9676"/>
+
+  <!-- Mezzanine Automatic Ticket Turnstile Gates (Right Side) -->
+  <g>
+    <rect x="1256" y="406" width="20" height="58" rx="3" fill="#7D868E"/>
+    <rect x="1286" y="406" width="20" height="58" rx="3" fill="#7D868E"/>
+    <rect x="1316" y="406" width="20" height="58" rx="3" fill="#7D868E"/>
+    <rect x="1346" y="406" width="20" height="58" rx="3" fill="#7D868E"/>
+    <circle cx="1266" cy="414" r="3.5" fill="#46D47A"/><circle cx="1296" cy="414" r="3.5" fill="#46D47A"/><circle cx="1326" cy="414" r="3.5" fill="#46D47A"/>
+  </g>
+
+  <!-- Overhead Hanging Wayfinding Sign Box (Left Mezzanine: "← 站台 PLATFORM | 出口 A, B →" in Godot code!) -->
+  <line x1="128" y1="176" x2="128" y2="280" stroke="#2D3238" stroke-width="5"/>
+  <line x1="296" y1="176" x2="296" y2="298" stroke="#2D3238" stroke-width="5"/>
+  <polygon points="86,276 322,302 322,354 86,326" fill="#23282E" stroke="#5A636C" stroke-width="3"/>
+
+  <!-- Far-Left Descending Concrete Staircase (Connects to Street Level!) -->
+  <g><rect x="0" y="472" width="86" height="10" fill="#CFC7B8"/><rect x="0" y="482" width="86" height="8" fill="#9E9688"/><rect x="0" y="490" width="102" height="10" fill="#CFC7B8"/><rect x="0" y="500" width="102" height="8" fill="#9E9688"/><rect x="0" y="508" width="118" height="10" fill="#CFC7B8"/><rect x="0" y="518" width="118" height="8" fill="#9E9688"/><rect x="0" y="526" width="134" height="10" fill="#CFC7B8"/><rect x="0" y="536" width="134" height="8" fill="#9E9688"/><rect x="0" y="544" width="150" height="10" fill="#CFC7B8"/><rect x="0" y="554" width="150" height="8" fill="#9E9688"/><rect x="0" y="562" width="166" height="10" fill="#CFC7B8"/><rect x="0" y="572" width="166" height="8" fill="#9E9688"/><rect x="0" y="580" width="182" height="10" fill="#CFC7B8"/><rect x="0" y="590" width="182" height="8" fill="#9E9688"/><rect x="0" y="598" width="198" height="10" fill="#CFC7B8"/><rect x="0" y="608" width="198" height="8" fill="#9E9688"/><rect x="0" y="616" width="214" height="10" fill="#CFC7B8"/><rect x="0" y="626" width="214" height="8" fill="#9E9688"/><rect x="0" y="634" width="230" height="10" fill="#CFC7B8"/><rect x="0" y="644" width="230" height="8" fill="#9E9688"/><rect x="0" y="652" width="246" height="10" fill="#CFC7B8"/><rect x="0" y="662" width="246" height="8" fill="#9E9688"/><rect x="0" y="670" width="262" height="10" fill="#CFC7B8"/><rect x="0" y="680" width="262" height="8" fill="#9E9688"/><rect x="0" y="688" width="278" height="10" fill="#CFC7B8"/><rect x="0" y="698" width="278" height="8" fill="#9E9688"/><rect x="0" y="706" width="294" height="10" fill="#CFC7B8"/><rect x="0" y="716" width="294" height="8" fill="#9E9688"/><rect x="0" y="724" width="310" height="10" fill="#CFC7B8"/><rect x="0" y="734" width="310" height="8" fill="#9E9688"/><rect x="0" y="742" width="326" height="10" fill="#CFC7B8"/><rect x="0" y="752" width="326" height="8" fill="#9E9688"/><rect x="0" y="760" width="342" height="10" fill="#CFC7B8"/><rect x="0" y="770" width="342" height="8" fill="#9E9688"/><rect x="0" y="778" width="358" height="10" fill="#CFC7B8"/><rect x="0" y="788" width="358" height="8" fill="#9E9688"/></g>
+  <!-- Brushed Steel Stair Handrail -->
+  <path d="M18 544 L170 742 L170 798" stroke="#7A848C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <line x1="48" y1="582" x2="48" y2="660" stroke="#7A848C" stroke-width="6"/>
+  <line x1="108" y1="660" x2="108" y2="736" stroke="#7A848C" stroke-width="6"/>
+
+  <!-- Diagonal Sleek Stainless Steel Escalator Descending to Lower Platform! -->
+  <g>
+    <!-- Far Balustrade Wall -->
+    <polygon points="172,418 228,418 486,742 522,742 522,796 422,796 172,474" fill="#636C75"/>
+    <!-- Dark Moving Escalator Treads -->
+    <polygon points="174,438 228,438 456,748 400,748" fill="#3B4148"/>
+    <line x1="176.0" y1="442.0" x2="230.0" y2="442.0" stroke="#2B3036" stroke-width="6"/><line x1="176.0" y1="447.0" x2="230.0" y2="447.0" stroke="#4E555E" stroke-width="2"/><line x1="188.4" y1="459.1" x2="242.4" y2="459.1" stroke="#2B3036" stroke-width="6"/><line x1="188.4" y1="464.1" x2="242.4" y2="464.1" stroke="#4E555E" stroke-width="2"/><line x1="200.9" y1="476.2" x2="254.9" y2="476.2" stroke="#2B3036" stroke-width="6"/><line x1="200.9" y1="481.2" x2="254.9" y2="481.2" stroke="#4E555E" stroke-width="2"/><line x1="213.3" y1="493.3" x2="267.3" y2="493.3" stroke="#2B3036" stroke-width="6"/><line x1="213.3" y1="498.3" x2="267.3" y2="498.3" stroke="#4E555E" stroke-width="2"/><line x1="225.8" y1="510.4" x2="279.8" y2="510.4" stroke="#2B3036" stroke-width="6"/><line x1="225.8" y1="515.4" x2="279.8" y2="515.4" stroke="#4E555E" stroke-width="2"/><line x1="238.2" y1="527.6" x2="292.2" y2="527.6" stroke="#2B3036" stroke-width="6"/><line x1="238.2" y1="532.6" x2="292.2" y2="532.6" stroke="#4E555E" stroke-width="2"/><line x1="250.7" y1="544.7" x2="304.7" y2="544.7" stroke="#2B3036" stroke-width="6"/><line x1="250.7" y1="549.7" x2="304.7" y2="549.7" stroke="#4E555E" stroke-width="2"/><line x1="263.1" y1="561.8" x2="317.1" y2="561.8" stroke="#2B3036" stroke-width="6"/><line x1="263.1" y1="566.8" x2="317.1" y2="566.8" stroke="#4E555E" stroke-width="2"/><line x1="275.6" y1="578.9" x2="329.6" y2="578.9" stroke="#2B3036" stroke-width="6"/><line x1="275.6" y1="583.9" x2="329.6" y2="583.9" stroke="#4E555E" stroke-width="2"/><line x1="288.0" y1="596.0" x2="342.0" y2="596.0" stroke="#2B3036" stroke-width="6"/><line x1="288.0" y1="601.0" x2="342.0" y2="601.0" stroke="#4E555E" stroke-width="2"/><line x1="300.4" y1="613.1" x2="354.4" y2="613.1" stroke="#2B3036" stroke-width="6"/><line x1="300.4" y1="618.1" x2="354.4" y2="618.1" stroke="#4E555E" stroke-width="2"/><line x1="312.9" y1="630.2" x2="366.9" y2="630.2" stroke="#2B3036" stroke-width="6"/><line x1="312.9" y1="635.2" x2="366.9" y2="635.2" stroke="#4E555E" stroke-width="2"/><line x1="325.3" y1="647.3" x2="379.3" y2="647.3" stroke="#2B3036" stroke-width="6"/><line x1="325.3" y1="652.3" x2="379.3" y2="652.3" stroke="#4E555E" stroke-width="2"/><line x1="337.8" y1="664.4" x2="391.8" y2="664.4" stroke="#2B3036" stroke-width="6"/><line x1="337.8" y1="669.4" x2="391.8" y2="669.4" stroke="#4E555E" stroke-width="2"/><line x1="350.2" y1="681.6" x2="404.2" y2="681.6" stroke="#2B3036" stroke-width="6"/><line x1="350.2" y1="686.6" x2="404.2" y2="686.6" stroke="#4E555E" stroke-width="2"/><line x1="362.7" y1="698.7" x2="416.7" y2="698.7" stroke="#2B3036" stroke-width="6"/><line x1="362.7" y1="703.7" x2="416.7" y2="703.7" stroke="#4E555E" stroke-width="2"/><line x1="375.1" y1="715.8" x2="429.1" y2="715.8" stroke="#2B3036" stroke-width="6"/><line x1="375.1" y1="720.8" x2="429.1" y2="720.8" stroke="#4E555E" stroke-width="2"/><line x1="387.6" y1="732.9" x2="441.6" y2="732.9" stroke="#2B3036" stroke-width="6"/><line x1="387.6" y1="737.9" x2="441.6" y2="737.9" stroke="#4E555E" stroke-width="2"/><line x1="400.0" y1="750.0" x2="454.0" y2="750.0" stroke="#2B3036" stroke-width="6"/><line x1="400.0" y1="755.0" x2="454.0" y2="755.0" stroke="#4E555E" stroke-width="2"/>
+    <!-- Near Stainless Balustrade Side Panel -->
+    <polygon points="60,418 114,418 378,744 438,744 438,798 332,798 60,468" fill="#8C959E" stroke="#4D545C" stroke-width="4"/>
+    <polygon points="74,442 108,442 368,766 426,766 426,784 342,784 74,458" fill="#737C85"/>
+    <!-- Iconic Black Rubber Moving Handrails -->
+    <path d="M56 426 Q86 404 118 424 L382 746 L436 746 Q452 764 438 784" stroke="#1E2226" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M172 426 Q202 404 234 424 L488 746 L520 746 Q534 764 520 784" stroke="#1E2226" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  </g>
+  <g id="04_elevator_props">
+    <!-- Two-Story Glass & Steel Accessibility Elevator Shaft (Right Side!) -->
+  <g>
+    <!-- Upper Mezzanine Elevator Enclosure -->
+    <rect x="1484" y="212" width="250" height="254" fill="#5A788A" fill-opacity="0.34" stroke="#4A5A66" stroke-width="7"/>
+    <rect x="1576" y="216" width="154" height="248" fill="#6F8C9E" fill-opacity="0.32" stroke="#4A5A66" stroke-width="5"/>
+    <rect x="1634" y="242" width="78" height="222" fill="#8B9CA8" opacity="0.55"/>
+    <!-- Lower Platform Elevator Enclosure & Stainless Doors -->
+    <rect x="1484" y="514" width="250" height="284" fill="#5A788A" fill-opacity="0.36" stroke="#4A5A66" stroke-width="7"/>
+    <rect x="1584" y="518" width="146" height="278" fill="#3B464F" stroke="#4A5A66" stroke-width="5"/>
+    <!-- Blank Elevator Header Plaque ("无障碍电梯" in Godot code!) -->
+    <rect x="1592" y="608" width="130" height="34" fill="#2A3138"/>
+    <!-- Brushed Steel Sliding Elevator Doors -->
+    <rect x="1604" y="646" width="106" height="148" fill="#858E96" stroke="#4D545C" stroke-width="4"/>
+    <line x1="1657" y1="646" x2="1657" y2="794" stroke="#363C42" stroke-width="4"/>
+    <!-- Elevator Call Button Panel -->
+    <rect x="1716" y="704" width="10" height="24" rx="2" fill="#2A3138"/>
+    <circle cx="1721" cy="712" r="2.5" fill="#FFE696"/>
+  </g>
+
+  <!-- Far-Right Platform Guard Railings in Front of Dark Tunnel -->
+  <rect x="1736" y="694" width="184" height="7" fill="#8C959E"/>
+  <rect x="1736" y="766" width="184" height="6" fill="#6E7780"/>
+  <rect x="1752" y="694" width="6" height="82" fill="#7D868E"/><rect x="1778" y="694" width="6" height="82" fill="#7D868E"/><rect x="1804" y="694" width="6" height="82" fill="#7D868E"/><rect x="1830" y="694" width="6" height="82" fill="#7D868E"/><rect x="1856" y="694" width="6" height="82" fill="#7D868E"/><rect x="1882" y="694" width="6" height="82" fill="#7D868E"/><rect x="1908" y="694" width="6" height="82" fill="#7D868E"/>
+
+  <!-- Two Sleek Stainless Steel Platform Passenger Benches -->
+  <g>
+    <!-- Left Bench -->
+    <rect x="842" y="766" width="144" height="14" rx="3" fill="#B5BDC4" stroke="#5A626A" stroke-width="3"/>
+    <rect x="854" y="780" width="10" height="36" fill="#636B73"/>
+    <rect x="964" y="780" width="10" height="36" fill="#636B73"/>
+    <line x1="858" y1="802" x2="968" y2="802" stroke="#636B73" stroke-width="5"/>
+    <!-- Right Bench -->
+    <rect x="1150" y="766" width="144" height="14" rx="3" fill="#B5BDC4" stroke="#5A626A" stroke-width="3"/>
+    <rect x="1162" y="780" width="10" height="36" fill="#636B73"/>
+    <rect x="1272" y="780" width="10" height="36" fill="#636B73"/>
+    <line x1="1166" y1="802" x2="1276" y2="802" stroke="#636B73" stroke-width="5"/>
+  </g>
+
+  <!-- Central Platform Emergency / Help Intercom Totem -->
+  <rect x="1058" y="696" width="28" height="114" rx="3" fill="#9BA3AB" stroke="#576069" stroke-width="3"/>
+  <rect x="1064" y="704" width="16" height="16" fill="#C94238"/>
+  <circle cx="1072" cy="738" r="6" fill="#3B424A"/>
+  <rect x="1048" y="806" width="48" height="10" rx="2" fill="#636B73"/>
+
+  <!-- 4 Hanging Digital Departure / Route LED Monitors -->
+  <!-- Upper Left Monitor -->
+  <line x1="452" y1="176" x2="452" y2="290" stroke="#23282E" stroke-width="5"/>
+  <line x1="498" y1="176" x2="498" y2="296" stroke="#23282E" stroke-width="5"/>
+  <polygon points="418,284 516,304 504,368 424,344" fill="#1C2229" stroke="#4D5761" stroke-width="4"/>
+  <polygon points="426,292 508,310 498,358 432,338" fill="#8CC5E3"/>
+  <!-- Lower Left Monitor -->
+  <line x1="576" y1="514" x2="576" y2="546" stroke="#23282E" stroke-width="4"/>
+  <rect x="558" y="542" width="66" height="44" rx="3" fill="#1C2229" stroke="#4D5761" stroke-width="3"/>
+  <rect x="564" y="548" width="54" height="32" fill="#8CC5E3"/>
+  <!-- Lower Right Monitor -->
+  <line x1="1436" y1="514" x2="1436" y2="540" stroke="#23282E" stroke-width="4"/>
+  <polygon points="1390,534 1484,538 1474,598 1396,594" fill="#1C2229" stroke="#4D5761" stroke-width="4"/>
+  <polygon points="1398,542 1476,546 1468,588 1404,584" fill="#8CC5E3"/>
+  <!-- Upper Right Hanging Exit Sign ("出口 B →" in Godot code!) -->
+  <line x1="1264" y1="176" x2="1264" y2="288" stroke="#23282E" stroke-width="4"/>
+  <line x1="1302" y1="176" x2="1302" y2="274" stroke="#23282E" stroke-width="4"/>
+  <polygon points="1244,296 1312,268 1312,318 1244,348" fill="#23282E" stroke="#5A636C" stroke-width="3"/>
+  </g>
+  <g id="05_pillars">
+    <g>
+      <rect x="638" y="132" width="114" height="698" fill="#CFC7B6"/>
+      <rect x="730" y="132" width="22" height="698" fill="#B8AF9E"/>
+      <!-- Chengdu Metro Signature Blue Trim Bands (Mezzanine & Platform Base) -->
+      <rect x="638" y="384" width="114" height="14" fill="#2A75B8"/>
+      <rect x="638" y="402" width="114" height="6" fill="#63B4E8"/>
+      <rect x="638" y="764" width="114" height="14" fill="#2A75B8"/>
+      <rect x="638" y="782" width="114" height="6" fill="#63B4E8"/>
+      <!-- Subtle Embossed Autumn Ginkgo Leaf Motifs -->
+      <path d="M670 290 L654 272 Q670 260 686 272 Z" fill="#B5AB9A" opacity="0.55"/><path d="M704 336 L688 318 Q704 306 720 318 Z" fill="#B5AB9A" opacity="0.55"/><path d="M682 452 L666 434 Q682 422 698 434 Z" fill="#B5AB9A" opacity="0.55"/>
+      <path d="M674 560 L658 542 Q674 530 690 542 Z" fill="#B5AB9A" opacity="0.55"/><path d="M706 610 L690 592 Q706 580 722 592 Z" fill="#B5AB9A" opacity="0.55"/>
+      <!-- Base Kickplate -->
+      <rect x="636" y="814" width="118" height="18" fill="#7D7870"/>
+    </g>
+  <g>
+      <rect x="1350" y="132" width="114" height="698" fill="#CFC7B6"/>
+      <rect x="1442" y="132" width="22" height="698" fill="#B8AF9E"/>
+      <!-- Chengdu Metro Signature Blue Trim Bands (Mezzanine & Platform Base) -->
+      <rect x="1350" y="384" width="114" height="14" fill="#2A75B8"/>
+      <rect x="1350" y="402" width="114" height="6" fill="#63B4E8"/>
+      <rect x="1350" y="764" width="114" height="14" fill="#2A75B8"/>
+      <rect x="1350" y="782" width="114" height="6" fill="#63B4E8"/>
+      <!-- Subtle Embossed Autumn Ginkgo Leaf Motifs -->
+      <path d="M1382 290 L1366 272 Q1382 260 1398 272 Z" fill="#B5AB9A" opacity="0.55"/><path d="M1416 336 L1400 318 Q1416 306 1432 318 Z" fill="#B5AB9A" opacity="0.55"/><path d="M1394 452 L1378 434 Q1394 422 1410 434 Z" fill="#B5AB9A" opacity="0.55"/>
+      <path d="M1386 560 L1370 542 Q1386 530 1402 542 Z" fill="#B5AB9A" opacity="0.55"/><path d="M1418 610 L1402 592 Q1418 580 1434 592 Z" fill="#B5AB9A" opacity="0.55"/>
+      <!-- Base Kickplate -->
+      <rect x="1348" y="814" width="118" height="18" fill="#7D7870"/>
+    </g>
+
+  <!-- Left Pillar Accessories: Red Alarm Call Point + Dual Recycling Bins -->
+  <rect x="676" y="646" width="22" height="30" rx="3" fill="#C44236"/>
+  <rect x="644" y="778" width="34" height="58" rx="3" fill="#9BA69E" stroke="#5A635E" stroke-width="2.5"/>
+  <rect x="684" y="778" width="34" height="58" rx="3" fill="#7D96A8" stroke="#4D5F6E" stroke-width="2.5"/>
+
+  <!-- Right Pillar Accessories: Cute Chengdu Panda Metro Courtesy Poster + Red Fire Cabinet! -->
+  <rect x="1384" y="628" width="68" height="96" rx="3" fill="#F2EDE2" stroke="#7D868E" stroke-width="3"/>
+  <!-- Stylized Geometric Panda on Poster (Header text "文明乘车" rendered in Godot code!) -->
+  <circle cx="1418" cy="680" r="16" fill="#FFFFFF" stroke="#1E2024" stroke-width="2.5"/>
+  <circle cx="1405" cy="666" r="5.5" fill="#1E2024"/><circle cx="1431" cy="666" r="5.5" fill="#1E2024"/>
+  <ellipse cx="1412" cy="679" rx="3.5" ry="5" fill="#1E2024"/><ellipse cx="1424" cy="679" rx="3.5" ry="5" fill="#1E2024"/>
+  <ellipse cx="1418" cy="706" rx="14" ry="12" fill="#1E2024"/>
+  <ellipse cx="1418" cy="706" rx="8" ry="8" fill="#FFFFFF"/>
+  <!-- Red Fire Equipment Box at Base of Right Pillar -->
+  <rect x="1402" y="768" width="44" height="64" rx="3" fill="#C44236" stroke="#7A241C" stroke-width="3"/>
+  <rect x="1414" y="782" width="20" height="12" fill="#F2EDE2" opacity="0.8"/>
+  </g>
+  <g id="06_lights">
+    <!-- Cool Fluorescent Light Cones from Ceiling -->
+  <ellipse cx="360" cy="240" rx="220" ry="170" fill="url(#07_metro_underground_1920x1080_5_ledPool)"/>
+  <ellipse cx="920" cy="240" rx="260" ry="190" fill="url(#07_metro_underground_1920x1080_5_ledPool)"/>
+  <ellipse cx="1500" cy="240" rx="220" ry="170" fill="url(#07_metro_underground_1920x1080_5_ledPool)"/>
+  <!-- Arriving Metro Train Headlight Glow Sweeping Across Platform -->
+  <polygon points="1010,694 1280,664 1280,740 1010,710" fill="url(#07_metro_underground_1920x1080_5_trainBeam)"/>
+  <!-- Soft Cyan Monitor Glow -->
+  <ellipse cx="468" cy="340" rx="88" ry="64" fill="url(#07_metro_underground_1920x1080_5_screenGlow)"/>
+  <ellipse cx="1436" cy="576" rx="88" ry="64" fill="url(#07_metro_underground_1920x1080_5_screenGlow)"/>
+  </g>
+</svg>

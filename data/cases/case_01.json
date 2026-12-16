@@ -1,0 +1,1077 @@
+{
+  "caseId": "case_01",
+  "title": "The Watchmaker's Locked Box",
+  "titleZh": "修表匠的锁箱",
+  "tier": "BSK_1",
+  "worldStartLanguage": "ENGLISH_ONLY",
+  "days": [
+    {
+      "day": 1,
+      "title": "Day 1 · Apartment 402 & Mahjong Park",
+      "targetCount": 14,
+      "clusters": [
+        "d1_c1",
+        "d1_c2",
+        "d1_c3",
+        "d1_c4"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Day 2 · Mahjong Table & Camel Coat Sighting",
+      "targetCount": 14,
+      "clusters": [
+        "d2_c1",
+        "d2_c2",
+        "d2_c3",
+        "d2_c4"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Day 3 · Xiao Bao at Cainiao Parcel Station",
+      "targetCount": 13,
+      "clusters": [
+        "d3_c1",
+        "d3_c2",
+        "d3_c3",
+        "d3_c4"
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Day 4 · Opening Old Zhou's Strongbox",
+      "targetCount": 13,
+      "clusters": [
+        "d4_c1",
+        "d4_c2",
+        "d4_c3",
+        "d4_c4"
+      ]
+    }
+  ],
+  "vocabularyItems": [
+    {
+      "id": "w_hai",
+      "hanzi": "嗨",
+      "pinyin": "hāi",
+      "syllables": [
+        "hāi"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "Hi",
+      "day": 1,
+      "cluster": "d1_c1",
+      "clusterTitle": "Greetings",
+      "audio": "res://assets/audio/case_01/w_hai.mp3"
+    },
+    {
+      "id": "w_nihao",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "syllables": [
+        "nǐ",
+        "hǎo"
+      ],
+      "tones": [
+        3,
+        3
+      ],
+      "english": "Hello",
+      "day": 1,
+      "cluster": "d1_c1",
+      "clusterTitle": "Greetings",
+      "audio": "res://assets/audio/case_01/w_nihao.mp3"
+    },
+    {
+      "id": "w_baibai",
+      "hanzi": "拜拜",
+      "pinyin": "bàibai",
+      "syllables": [
+        "bài",
+        "bai"
+      ],
+      "tones": [
+        4,
+        0
+      ],
+      "english": "Bye",
+      "day": 1,
+      "cluster": "d1_c1",
+      "clusterTitle": "Greetings",
+      "audio": "res://assets/audio/case_01/w_baibai.mp3"
+    },
+    {
+      "id": "w_xiexie",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "syllables": [
+        "xiè",
+        "xie"
+      ],
+      "tones": [
+        4,
+        0
+      ],
+      "english": "Thanks",
+      "day": 1,
+      "cluster": "d1_c2",
+      "clusterTitle": "Manners & Good",
+      "audio": "res://assets/audio/case_01/w_xiexie.mp3"
+    },
+    {
+      "id": "w_bukeqi",
+      "hanzi": "不客气",
+      "pinyin": "bù kèqi",
+      "syllables": [
+        "bù",
+        "kè",
+        "qi"
+      ],
+      "tones": [
+        4,
+        4,
+        0
+      ],
+      "english": "You're welcome",
+      "day": 1,
+      "cluster": "d1_c2",
+      "clusterTitle": "Manners & Good",
+      "audio": "res://assets/audio/case_01/w_bukeqi.mp3"
+    },
+    {
+      "id": "w_hao",
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "syllables": [
+        "hǎo"
+      ],
+      "tones": [
+        3
+      ],
+      "english": "Good / OK",
+      "day": 1,
+      "cluster": "d1_c2",
+      "clusterTitle": "Manners & Good",
+      "audio": "res://assets/audio/case_01/w_hao.mp3"
+    },
+    {
+      "id": "w_shi",
+      "hanzi": "是",
+      "pinyin": "shì",
+      "syllables": [
+        "shì"
+      ],
+      "tones": [
+        4
+      ],
+      "english": "Yes / is",
+      "day": 1,
+      "cluster": "d1_c3",
+      "clusterTitle": "Yes, No & Zero",
+      "audio": "res://assets/audio/case_01/w_shi.mp3"
+    },
+    {
+      "id": "w_bushi",
+      "hanzi": "不是",
+      "pinyin": "bú shì",
+      "syllables": [
+        "bú",
+        "shì"
+      ],
+      "tones": [
+        2,
+        4
+      ],
+      "english": "No / isn't",
+      "day": 1,
+      "cluster": "d1_c3",
+      "clusterTitle": "Yes, No & Zero",
+      "audio": "res://assets/audio/case_01/w_bushi.mp3"
+    },
+    {
+      "id": "w_ling",
+      "hanzi": "零",
+      "pinyin": "líng",
+      "syllables": [
+        "líng"
+      ],
+      "tones": [
+        2
+      ],
+      "english": "0 (Zero)",
+      "day": 1,
+      "cluster": "d1_c3",
+      "clusterTitle": "Yes, No & Zero",
+      "audio": "res://assets/audio/case_01/w_ling.mp3"
+    },
+    {
+      "id": "w_yi",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "syllables": [
+        "yī"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "1 (One)",
+      "day": 1,
+      "cluster": "d1_c4",
+      "clusterTitle": "Numbers 1–5",
+      "audio": "res://assets/audio/case_01/w_yi.mp3"
+    },
+    {
+      "id": "w_er",
+      "hanzi": "二",
+      "pinyin": "èr",
+      "syllables": [
+        "èr"
+      ],
+      "tones": [
+        4
+      ],
+      "english": "2 (Two)",
+      "day": 1,
+      "cluster": "d1_c4",
+      "clusterTitle": "Numbers 1–5",
+      "audio": "res://assets/audio/case_01/w_er.mp3"
+    },
+    {
+      "id": "w_san",
+      "hanzi": "三",
+      "pinyin": "sān",
+      "syllables": [
+        "sān"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "3 (Three)",
+      "day": 1,
+      "cluster": "d1_c4",
+      "clusterTitle": "Numbers 1–5",
+      "audio": "res://assets/audio/case_01/w_san.mp3"
+    },
+    {
+      "id": "w_si",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "syllables": [
+        "sì"
+      ],
+      "tones": [
+        4
+      ],
+      "english": "4 (Four)",
+      "day": 1,
+      "cluster": "d1_c4",
+      "clusterTitle": "Numbers 1–5",
+      "audio": "res://assets/audio/case_01/w_si.mp3"
+    },
+    {
+      "id": "w_wu",
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "syllables": [
+        "wǔ"
+      ],
+      "tones": [
+        3
+      ],
+      "english": "5 (Five)",
+      "day": 1,
+      "cluster": "d1_c4",
+      "clusterTitle": "Numbers 1–5",
+      "audio": "res://assets/audio/case_01/w_wu.mp3"
+    },
+    {
+      "id": "w_liu",
+      "hanzi": "六",
+      "pinyin": "liù",
+      "syllables": [
+        "liù"
+      ],
+      "tones": [
+        4
+      ],
+      "english": "6 (Six)",
+      "day": 2,
+      "cluster": "d2_c1",
+      "clusterTitle": "Numbers 6–10",
+      "audio": "res://assets/audio/case_01/w_liu.mp3"
+    },
+    {
+      "id": "w_qi",
+      "hanzi": "七",
+      "pinyin": "qī",
+      "syllables": [
+        "qī"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "7 (Seven)",
+      "day": 2,
+      "cluster": "d2_c1",
+      "clusterTitle": "Numbers 6–10",
+      "audio": "res://assets/audio/case_01/w_qi.mp3"
+    },
+    {
+      "id": "w_ba",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "syllables": [
+        "bā"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "8 (Eight)",
+      "day": 2,
+      "cluster": "d2_c1",
+      "clusterTitle": "Numbers 6–10",
+      "audio": "res://assets/audio/case_01/w_ba.mp3"
+    },
+    {
+      "id": "w_jiu",
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "syllables": [
+        "jiǔ"
+      ],
+      "tones": [
+        3
+      ],
+      "english": "9 (Nine)",
+      "day": 2,
+      "cluster": "d2_c2",
+      "clusterTitle": "Nine, Ten & Us",
+      "audio": "res://assets/audio/case_01/w_jiu.mp3"
+    },
+    {
+      "id": "w_shi_10",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "syllables": [
+        "shí"
+      ],
+      "tones": [
+        2
+      ],
+      "english": "10 (Ten)",
+      "day": 2,
+      "cluster": "d2_c2",
+      "clusterTitle": "Nine, Ten & Us",
+      "audio": "res://assets/audio/case_01/w_shi_10.mp3"
+    },
+    {
+      "id": "w_women",
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "syllables": [
+        "wǒ",
+        "men"
+      ],
+      "tones": [
+        3,
+        0
+      ],
+      "english": "We / us",
+      "day": 2,
+      "cluster": "d2_c2",
+      "clusterTitle": "Nine, Ten & Us",
+      "audio": "res://assets/audio/case_01/w_women.mp3"
+    },
+    {
+      "id": "w_wo",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "syllables": [
+        "wǒ"
+      ],
+      "tones": [
+        3
+      ],
+      "english": "I / me",
+      "day": 2,
+      "cluster": "d2_c3",
+      "clusterTitle": "People",
+      "audio": "res://assets/audio/case_01/w_wo.mp3"
+    },
+    {
+      "id": "w_ni",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "syllables": [
+        "nǐ"
+      ],
+      "tones": [
+        3
+      ],
+      "english": "You",
+      "day": 2,
+      "cluster": "d2_c3",
+      "clusterTitle": "People",
+      "audio": "res://assets/audio/case_01/w_ni.mp3"
+    },
+    {
+      "id": "w_ta_m",
+      "hanzi": "他",
+      "pinyin": "tā",
+      "syllables": [
+        "tā"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "He / him",
+      "day": 2,
+      "cluster": "d2_c3",
+      "clusterTitle": "People",
+      "audio": "res://assets/audio/case_01/w_ta_m.mp3"
+    },
+    {
+      "id": "w_ta_f",
+      "hanzi": "她",
+      "pinyin": "tā",
+      "syllables": [
+        "tā"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "She / her",
+      "day": 2,
+      "cluster": "d2_c3",
+      "clusterTitle": "People",
+      "audio": "res://assets/audio/case_01/w_ta_f.mp3"
+    },
+    {
+      "id": "w_kan",
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "syllables": [
+        "kàn"
+      ],
+      "tones": [
+        4
+      ],
+      "english": "Look / see",
+      "day": 2,
+      "cluster": "d2_c4",
+      "clusterTitle": "Detective Senses",
+      "audio": "res://assets/audio/case_01/w_kan.mp3"
+    },
+    {
+      "id": "w_ting",
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "syllables": [
+        "tīng"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "Listen",
+      "day": 2,
+      "cluster": "d2_c4",
+      "clusterTitle": "Detective Senses",
+      "audio": "res://assets/audio/case_01/w_ting.mp3"
+    },
+    {
+      "id": "w_shuo",
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "syllables": [
+        "shuō"
+      ],
+      "tones": [
+        1
+      ],
+      "english": "Speak / say",
+      "day": 2,
+      "cluster": "d2_c4",
+      "clusterTitle": "Detective Senses",
+      "audio": "res://assets/audio/case_01/w_shuo.mp3"
+    },
+    {
+      "id": "w_bashi",
+      "hanzi": "巴适",
+      "pinyin": "bāshì",
+      "syllables": [
+        "bā",
+        "shì"
+      ],
+      "tones": [
+        1,
+        4
+      ],
+      "english": "Awesome (Chengdu)",
+      "day": 2,
+      "cluster": "d2_c4",
+      "clusterTitle": "Detective Senses",
+      "audio": "res://assets/audio/case_01/w_bashi.mp3"
+    },
+    {
+      "id": "w_shei",
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "syllables": [
+        "shéi"
+      ],
+      "tones": [
+        2
+      ],
+      "english": "Who",
+      "day": 3,
+      "cluster": "d3_c1",
+      "clusterTitle": "Question Words",
+      "audio": "res://assets/audio/case_01/w_shei.mp3"
+    },
+    {
+      "id": "w_shenme",
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "syllables": [
+        "shén",
+        "me"
+      ],
+      "tones": [
+        2,
+        0
+      ],
+      "english": "What",
+      "day": 3,
+      "cluster": "d3_c1",
+      "clusterTitle": "Question Words",
+      "audio": "res://assets/audio/case_01/w_shenme.mp3"
+    },
+    {
+      "id": "w_nar",
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "syllables": [
+        "nǎr"
+      ],
+      "tones": [
+        3
+      ],
+      "english": "Where",
+      "day": 3,
+      "cluster": "d3_c1",
+      "clusterTitle": "Question Words",
+      "audio": "res://assets/audio/case_01/w_nar.mp3"
+    },
+    {
+      "id": "w_zheli",
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "syllables": [
+        "zhè",
+        "lǐ"
+      ],
+      "tones": [
+        4,
+        3
+      ],
+      "english": "Here",
+      "day": 3,
+      "cluster": "d3_c2",
+      "clusterTitle": "Places & Move",
+      "audio": "res://assets/audio/case_01/w_zheli.mp3"
+    },
+    {
+      "id": "w_nali",
+      "hanzi": "那里",
+      "pinyin": "nàlǐ",
+      "syllables": [
+        "nà",
+        "lǐ"
+      ],
+      "tones": [
+        4,
+        3
+      ],
+      "english": "There",
+      "day": 3,
+      "cluster": "d3_c2",
+      "clusterTitle": "Places & Move",
+      "audio": "res://assets/audio/case_01/w_nali.mp3"
+    },
+    {
+      "id": "w_lai",
+      "hanzi": "来",
+      "pinyin": "lái",
+      "syllables": [
+        "lái"
+      ],
+      "tones": [
+        2
+      ],
+      "english": "Come",
+      "day": 3,
+      "cluster": "d3_c2",
+      "clusterTitle": "Places & Move",
+      "audio": "res://assets/audio/case_01/w_lai.mp3"
+    },
+    {
+      "id": "w_qu",
+      "hanzi": "去",
+      "pinyin": "qù",
+      "syllables": [
+        "qù"
+      ],
+      "tones": [
+        4
+      ],
+      "english": "Go",
+      "day": 3,
+      "cluster": "d3_c2",
+      "clusterTitle": "Places & Move",
+      "audio": "res://assets/audio/case_01/w_qu.mp3"
+    },
+    {
+      "id": "w_na",
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "syllables": [
+        "ná"
+      ],
+      "tones": [
+        2
+      ],
+      "english": "Take / grab",
+      "day": 3,
+      "cluster": "d3_c3",
+      "clusterTitle": "The Parcel",
+      "audio": "res://assets/audio/case_01/w_na.mp3"
+    },
+    {
+      "id": "w_baoguo",
+      "hanzi": "包裹",
+      "pinyin": "bāoguǒ",
+      "syllables": [
+        "bāo",
+        "guǒ"
+      ],
+      "tones": [
+        1,
+        3
+      ],
+      "english": "Parcel",
+      "day": 3,
+      "cluster": "d3_c3",
+      "clusterTitle": "The Parcel",
+      "audio": "res://assets/audio/case_01/w_baoguo.mp3"
+    },
+    {
+      "id": "w_hezi",
+      "hanzi": "盒子",
+      "pinyin": "hézi",
+      "syllables": [
+        "hé",
+        "zi"
+      ],
+      "tones": [
+        2,
+        0
+      ],
+      "english": "Box",
+      "day": 3,
+      "cluster": "d3_c3",
+      "clusterTitle": "The Parcel",
+      "audio": "res://assets/audio/case_01/w_hezi.mp3"
+    },
+    {
+      "id": "w_yaoshi",
+      "hanzi": "钥匙",
+      "pinyin": "yàoshi",
+      "syllables": [
+        "yào",
+        "shi"
+      ],
+      "tones": [
+        4,
+        0
+      ],
+      "english": "Key",
+      "day": 3,
+      "cluster": "d3_c4",
+      "clusterTitle": "Unlock & Hurry",
+      "audio": "res://assets/audio/case_01/w_yaoshi.mp3"
+    },
+    {
+      "id": "w_haoma",
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "syllables": [
+        "hào",
+        "mǎ"
+      ],
+      "tones": [
+        4,
+        3
+      ],
+      "english": "Number / code",
+      "day": 3,
+      "cluster": "d3_c4",
+      "clusterTitle": "Unlock & Hurry",
+      "audio": "res://assets/audio/case_01/w_haoma.mp3"
+    },
+    {
+      "id": "w_kuai",
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "syllables": [
+        "kuài"
+      ],
+      "tones": [
+        4
+      ],
+      "english": "Fast / hurry",
+      "day": 3,
+      "cluster": "d3_c4",
+      "clusterTitle": "Unlock & Hurry",
+      "audio": "res://assets/audio/case_01/w_kuai.mp3"
+    },
+    {
+      "id": "w_dui",
+      "hanzi": "对",
+      "pinyin": "duì",
+      "syllables": [
+        "duì"
+      ],
+      "tones": [
+        4
+      ],
+      "english": "Correct",
+      "day": 4,
+      "cluster": "d4_c1",
+      "clusterTitle": "Right & Wrong",
+      "audio": "res://assets/audio/case_01/w_dui.mp3"
+    },
+    {
+      "id": "w_budui",
+      "hanzi": "不对",
+      "pinyin": "bú duì",
+      "syllables": [
+        "bú",
+        "duì"
+      ],
+      "tones": [
+        2,
+        4
+      ],
+      "english": "Incorrect",
+      "day": 4,
+      "cluster": "d4_c1",
+      "clusterTitle": "Right & Wrong",
+      "audio": "res://assets/audio/case_01/w_budui.mp3"
+    },
+    {
+      "id": "w_zhidao",
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "syllables": [
+        "zhī",
+        "dào"
+      ],
+      "tones": [
+        1,
+        4
+      ],
+      "english": "Know",
+      "day": 4,
+      "cluster": "d4_c2",
+      "clusterTitle": "Knowing",
+      "audio": "res://assets/audio/case_01/w_zhidao.mp3"
+    },
+    {
+      "id": "w_buzhidao",
+      "hanzi": "不知道",
+      "pinyin": "bù zhīdào",
+      "syllables": [
+        "bù",
+        "zhī",
+        "dào"
+      ],
+      "tones": [
+        4,
+        1,
+        4
+      ],
+      "english": "Don't know",
+      "day": 4,
+      "cluster": "d4_c2",
+      "clusterTitle": "Knowing",
+      "audio": "res://assets/audio/case_01/w_buzhidao.mp3"
+    },
+    {
+      "id": "w_xiaode",
+      "hanzi": "晓得",
+      "pinyin": "xiǎode",
+      "syllables": [
+        "xiǎo",
+        "de"
+      ],
+      "tones": [
+        3,
+        0
+      ],
+      "english": "Know (Chengdu)",
+      "day": 4,
+      "cluster": "d4_c2",
+      "clusterTitle": "Knowing",
+      "audio": "res://assets/audio/case_01/w_xiaode.mp3"
+    },
+    {
+      "id": "w_dakai",
+      "hanzi": "打开",
+      "pinyin": "dǎkāi",
+      "syllables": [
+        "dǎ",
+        "kāi"
+      ],
+      "tones": [
+        3,
+        1
+      ],
+      "english": "Open",
+      "day": 4,
+      "cluster": "d4_c3",
+      "clusterTitle": "Inside the Box",
+      "audio": "res://assets/audio/case_01/w_dakai.mp3"
+    },
+    {
+      "id": "w_limian",
+      "hanzi": "里面",
+      "pinyin": "lǐmiàn",
+      "syllables": [
+        "lǐ",
+        "miàn"
+      ],
+      "tones": [
+        3,
+        4
+      ],
+      "english": "Inside",
+      "day": 4,
+      "cluster": "d4_c3",
+      "clusterTitle": "Inside the Box",
+      "audio": "res://assets/audio/case_01/w_limian.mp3"
+    },
+    {
+      "id": "w_zhaopian",
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "syllables": [
+        "zhào",
+        "piàn"
+      ],
+      "tones": [
+        4,
+        4
+      ],
+      "english": "Photo",
+      "day": 4,
+      "cluster": "d4_c3",
+      "clusterTitle": "Inside the Box",
+      "audio": "res://assets/audio/case_01/w_zhaopian.mp3"
+    },
+    {
+      "id": "w_pengyou",
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "syllables": [
+        "péng",
+        "you"
+      ],
+      "tones": [
+        2,
+        0
+      ],
+      "english": "Friend",
+      "day": 4,
+      "cluster": "d4_c3",
+      "clusterTitle": "Inside the Box",
+      "audio": "res://assets/audio/case_01/w_pengyou.mp3"
+    },
+    {
+      "id": "w_shijian",
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "syllables": [
+        "shí",
+        "jiān"
+      ],
+      "tones": [
+        2,
+        1
+      ],
+      "english": "Time",
+      "day": 4,
+      "cluster": "d4_c4",
+      "clusterTitle": "Time & Leave",
+      "audio": "res://assets/audio/case_01/w_shijian.mp3"
+    },
+    {
+      "id": "w_dian",
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "syllables": [
+        "diǎn"
+      ],
+      "tones": [
+        3
+      ],
+      "english": "O'clock",
+      "day": 4,
+      "cluster": "d4_c4",
+      "clusterTitle": "Time & Leave",
+      "audio": "res://assets/audio/case_01/w_dian.mp3"
+    },
+    {
+      "id": "w_xianzai",
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "syllables": [
+        "xiàn",
+        "zài"
+      ],
+      "tones": [
+        4,
+        4
+      ],
+      "english": "Now",
+      "day": 4,
+      "cluster": "d4_c4",
+      "clusterTitle": "Time & Leave",
+      "audio": "res://assets/audio/case_01/w_xianzai.mp3"
+    },
+    {
+      "id": "w_zou",
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "syllables": [
+        "zǒu"
+      ],
+      "tones": [
+        3
+      ],
+      "english": "Leave / go",
+      "day": 4,
+      "cluster": "d4_c4",
+      "clusterTitle": "Time & Leave",
+      "audio": "res://assets/audio/case_01/w_zou.mp3"
+    }
+  ],
+  "dictaphoneClips": [
+    {
+      "id": "tape_402_master",
+      "titleEn": "Old Zhou's Master Tape (Cases #01–#03)",
+      "audioNormal": "res://assets/audio/voices/tape_402_master.mp3",
+      "audioSlow": "res://assets/audio/voices/tape_402_master_slow.mp3",
+      "listenFirstEnforced": true,
+      "knockTimes": [
+        0.12,
+        0.5,
+        0.88
+      ],
+      "segments": [
+        {
+          "id": "c1_unlock",
+          "case": 1,
+          "pct": 30,
+          "words": [
+            "w_hai",
+            "w_yi",
+            "w_er",
+            "w_san",
+            "w_bushi",
+            "w_ba"
+          ]
+        },
+        {
+          "id": "c2_unlock",
+          "case": 2,
+          "pct": 65,
+          "requiresFlag": "case_02_bakery_words",
+          "textZh": "面包房对面",
+          "textEn": "across from the bakery"
+        },
+        {
+          "id": "c3_unlock",
+          "case": 3,
+          "pct": 100,
+          "requiresFlag": "case_03_bridge_words",
+          "textZh": "拿红色的盒子……在桥见",
+          "textEn": "grab the red box... meet at the bridge"
+        }
+      ]
+    },
+    {
+      "id": "clerk_code_52143",
+      "titleEn": "Xiao Bao · Cainiao Locker Code",
+      "audioNormal": "res://assets/audio/voices/xiaobao_code_52143.mp3",
+      "audioSlow": "res://assets/audio/case_01/clerk_code_52143_slow.mp3",
+      "listenFirstEnforced": false,
+      "knockTimes": [],
+      "targets": [
+        "w_wu",
+        "w_er",
+        "w_yi",
+        "w_si",
+        "w_san"
+      ]
+    }
+  ],
+  "boardClues": [
+    {
+      "id": "clue_tape_123",
+      "label": "Day 1 · Apt 402 Tape (1–2–3)",
+      "summary": "Three knocks followed by Old Zhou counting One, Two, Three on your handheld Dictaphone.",
+      "linkedItem": "w_san",
+      "thumb": "res://assets/case_01/prop_handheld_dictaphone.svg",
+      "pos": [
+        0.24,
+        0.27
+      ]
+    },
+    {
+      "id": "clue_auntie_4",
+      "label": "Day 2 · Camel Coat & Tile 4",
+      "summary": "Auntie Wang spotted a lean stranger in a camel coat watching Apartment 402.",
+      "linkedItem": "w_kan",
+      "thumb": "res://assets/case_01/mj_tile_4.svg",
+      "pos": [
+        0.76,
+        0.27
+      ]
+    },
+    {
+      "id": "clue_cainiao_52143",
+      "label": "Day 3 · Cainiao Locker #52143",
+      "summary": "Xiao Bao handed over the key & #52143 box left at Cainiao Parcel Station.",
+      "linkedItem": "w_baoguo",
+      "thumb": "res://assets/case_01/prop_cainiao_counter.svg",
+      "pos": [
+        0.24,
+        0.72
+      ]
+    },
+    {
+      "id": "clue_watch_receipt",
+      "label": "Day 4 · Old Zhou's Strongbox",
+      "summary": "Unlocked inside Apt 402: faded photo of Old Zhou's friend & a Fluent Life Cafe receipt!",
+      "linkedItem": "w_zhaopian",
+      "thumb": "res://assets/case_01/prop_old_zhou_strongbox.svg",
+      "pos": [
+        0.76,
+        0.72
+      ]
+    }
+  ]
+}
