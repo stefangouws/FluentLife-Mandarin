@@ -42,6 +42,7 @@ var _c_off: float = 2560.0
 var _t: float = 0.0
 var _prev_cam_x: float = 0.0
 var _skip_hold: float = 0.0
+var external_skip_held: bool = false
 var _triggered: Dictionary = {}
 var _switched_to_apt: bool = false
 var _hud_revealed: bool = false
@@ -173,8 +174,8 @@ func _process(delta: float) -> void:
 	if not is_running:
 		return
 
-	# Hold [Space] for 1.2s circular progress skip
-	if Input.is_key_pressed(KEY_SPACE):
+	# Hold [Space] (or Mobile SKIP button) for 1.2s circular progress skip
+	if Input.is_key_pressed(KEY_SPACE) or external_skip_held:
 		_skip_hold = minf(SKIP_HOLD_DURATION, _skip_hold + delta)
 		if _skip_hold >= SKIP_HOLD_DURATION:
 			skip_intro()

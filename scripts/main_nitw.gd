@@ -20,6 +20,7 @@ const CainiaoKeypadUI = preload("res://scripts/cainiao_keypad_ui.gd")
 const DiglotSlotEngine = preload("res://scripts/diglot_slot_engine.gd")
 const VoiceAudioEngine = preload("res://scripts/voice_audio_engine.gd")
 const DialogueManager = preload("res://scripts/dialogue_manager.gd")
+const MobileControlsUI = preload("res://scripts/mobile_controls_ui.gd")
 
 const SAVE_PATH: String = "user://fluent_life_save.json"
 const SETTINGS_PATH: String = "user://fluent_life_settings.json"
@@ -52,6 +53,8 @@ var _cainiao_ui: CainiaoKeypadUI
 var _diglot: DiglotSlotEngine
 var _voice_engine: VoiceAudioEngine
 var _dialogue_mgr: DialogueManager
+var _mobile_ui: MobileControlsUI
+var _mobile_jump_queued: bool = false
 var _awaiting_npc_reply: bool = false
 var _reply_tween: Tween = null
 var _tod_tint: CanvasModulate
@@ -67,6 +70,7 @@ var _settings: Dictionary = {
 	"master_volume": 0.85,
 	"show_hints": true,
 	"voiceover_enabled": true,
+	"device_mode": "",
 }
 var _save_data: Dictionary = {}
 
@@ -300,6 +304,45 @@ func _ready() -> void:
 	_audio_hooks.apply_settings(bool(_settings["audio_enabled"]), bool(_settings["voiceover_enabled"]), float(_settings["master_volume"]))
 	_audio_hooks.start_ambient_cafe_loop()
 
+	_mobile_ui = MobileControlsUI.new()
+	_mobile_ui.name = "MobileControlsUI"
+	add_child(_mobile_ui)
+	_mobile_ui.device_selected.connect(func(dev_mode: String) -> void:
+		_settings["device_mode"] = dev_mode
+		if _start_ui != null:
+			_start_ui.input_blocked = false
+			_start_ui.configure(not _save_data.is_empty(), _settings)
+		_on_settings_changed(_settings)
+		_hud.show_toast("Mobile Touch Controls enabled!" if dev_mode == "mobile" else "PC / Keyboard Controls enabled!", 2.4)
+	)
+	_mobile_ui.jump_pressed.connect(func() -> void:
+		if _mode == "playing" and not _in_dialogue and not _is_modal_overlay_open():
+			_mobile_jump_queued = true
+	)
+	_mobile_ui.interact_pressed.connect(func() -> void:
+		if _mode == "playing" and not _in_dialogue and not _nearest_target.is_empty() and not _is_modal_overlay_open():
+			_interact_with(_nearest_target)
+	)
+	_mobile_ui.dictaphone_pressed.connect(func() -> void:
+		if _dictaphone_ui != null and _dictaphone_ui.visible:
+			_dictaphone_ui.close_dictaphone()
+		else:
+			_open_case01_dictaphone()
+	)
+	_mobile_ui.phone_pressed.connect(func() -> void:
+		if _hud != null:
+			_hud.toggle_phone()
+	)
+
+	var saved_dev: String = str(_settings.get("device_mode", ""))
+	if saved_dev == "pc" or saved_dev == "mobile":
+		_mobile_ui.set_device_mode(saved_dev, false)
+		_start_ui.input_blocked = false
+	else:
+		# Always ask PC vs Mobile on first launch!
+		_start_ui.input_blocked = true
+		_mobile_ui.show_device_prompt()
+
 
 func _build_inworld_prompt() -> void:
 	_prompt_badge = PanelContainer.new()
@@ -408,9 +451,15 @@ func _spawn_npc(id: String, zh: String, en: String, fav: String, fav_zh: String,
 
 func _process(delta: float) -> void:
 	if _mode == "start_screen":
+		if _mobile_ui != null:
+			_mobile_ui.update_state(_mode, false, false)
 		_update_npcs(delta)
 		return
 	if _mode == "intro":
+		if _mobile_ui != null:
+			_mobile_ui.update_state(_mode, false, false)
+			if _intro != null:
+				_intro.external_skip_held = _mobile_ui.skip_held
 		_update_npcs(delta)
 		return
 
@@ -423,6 +472,13 @@ func _process(delta: float) -> void:
 
 	_energy = maxf(0.0, _energy - 0.10 * delta)
 	_hud.set_energy(_energy)
+
+	if _mobile_ui != null:
+		_mobile_ui.update_state(_mode, _is_modal_overlay_open(), _in_dialogue)
+		if _intro != null:
+			_intro.external_skip_held = _mobile_ui.skip_held
+		if _hud != null:
+			_mobile_ui.set_tape_pulse(_hud._dict_pulse_active)
 
 	if not _is_transitioning and not _is_modal_overlay_open():
 		_update_player_physics(delta)
@@ -459,8 +515,10 @@ func _update_player_physics(delta: float) -> void:
 			move_in -= 1.0
 		if Input.is_key_pressed(KEY_D) or Input.is_action_pressed("ui_right"):
 			move_in += 1.0
+		if _mobile_ui != null and _mobile_ui.device_mode == "mobile" and absf(_mobile_ui.move_axis_x) > 0.01:
+			move_in = clampf(move_in + _mobile_ui.move_axis_x, -1.0, 1.0)
 
-	var sprinting: bool = Input.is_key_pressed(KEY_SHIFT)
+	var sprinting: bool = Input.is_key_pressed(KEY_SHIFT) or (_mobile_ui != null and _mobile_ui.device_mode == "mobile" and _mobile_ui.is_sprinting)
 	var max_spd: float = RUN_SPEED if sprinting else WALK_SPEED
 
 	if absf(move_in) > 0.01:
@@ -478,7 +536,8 @@ func _update_player_physics(delta: float) -> void:
 		_coyote_timer = maxf(0.0, _coyote_timer - delta)
 
 	# Drop through one-way platforms (S / Down + Space)
-	var jump_pressed: bool = (not _in_dialogue) and (Input.is_action_just_pressed("ui_accept") or Input.is_action_just_pressed("ui_up") or Input.is_key_pressed(KEY_SPACE) and _coyote_timer > 0.0 and _vel.y >= 0.0)
+	var jump_pressed: bool = (not _in_dialogue) and (_mobile_jump_queued or Input.is_action_just_pressed("ui_accept") or Input.is_action_just_pressed("ui_up") or (Input.is_key_pressed(KEY_SPACE) and _coyote_timer > 0.0 and _vel.y >= 0.0))
+	_mobile_jump_queued = false
 	if jump_pressed and _coyote_timer > 0.0:
 		if Input.is_key_pressed(KEY_S) or Input.is_action_pressed("ui_down"):
 			if _player.position.y < floor_y - 4.0:
@@ -606,7 +665,8 @@ func _update_nearest_interactable() -> void:
 			hl_npc = npc
 			hl_prop_id = ""
 			anchor_pos = npc.position + Vector2(0.0, npc.get_head_top_y() - 18.0)
-			badge_txt = "[E] TALK · %s" % str(entry["name_en"])
+			var is_mob_p: bool = (_mobile_ui != null and _mobile_ui.device_mode == "mobile")
+			badge_txt = ("TAP · TALK · %s" if is_mob_p else "[E] TALK · %s") % str(entry["name_en"])
 
 	for prop: Dictionary in _scene_meta.get("interactables", []):
 		var p_pos: Vector2 = Vector2(float(prop["x"]), float(prop["y"]))
@@ -626,7 +686,8 @@ func _update_nearest_interactable() -> void:
 					disp_name = "%s (%s)" % [str(it_d.get("english", disp_name)), str(it_d.get("pinyin", ""))]
 				elif st_lvl >= 3:
 					disp_name = str(it_d.get("hanzi", disp_name))
-			badge_txt = "[E] %s · %s" % [str(prop["verb"]), disp_name]
+			var is_mob_pr: bool = (_mobile_ui != null and _mobile_ui.device_mode == "mobile")
+			badge_txt = ("TAP · %s · %s" if is_mob_pr else "[E] %s · %s") % [str(prop["verb"]), disp_name]
 
 	if _highlighted_npc != hl_npc:
 		if _highlighted_npc != null and is_instance_valid(_highlighted_npc):
@@ -639,12 +700,17 @@ func _update_nearest_interactable() -> void:
 
 	if _nearest_target.is_empty():
 		_prompt_badge.visible = false
+		if _mobile_ui != null:
+			_mobile_ui.set_interact_available(false)
 	else:
 		_prompt_lbl.text = badge_txt
 		_prompt_badge.visible = true
 		_prompt_badge.reset_size()
 		var sz: Vector2 = _prompt_badge.get_combined_minimum_size()
 		_prompt_badge.position = Vector2(anchor_pos.x - sz.x * 0.5, anchor_pos.y - sz.y)
+		if _mobile_ui != null:
+			var act_lbl: String = "TALK" if str(_nearest_target.get("type", "")) == "npc" else str(_nearest_target["prop"].get("verb", "USE"))
+			_mobile_ui.set_interact_available(true, act_lbl)
 
 
 func _clear_interactive_highlights() -> void:
@@ -1146,6 +1212,10 @@ func _set_interactive_npcs_visible(vis: bool, skip_intro_actors: bool = false) -
 
 func _on_settings_changed(new_s: Dictionary) -> void:
 	_settings = new_s.duplicate()
+	if _mobile_ui != null:
+		var dm: String = str(_settings.get("device_mode", ""))
+		if dm == "pc" or dm == "mobile":
+			_mobile_ui.set_device_mode(dm, false)
 	_audio_hooks.apply_settings(bool(_settings["audio_enabled"]), bool(_settings["voiceover_enabled"]), float(_settings["master_volume"]))
 	if _ambience != null:
 		_ambience.show_english_hints = bool(_settings.get("show_hints", true))

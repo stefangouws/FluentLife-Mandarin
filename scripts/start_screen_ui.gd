@@ -120,7 +120,7 @@ func set_intro_caption(zh: String, en: String) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if not is_active:
+	if not is_active or input_blocked:
 		return
 	if event is InputEventKey:
 		var ke: InputEventKey = event
@@ -342,6 +342,8 @@ var _chk_audio: CheckButton
 var _sld_vol: HSlider
 var _chk_hints: CheckButton
 var _chk_voice: CheckButton
+var _btn_device: Button
+var input_blocked: bool = false
 
 
 func _build_settings_modal() -> void:
@@ -420,6 +422,18 @@ func _build_settings_modal() -> void:
 	)
 	vb.add_child(_chk_voice)
 
+	_btn_device = Button.new()
+	_btn_device.text = "Controls: PC / Keyboard  (Tap to switch)"
+	_btn_device.focus_mode = Control.FOCUS_NONE
+	_btn_device.add_theme_font_size_override("font_size", 14)
+	_btn_device.pressed.connect(func() -> void:
+		var cur: String = str(settings.get("device_mode", "pc"))
+		settings["device_mode"] = "mobile" if cur == "pc" else "pc"
+		_sync_settings_controls()
+		settings_changed.emit(settings.duplicate())
+	)
+	vb.add_child(_btn_device)
+
 	var close_btn: Button = Button.new()
 	close_btn.text = "SAVE & CLOSE · 保存关闭"
 	close_btn.focus_mode = Control.FOCUS_NONE
@@ -440,6 +454,9 @@ func _sync_settings_controls() -> void:
 	_sld_vol.set_value_no_signal(float(settings.get("master_volume", 0.85)))
 	_chk_hints.set_pressed_no_signal(bool(settings.get("show_hints", true)))
 	_chk_voice.set_pressed_no_signal(bool(settings.get("voiceover_enabled", true)))
+	if _btn_device != null:
+		var is_mob: bool = (str(settings.get("device_mode", "pc")) == "mobile")
+		_btn_device.text = "Controls: %s  (Tap to switch)" % ("Mobile / Touch" if is_mob else "PC / Keyboard")
 
 
 func _toggle_settings(open_it: bool) -> void:
